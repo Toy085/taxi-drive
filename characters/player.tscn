@@ -182,10 +182,8 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_wriss")
 
-[node name="Player" type="VehicleBody3D" unique_id=1303739951 node_paths=PackedStringArray("wheel_traction_left", "wheel_traction_right")]
+[node name="Player" type="VehicleBody3D" unique_id=1303739951]
 script = ExtResource("1_3eadt")
-wheel_traction_left = NodePath("FrontLeftWheel")
-wheel_traction_right = NodePath("FrontRightWheel")
 
 [node name="body" type="MeshInstance3D" parent="." unique_id=970272616]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, -0.025)
@@ -201,6 +199,8 @@ fov = 70.0
 
 [node name="FrontRightWheel" type="VehicleWheel3D" parent="." unique_id=1347575714]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.47528392, 0.3, 0.76)
+use_as_traction = true
+use_as_steering = true
 wheel_radius = 0.3
 
 [node name="wheel-front-right" type="MeshInstance3D" parent="FrontRightWheel" unique_id=238494617]
@@ -209,6 +209,8 @@ mesh = SubResource("ArrayMesh_kbw3r")
 
 [node name="FrontLeftWheel" type="VehicleWheel3D" parent="." unique_id=2058924790]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 0.3, 0.76)
+use_as_traction = true
+use_as_steering = true
 wheel_radius = 0.3
 
 [node name="wheel-front-left" type="MeshInstance3D" parent="FrontLeftWheel" unique_id=2007219882]
