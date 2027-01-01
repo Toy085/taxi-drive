@@ -1,11 +1,14 @@
 extends VehicleBody3D
 
-
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
+@export var max_steer: float = 0.5
+@export var speed: float = 100
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(_delta: float) -> void:
-	pass
+func _process(delta: float) -> void:
+	steering = move_toward(
+		steering,
+		Input.get_axis("steer_right", "steer_left") * max_steer,
+		delta * 10,
+	)
+
+	engine_force = speed * Input.get_axis("brake", "accelerate")

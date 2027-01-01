@@ -197,11 +197,17 @@ shape = SubResource("BoxShape3D_dnjla")
 transform = Transform3D(-1, 2.2626681e-08, -8.444392e-08, 0, 0.9659259, 0.25881907, 8.742278e-08, 0.25881907, -0.9659258, 0, 3.2, -3.5)
 fov = 70.0
 
+[node name="devCam" type="Camera3D" parent="." unique_id=1875950743]
+transform = Transform3D(-0.515038, -0.059792966, -0.8550793, 0, 0.9975641, -0.06975647, 0.8571673, -0.035927232, -0.5137834, -2.197, 0.64, -1.37)
+current = true
+fov = 70.0
+
 [node name="FrontRightWheel" type="VehicleWheel3D" parent="." unique_id=1347575714]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.47528392, 0.3, 0.76)
 use_as_traction = true
 use_as_steering = true
 wheel_radius = 0.3
+suspension_stiffness = 25.0
 
 [node name="wheel-front-right" type="MeshInstance3D" parent="FrontRightWheel" unique_id=238494617]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17528391, 0, 0)
@@ -212,6 +218,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 0.3, 0.76)
 use_as_traction = true
 use_as_steering = true
 wheel_radius = 0.3
+suspension_stiffness = 25.0
 
 [node name="wheel-front-left" type="MeshInstance3D" parent="FrontLeftWheel" unique_id=2007219882]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17499998, 0, 0)
@@ -220,6 +227,7 @@ mesh = SubResource("ArrayMesh_vt2r0")
 [node name="BackRightWheel" type="VehicleWheel3D" parent="." unique_id=1275885732]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.475, 0.3, -0.76)
 wheel_radius = 0.3
+suspension_stiffness = 25.0
 
 [node name="wheel-back-right" type="MeshInstance3D" parent="BackRightWheel" unique_id=1691515503]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17499998, 0, 0)
@@ -228,6 +236,7 @@ mesh = SubResource("ArrayMesh_13d6g")
 [node name="BackLeftWheel" type="VehicleWheel3D" parent="." unique_id=1371665989]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 0.3, -0.76)
 wheel_radius = 0.3
+suspension_stiffness = 25.0
 
 [node name="wheel-back-left" type="MeshInstance3D" parent="BackLeftWheel" unique_id=1790809814]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17499998, 0, 0)
