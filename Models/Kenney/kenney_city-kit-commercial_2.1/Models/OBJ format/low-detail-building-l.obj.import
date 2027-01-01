@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b05qf2dbk8e4q"
+path="res://.godot/imported/low-detail-building-l.obj-de4c191c61d93b400ec4a563c4f8a225.mesh"
+
+[deps]
+
+files=["res://.godot/imported/low-detail-building-l.obj-de4c191c61d93b400ec4a563c4f8a225.mesh"]
+
+source_file="res://Models/Kenney/kenney_city-kit-commercial_2.1/Models/OBJ format/low-detail-building-l.obj"
+dest_files=["res://.godot/imported/low-detail-building-l.obj-de4c191c61d93b400ec4a563c4f8a225.mesh", "res://.godot/imported/low-detail-building-l.obj-de4c191c61d93b400ec4a563c4f8a225.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

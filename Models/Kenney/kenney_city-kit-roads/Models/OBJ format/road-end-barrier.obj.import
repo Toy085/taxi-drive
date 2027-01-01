@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bwu2c2y6x3val"
+path="res://.godot/imported/road-end-barrier.obj-7ccfddc2c2ce63784f66e27157a468bb.mesh"
+
+[deps]
+
+files=["res://.godot/imported/road-end-barrier.obj-7ccfddc2c2ce63784f66e27157a468bb.mesh"]
+
+source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-end-barrier.obj"
+dest_files=["res://.godot/imported/road-end-barrier.obj-7ccfddc2c2ce63784f66e27157a468bb.mesh", "res://.godot/imported/road-end-barrier.obj-7ccfddc2c2ce63784f66e27157a468bb.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
