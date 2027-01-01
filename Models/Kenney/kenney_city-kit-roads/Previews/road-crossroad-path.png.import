@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cdlomkmnxykrg"
-path="res://.godot/imported/road-crossroad-path.png-7cf132d3ed122bb36c4906fb64d81bc1.ctex"
+path="res://.godot/imported/road-crossroad-path.png-91d933acef46f21f38d2445a42214815.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/road-crossroad-path.png"
-dest_files=["res://.godot/imported/road-crossroad-path.png-7cf132d3ed122bb36c4906fb64d81bc1.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/road-crossroad-path.png"
+dest_files=["res://.godot/imported/road-crossroad-path.png-91d933acef46f21f38d2445a42214815.ctex"]
 
 [params]
 

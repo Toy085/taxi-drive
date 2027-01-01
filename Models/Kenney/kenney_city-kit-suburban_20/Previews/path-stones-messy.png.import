@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://carwnvelspquu"
-path="res://.godot/imported/path-stones-messy.png-27dbf9a9c5c0f5ff96ca755d50cf8ef3.ctex"
+path="res://.godot/imported/path-stones-messy.png-f5921a4089479cc47fba45c37c4f5f91.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Previews/path-stones-messy.png"
-dest_files=["res://.godot/imported/path-stones-messy.png-27dbf9a9c5c0f5ff96ca755d50cf8ef3.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Previews/path-stones-messy.png"
+dest_files=["res://.godot/imported/path-stones-messy.png-f5921a4089479cc47fba45c37c4f5f91.ctex"]
 
 [params]
 

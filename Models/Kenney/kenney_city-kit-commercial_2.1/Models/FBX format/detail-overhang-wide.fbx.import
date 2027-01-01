@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cf0ueo8hm6tai"
-path="res://.godot/imported/detail-overhang-wide.fbx-970b33a6574c161e33aeb86947b511a1.scn"
+path="res://.godot/imported/detail-overhang-wide.fbx-531b318f461ac30dea9249e6a94d96be.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-commercial_2.1/Models/FBX format/detail-overhang-wide.fbx"
-dest_files=["res://.godot/imported/detail-overhang-wide.fbx-970b33a6574c161e33aeb86947b511a1.scn"]
+source_file="res://models/Kenney/kenney_city-kit-commercial_2.1/Models/FBX format/detail-overhang-wide.fbx"
+dest_files=["res://.godot/imported/detail-overhang-wide.fbx-531b318f461ac30dea9249e6a94d96be.scn"]
 
 [params]
 

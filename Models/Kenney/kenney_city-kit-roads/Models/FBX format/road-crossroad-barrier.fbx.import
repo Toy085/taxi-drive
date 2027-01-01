@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c123lvup4ouku"
-path="res://.godot/imported/road-crossroad-barrier.fbx-c21b9f80824d6d675b460062f5a850fb.scn"
+path="res://.godot/imported/road-crossroad-barrier.fbx-74d155bc0284074f91b254629cc92667.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-crossroad-barrier.fbx"
-dest_files=["res://.godot/imported/road-crossroad-barrier.fbx-c21b9f80824d6d675b460062f5a850fb.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-crossroad-barrier.fbx"
+dest_files=["res://.godot/imported/road-crossroad-barrier.fbx-74d155bc0284074f91b254629cc92667.scn"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://5eg0b6ss11s5"
-path="res://.godot/imported/chimney-basic.png-060177a4a7981ffa67c3d7a1fe7b0d3f.ctex"
+path="res://.godot/imported/chimney-basic.png-24ccd0ca2816c0bbd5e8feb3442b4877.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Previews/chimney-basic.png"
-dest_files=["res://.godot/imported/chimney-basic.png-060177a4a7981ffa67c3d7a1fe7b0d3f.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Previews/chimney-basic.png"
+dest_files=["res://.godot/imported/chimney-basic.png-24ccd0ca2816c0bbd5e8feb3442b4877.ctex"]
 
 [params]
 

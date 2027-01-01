@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dkuhxeg2vj6tm"
-path="res://.godot/imported/detail-awning.fbx-b383ef839e9de28ede85540ecf6b38cc.scn"
+path="res://.godot/imported/detail-awning.fbx-c55943e9ccd5e985f345b428899f107b.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-commercial_2.1/Models/FBX format/detail-awning.fbx"
-dest_files=["res://.godot/imported/detail-awning.fbx-b383ef839e9de28ede85540ecf6b38cc.scn"]
+source_file="res://models/Kenney/kenney_city-kit-commercial_2.1/Models/FBX format/detail-awning.fbx"
+dest_files=["res://.godot/imported/detail-awning.fbx-c55943e9ccd5e985f345b428899f107b.scn"]
 
 [params]
 

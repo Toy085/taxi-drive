@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://k3fdf5fxh8o"
-path="res://.godot/imported/dumpster.fbx-2321431d44b34a3886e6ca59b27503e3.scn"
+path="res://.godot/imported/dumpster.fbx-41b238a4e0549e51715f8518b5c4c204.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/dumpster.fbx"
-dest_files=["res://.godot/imported/dumpster.fbx-2321431d44b34a3886e6ca59b27503e3.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/dumpster.fbx"
+dest_files=["res://.godot/imported/dumpster.fbx-41b238a4e0549e51715f8518b5c4c204.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bba4afkqvq0cj"
-path="res://.godot/imported/chimney-small.fbx-1e0336b1efc828f2e108d0c9fbf60f9a.scn"
+path="res://.godot/imported/chimney-small.fbx-f814a07725d49f5a49372611250d1009.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Models/FBX format/chimney-small.fbx"
-dest_files=["res://.godot/imported/chimney-small.fbx-1e0336b1efc828f2e108d0c9fbf60f9a.scn"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Models/FBX format/chimney-small.fbx"
+dest_files=["res://.godot/imported/chimney-small.fbx-f814a07725d49f5a49372611250d1009.scn"]
 
 [params]
 

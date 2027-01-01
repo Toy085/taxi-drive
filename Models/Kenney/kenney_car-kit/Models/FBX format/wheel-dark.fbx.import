@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b7msrtsw06yj4"
-path="res://.godot/imported/wheel-dark.fbx-a66ee6ef07a715f53a07dbe4a9727b1d.scn"
+path="res://.godot/imported/wheel-dark.fbx-b7bd1c4e986b5f613f96e9b82346a966.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/FBX format/wheel-dark.fbx"
-dest_files=["res://.godot/imported/wheel-dark.fbx-a66ee6ef07a715f53a07dbe4a9727b1d.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/FBX format/wheel-dark.fbx"
+dest_files=["res://.godot/imported/wheel-dark.fbx-b7bd1c4e986b5f613f96e9b82346a966.scn"]
 
 [params]
 

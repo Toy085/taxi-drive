@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://btlmj4r4vktnc"
-path="res://.godot/imported/road-slant-flat-curve.png-15c9fa79371f0771b2e0c6f8b6127921.ctex"
+path="res://.godot/imported/road-slant-flat-curve.png-4c662a83fe716e0f9bc47d806c23bb65.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/road-slant-flat-curve.png"
-dest_files=["res://.godot/imported/road-slant-flat-curve.png-15c9fa79371f0771b2e0c6f8b6127921.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/road-slant-flat-curve.png"
+dest_files=["res://.godot/imported/road-slant-flat-curve.png-4c662a83fe716e0f9bc47d806c23bb65.ctex"]
 
 [params]
 

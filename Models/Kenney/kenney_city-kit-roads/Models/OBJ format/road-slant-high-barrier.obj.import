@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://db84oodwtcypr"
-path="res://.godot/imported/road-slant-high-barrier.obj-6f265592559bb686bce433972a089b00.mesh"
+path="res://.godot/imported/road-slant-high-barrier.obj-5a3a49b86cf802858024023b0b59044c.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-slant-high-barrier.obj-6f265592559bb686bce433972a089b00.mesh"]
+files=["res://.godot/imported/road-slant-high-barrier.obj-5a3a49b86cf802858024023b0b59044c.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-slant-high-barrier.obj"
-dest_files=["res://.godot/imported/road-slant-high-barrier.obj-6f265592559bb686bce433972a089b00.mesh", "res://.godot/imported/road-slant-high-barrier.obj-6f265592559bb686bce433972a089b00.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-slant-high-barrier.obj"
+dest_files=["res://.godot/imported/road-slant-high-barrier.obj-5a3a49b86cf802858024023b0b59044c.mesh", "res://.godot/imported/road-slant-high-barrier.obj-5a3a49b86cf802858024023b0b59044c.mesh"]
 
 [params]
 

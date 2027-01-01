@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dygy8kacunip5"
-path="res://.godot/imported/truck-flat.obj-4dfebb0ba22207d7ccd277fa2da652e4.mesh"
+path="res://.godot/imported/truck-flat.obj-d202c6b7c610afdcbf90ccccab72562e.mesh"
 
 [deps]
 
-files=["res://.godot/imported/truck-flat.obj-4dfebb0ba22207d7ccd277fa2da652e4.mesh"]
+files=["res://.godot/imported/truck-flat.obj-d202c6b7c610afdcbf90ccccab72562e.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/truck-flat.obj"
-dest_files=["res://.godot/imported/truck-flat.obj-4dfebb0ba22207d7ccd277fa2da652e4.mesh", "res://.godot/imported/truck-flat.obj-4dfebb0ba22207d7ccd277fa2da652e4.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/truck-flat.obj"
+dest_files=["res://.godot/imported/truck-flat.obj-d202c6b7c610afdcbf90ccccab72562e.mesh", "res://.godot/imported/truck-flat.obj-d202c6b7c610afdcbf90ccccab72562e.mesh"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://be44fex00s77k"
-path="res://.godot/imported/shipping-container-b.png-406ef8ed7a2fef7659b873fe3d2c2a34.ctex"
+path="res://.godot/imported/shipping-container-b.png-6bfa53acf3fa6074991bc2ee7ba8a8c6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Previews/shipping-container-b.png"
-dest_files=["res://.godot/imported/shipping-container-b.png-406ef8ed7a2fef7659b873fe3d2c2a34.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Previews/shipping-container-b.png"
+dest_files=["res://.godot/imported/shipping-container-b.png-6bfa53acf3fa6074991bc2ee7ba8a8c6.ctex"]
 
 [params]
 

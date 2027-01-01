@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bh6txgkk32bbs"
-path="res://.godot/imported/garbage-truck.obj-b48629cbb4c46d4910fa8d3cfeabf9a5.mesh"
+path="res://.godot/imported/garbage-truck.obj-5c15ecac8343c4ac45f290b6fa2d5b37.mesh"
 
 [deps]
 
-files=["res://.godot/imported/garbage-truck.obj-b48629cbb4c46d4910fa8d3cfeabf9a5.mesh"]
+files=["res://.godot/imported/garbage-truck.obj-5c15ecac8343c4ac45f290b6fa2d5b37.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/garbage-truck.obj"
-dest_files=["res://.godot/imported/garbage-truck.obj-b48629cbb4c46d4910fa8d3cfeabf9a5.mesh", "res://.godot/imported/garbage-truck.obj-b48629cbb4c46d4910fa8d3cfeabf9a5.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/garbage-truck.obj"
+dest_files=["res://.godot/imported/garbage-truck.obj-5c15ecac8343c4ac45f290b6fa2d5b37.mesh", "res://.godot/imported/garbage-truck.obj-5c15ecac8343c4ac45f290b6fa2d5b37.mesh"]
 
 [params]
 

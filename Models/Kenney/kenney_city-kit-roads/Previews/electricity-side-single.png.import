@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cgp4v374abkm5"
-path="res://.godot/imported/electricity-side-single.png-6439715e60730e6c98f75d383afe0a6e.ctex"
+path="res://.godot/imported/electricity-side-single.png-2eadad35fe112e029fe5eda53d882778.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/electricity-side-single.png"
-dest_files=["res://.godot/imported/electricity-side-single.png-6439715e60730e6c98f75d383afe0a6e.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/electricity-side-single.png"
+dest_files=["res://.godot/imported/electricity-side-single.png-2eadad35fe112e029fe5eda53d882778.ctex"]
 
 [params]
 

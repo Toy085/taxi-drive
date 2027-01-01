@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dw6kie0s2n8wn"
-path="res://.godot/imported/road-curve-intersection.glb-b85dbb883c08f1917dce40d0067ab352.scn"
+path="res://.godot/imported/road-curve-intersection.glb-ee91c18cb0a314e2823c042e7fbcde67.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/road-curve-intersection.glb"
-dest_files=["res://.godot/imported/road-curve-intersection.glb-b85dbb883c08f1917dce40d0067ab352.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/road-curve-intersection.glb"
+dest_files=["res://.godot/imported/road-curve-intersection.glb-ee91c18cb0a314e2823c042e7fbcde67.scn"]
 
 [params]
 

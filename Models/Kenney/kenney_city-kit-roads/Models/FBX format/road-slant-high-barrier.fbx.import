@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://u5ktwde8s4o8"
-path="res://.godot/imported/road-slant-high-barrier.fbx-fa527ad36d841aba4e0c5f278e6f4448.scn"
+path="res://.godot/imported/road-slant-high-barrier.fbx-0e471a34db3cab0e538c4c56fd0854bc.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-slant-high-barrier.fbx"
-dest_files=["res://.godot/imported/road-slant-high-barrier.fbx-fa527ad36d841aba4e0c5f278e6f4448.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-slant-high-barrier.fbx"
+dest_files=["res://.godot/imported/road-slant-high-barrier.fbx-0e471a34db3cab0e538c4c56fd0854bc.scn"]
 
 [params]
 

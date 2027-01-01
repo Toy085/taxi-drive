@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dttiujcmmyeo3"
-path="res://.godot/imported/road-end-round-barrier.png-74ec89add03ec712c49fa5f94223084e.ctex"
+path="res://.godot/imported/road-end-round-barrier.png-f9b4a4f6c0b7573bc63d66194782be5e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/road-end-round-barrier.png"
-dest_files=["res://.godot/imported/road-end-round-barrier.png-74ec89add03ec712c49fa5f94223084e.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/road-end-round-barrier.png"
+dest_files=["res://.godot/imported/road-end-round-barrier.png-f9b4a4f6c0b7573bc63d66194782be5e.ctex"]
 
 [params]
 

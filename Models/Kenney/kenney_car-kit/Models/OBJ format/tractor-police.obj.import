@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bev3rxic8st7k"
-path="res://.godot/imported/tractor-police.obj-43e93bc255d8d74188efe5558757b5cb.mesh"
+path="res://.godot/imported/tractor-police.obj-d9970fdf347c5a5024fdf56f69898ed9.mesh"
 
 [deps]
 
-files=["res://.godot/imported/tractor-police.obj-43e93bc255d8d74188efe5558757b5cb.mesh"]
+files=["res://.godot/imported/tractor-police.obj-d9970fdf347c5a5024fdf56f69898ed9.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/tractor-police.obj"
-dest_files=["res://.godot/imported/tractor-police.obj-43e93bc255d8d74188efe5558757b5cb.mesh", "res://.godot/imported/tractor-police.obj-43e93bc255d8d74188efe5558757b5cb.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/tractor-police.obj"
+dest_files=["res://.godot/imported/tractor-police.obj-d9970fdf347c5a5024fdf56f69898ed9.mesh", "res://.godot/imported/tractor-police.obj-d9970fdf347c5a5024fdf56f69898ed9.mesh"]
 
 [params]
 

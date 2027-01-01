@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cbfbhwxba50hn"
-path="res://.godot/imported/debris-door-window.obj-cf7fa78f5b1218cf37d78488dc8c0fa8.mesh"
+path="res://.godot/imported/debris-door-window.obj-5e2046aa98e25775d8e2c08f82ac66bc.mesh"
 
 [deps]
 
-files=["res://.godot/imported/debris-door-window.obj-cf7fa78f5b1218cf37d78488dc8c0fa8.mesh"]
+files=["res://.godot/imported/debris-door-window.obj-5e2046aa98e25775d8e2c08f82ac66bc.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/debris-door-window.obj"
-dest_files=["res://.godot/imported/debris-door-window.obj-cf7fa78f5b1218cf37d78488dc8c0fa8.mesh", "res://.godot/imported/debris-door-window.obj-cf7fa78f5b1218cf37d78488dc8c0fa8.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/debris-door-window.obj"
+dest_files=["res://.godot/imported/debris-door-window.obj-5e2046aa98e25775d8e2c08f82ac66bc.mesh", "res://.godot/imported/debris-door-window.obj-5e2046aa98e25775d8e2c08f82ac66bc.mesh"]
 
 [params]
 

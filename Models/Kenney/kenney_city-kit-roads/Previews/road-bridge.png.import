@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dr3it65q4ib8n"
-path="res://.godot/imported/road-bridge.png-41e692a9a6894007ab02ac4ea366392d.ctex"
+path="res://.godot/imported/road-bridge.png-874e6878d2bde61b129e2194ad845278.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/road-bridge.png"
-dest_files=["res://.godot/imported/road-bridge.png-41e692a9a6894007ab02ac4ea366392d.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/road-bridge.png"
+dest_files=["res://.godot/imported/road-bridge.png-874e6878d2bde61b129e2194ad845278.ctex"]
 
 [params]
 

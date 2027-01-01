@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://1wwsgbs3fosv"
-path="res://.godot/imported/planter.obj-4e176d23b3fb60369436ed1261f3e6b8.mesh"
+path="res://.godot/imported/planter.obj-112a6dfd148c125acc2f26b1e118369e.mesh"
 
 [deps]
 
-files=["res://.godot/imported/planter.obj-4e176d23b3fb60369436ed1261f3e6b8.mesh"]
+files=["res://.godot/imported/planter.obj-112a6dfd148c125acc2f26b1e118369e.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Models/OBJ format/planter.obj"
-dest_files=["res://.godot/imported/planter.obj-4e176d23b3fb60369436ed1261f3e6b8.mesh", "res://.godot/imported/planter.obj-4e176d23b3fb60369436ed1261f3e6b8.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Models/OBJ format/planter.obj"
+dest_files=["res://.godot/imported/planter.obj-112a6dfd148c125acc2f26b1e118369e.mesh", "res://.godot/imported/planter.obj-112a6dfd148c125acc2f26b1e118369e.mesh"]
 
 [params]
 

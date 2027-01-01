@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://ca7dgrkj26gu3"
-path="res://.godot/imported/road-curve.obj-f0e5ebe432ba1f6702600f636db2d921.mesh"
+path="res://.godot/imported/road-curve.obj-9b2b0ec6bc2ff87389209ad969604c40.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-curve.obj-f0e5ebe432ba1f6702600f636db2d921.mesh"]
+files=["res://.godot/imported/road-curve.obj-9b2b0ec6bc2ff87389209ad969604c40.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-curve.obj"
-dest_files=["res://.godot/imported/road-curve.obj-f0e5ebe432ba1f6702600f636db2d921.mesh", "res://.godot/imported/road-curve.obj-f0e5ebe432ba1f6702600f636db2d921.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-curve.obj"
+dest_files=["res://.godot/imported/road-curve.obj-9b2b0ec6bc2ff87389209ad969604c40.mesh", "res://.godot/imported/road-curve.obj-9b2b0ec6bc2ff87389209ad969604c40.mesh"]
 
 [params]
 

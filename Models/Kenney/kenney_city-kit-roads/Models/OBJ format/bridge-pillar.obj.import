@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cxn8bq3xfct55"
-path="res://.godot/imported/bridge-pillar.obj-1f13861c257e77c93d8a23b82571a294.mesh"
+path="res://.godot/imported/bridge-pillar.obj-bc1886bab14ad7dc71a4aab821ce3bb3.mesh"
 
 [deps]
 
-files=["res://.godot/imported/bridge-pillar.obj-1f13861c257e77c93d8a23b82571a294.mesh"]
+files=["res://.godot/imported/bridge-pillar.obj-bc1886bab14ad7dc71a4aab821ce3bb3.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/bridge-pillar.obj"
-dest_files=["res://.godot/imported/bridge-pillar.obj-1f13861c257e77c93d8a23b82571a294.mesh", "res://.godot/imported/bridge-pillar.obj-1f13861c257e77c93d8a23b82571a294.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/bridge-pillar.obj"
+dest_files=["res://.godot/imported/bridge-pillar.obj-bc1886bab14ad7dc71a4aab821ce3bb3.mesh", "res://.godot/imported/bridge-pillar.obj-bc1886bab14ad7dc71a4aab821ce3bb3.mesh"]
 
 [params]
 

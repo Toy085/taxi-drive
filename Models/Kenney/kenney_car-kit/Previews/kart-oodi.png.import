@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bwd156xldpolu"
-path="res://.godot/imported/kart-oodi.png-366d423f4094cc4c261b36ea9d7de3cc.ctex"
+path="res://.godot/imported/kart-oodi.png-41c8aa57b55af83ca86be90fc984ccaf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Previews/kart-oodi.png"
-dest_files=["res://.godot/imported/kart-oodi.png-366d423f4094cc4c261b36ea9d7de3cc.ctex"]
+source_file="res://models/Kenney/kenney_car-kit/Previews/kart-oodi.png"
+dest_files=["res://.godot/imported/kart-oodi.png-41c8aa57b55af83ca86be90fc984ccaf.ctex"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://xmns4x7dmwfp"
-path="res://.godot/imported/debris-tire.obj-085809d825bc37394db1c6cef3422f2c.mesh"
+path="res://.godot/imported/debris-tire.obj-c036e6d9b1f435fa9c308e07f379a295.mesh"
 
 [deps]
 
-files=["res://.godot/imported/debris-tire.obj-085809d825bc37394db1c6cef3422f2c.mesh"]
+files=["res://.godot/imported/debris-tire.obj-c036e6d9b1f435fa9c308e07f379a295.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/debris-tire.obj"
-dest_files=["res://.godot/imported/debris-tire.obj-085809d825bc37394db1c6cef3422f2c.mesh", "res://.godot/imported/debris-tire.obj-085809d825bc37394db1c6cef3422f2c.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/debris-tire.obj"
+dest_files=["res://.godot/imported/debris-tire.obj-c036e6d9b1f435fa9c308e07f379a295.mesh", "res://.godot/imported/debris-tire.obj-c036e6d9b1f435fa9c308e07f379a295.mesh"]
 
 [params]
 

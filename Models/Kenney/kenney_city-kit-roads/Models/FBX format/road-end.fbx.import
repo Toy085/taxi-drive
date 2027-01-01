@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://oorm0idr70tf"
-path="res://.godot/imported/road-end.fbx-b3992dea0d7f8255c16c1b91e0da3293.scn"
+path="res://.godot/imported/road-end.fbx-ad611cdb2b35eec4d6a240354f49637b.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-end.fbx"
-dest_files=["res://.godot/imported/road-end.fbx-b3992dea0d7f8255c16c1b91e0da3293.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-end.fbx"
+dest_files=["res://.godot/imported/road-end.fbx-ad611cdb2b35eec4d6a240354f49637b.scn"]
 
 [params]
 

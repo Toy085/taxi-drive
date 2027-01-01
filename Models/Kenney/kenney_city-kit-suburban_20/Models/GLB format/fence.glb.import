@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bi5dshebjyc88"
-path="res://.godot/imported/fence.glb-ba2c82fc2486b0c02d3c298ac52ea544.scn"
+path="res://.godot/imported/fence.glb-1b132f8282fdf1a3657b6bf168f30d18.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Models/GLB format/fence.glb"
-dest_files=["res://.godot/imported/fence.glb-ba2c82fc2486b0c02d3c298ac52ea544.scn"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Models/GLB format/fence.glb"
+dest_files=["res://.godot/imported/fence.glb-1b132f8282fdf1a3657b6bf168f30d18.scn"]
 
 [params]
 

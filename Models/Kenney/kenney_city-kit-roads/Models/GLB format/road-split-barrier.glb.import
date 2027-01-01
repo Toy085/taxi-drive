@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bj3erxh6rw5yb"
-path="res://.godot/imported/road-split-barrier.glb-8a41f68920b8810888baeb9b7ff37af0.scn"
+path="res://.godot/imported/road-split-barrier.glb-5d9be6e6230819ac3468884ed35aa9d3.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/road-split-barrier.glb"
-dest_files=["res://.godot/imported/road-split-barrier.glb-8a41f68920b8810888baeb9b7ff37af0.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/road-split-barrier.glb"
+dest_files=["res://.godot/imported/road-split-barrier.glb-5d9be6e6230819ac3468884ed35aa9d3.scn"]
 
 [params]
 

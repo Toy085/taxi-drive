@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c5xjuqga5cftd"
-path="res://.godot/imported/solar-panel-landscape-group.glb-14b54287e7dd395e0e9dea1e5f869e04.scn"
+path="res://.godot/imported/solar-panel-landscape-group.glb-df251666215689f78dfa0430da74ed49.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Models/GLB format/solar-panel-landscape-group.glb"
-dest_files=["res://.godot/imported/solar-panel-landscape-group.glb-14b54287e7dd395e0e9dea1e5f869e04.scn"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Models/GLB format/solar-panel-landscape-group.glb"
+dest_files=["res://.godot/imported/solar-panel-landscape-group.glb-df251666215689f78dfa0430da74ed49.scn"]
 
 [params]
 

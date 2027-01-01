@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bpqrter0nmuhl"
-path="res://.godot/imported/road-driveway-single-barrier.glb-98eace079e037e5519a82c714bff2026.scn"
+path="res://.godot/imported/road-driveway-single-barrier.glb-2d60983003db8b2bb16ab076a4ad5a7d.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/road-driveway-single-barrier.glb"
-dest_files=["res://.godot/imported/road-driveway-single-barrier.glb-98eace079e037e5519a82c714bff2026.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/road-driveway-single-barrier.glb"
+dest_files=["res://.godot/imported/road-driveway-single-barrier.glb-2d60983003db8b2bb16ab076a4ad5a7d.scn"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b2eoqple3mnkh"
-path="res://.godot/imported/building-type-n.obj-6f5452be5f30b8b8a9c65aa9ba832dde.mesh"
+path="res://.godot/imported/building-type-n.obj-04aacb899f0f7bf92669bbbafb291bac.mesh"
 
 [deps]
 
-files=["res://.godot/imported/building-type-n.obj-6f5452be5f30b8b8a9c65aa9ba832dde.mesh"]
+files=["res://.godot/imported/building-type-n.obj-04aacb899f0f7bf92669bbbafb291bac.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Models/OBJ format/building-type-n.obj"
-dest_files=["res://.godot/imported/building-type-n.obj-6f5452be5f30b8b8a9c65aa9ba832dde.mesh", "res://.godot/imported/building-type-n.obj-6f5452be5f30b8b8a9c65aa9ba832dde.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Models/OBJ format/building-type-n.obj"
+dest_files=["res://.godot/imported/building-type-n.obj-04aacb899f0f7bf92669bbbafb291bac.mesh", "res://.godot/imported/building-type-n.obj-04aacb899f0f7bf92669bbbafb291bac.mesh"]
 
 [params]
 

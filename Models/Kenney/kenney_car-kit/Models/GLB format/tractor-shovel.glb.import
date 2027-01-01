@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://csby4lnfrr0dm"
-path="res://.godot/imported/tractor-shovel.glb-dfff9ff9fd1f2379f8f63ce57f7f025b.scn"
+path="res://.godot/imported/tractor-shovel.glb-6e76b24b1f3f99b9f5f9494a047a6a36.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/GLB format/tractor-shovel.glb"
-dest_files=["res://.godot/imported/tractor-shovel.glb-dfff9ff9fd1f2379f8f63ce57f7f025b.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/GLB format/tractor-shovel.glb"
+dest_files=["res://.godot/imported/tractor-shovel.glb-6e76b24b1f3f99b9f5f9494a047a6a36.scn"]
 
 [params]
 

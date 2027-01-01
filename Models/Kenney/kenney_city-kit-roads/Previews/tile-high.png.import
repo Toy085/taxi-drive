@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bioj53r32s6ix"
-path="res://.godot/imported/tile-high.png-fc9c2034993511c7ab18827eb2646513.ctex"
+path="res://.godot/imported/tile-high.png-6bf8ebc90c87bdcc053602fc4f0ade26.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/tile-high.png"
-dest_files=["res://.godot/imported/tile-high.png-fc9c2034993511c7ab18827eb2646513.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/tile-high.png"
+dest_files=["res://.godot/imported/tile-high.png-6bf8ebc90c87bdcc053602fc4f0ade26.ctex"]
 
 [params]
 

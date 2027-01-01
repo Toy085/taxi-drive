@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dajs5dsohtc4b"
-path="res://.godot/imported/sedan-sports.png-f71d52a6d04b56460d7f118fbdccdc4f.ctex"
+path="res://.godot/imported/sedan-sports.png-d0c24a441c69076c8b9766ac30b053fb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Previews/sedan-sports.png"
-dest_files=["res://.godot/imported/sedan-sports.png-f71d52a6d04b56460d7f118fbdccdc4f.ctex"]
+source_file="res://models/Kenney/kenney_car-kit/Previews/sedan-sports.png"
+dest_files=["res://.godot/imported/sedan-sports.png-d0c24a441c69076c8b9766ac30b053fb.ctex"]
 
 [params]
 

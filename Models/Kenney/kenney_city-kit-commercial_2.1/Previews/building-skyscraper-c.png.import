@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b6njjxhco5hdl"
-path="res://.godot/imported/building-skyscraper-c.png-ecf6e13ced4ef9adf08c24a5d2c966c3.ctex"
+path="res://.godot/imported/building-skyscraper-c.png-3c3ab21fd6e2a731e56b6a567101b5ea.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-commercial_2.1/Previews/building-skyscraper-c.png"
-dest_files=["res://.godot/imported/building-skyscraper-c.png-ecf6e13ced4ef9adf08c24a5d2c966c3.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-commercial_2.1/Previews/building-skyscraper-c.png"
+dest_files=["res://.godot/imported/building-skyscraper-c.png-3c3ab21fd6e2a731e56b6a567101b5ea.ctex"]
 
 [params]
 

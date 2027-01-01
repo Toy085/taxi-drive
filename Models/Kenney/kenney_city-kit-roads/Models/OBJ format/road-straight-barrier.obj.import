@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://npwqv7mtk5yc"
-path="res://.godot/imported/road-straight-barrier.obj-7a22639cf66c354f64aba4830cda760f.mesh"
+path="res://.godot/imported/road-straight-barrier.obj-9f059c763758c92e7ffe2a353e52bf38.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-straight-barrier.obj-7a22639cf66c354f64aba4830cda760f.mesh"]
+files=["res://.godot/imported/road-straight-barrier.obj-9f059c763758c92e7ffe2a353e52bf38.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-straight-barrier.obj"
-dest_files=["res://.godot/imported/road-straight-barrier.obj-7a22639cf66c354f64aba4830cda760f.mesh", "res://.godot/imported/road-straight-barrier.obj-7a22639cf66c354f64aba4830cda760f.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-straight-barrier.obj"
+dest_files=["res://.godot/imported/road-straight-barrier.obj-9f059c763758c92e7ffe2a353e52bf38.mesh", "res://.godot/imported/road-straight-barrier.obj-9f059c763758c92e7ffe2a353e52bf38.mesh"]
 
 [params]
 

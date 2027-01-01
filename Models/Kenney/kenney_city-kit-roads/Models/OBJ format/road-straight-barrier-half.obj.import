@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://uqbbgb8kwe34"
-path="res://.godot/imported/road-straight-barrier-half.obj-08fa426bac0271453ebe5e2520e4b425.mesh"
+path="res://.godot/imported/road-straight-barrier-half.obj-c83170c652053ad6a15d8a46eb99c488.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-straight-barrier-half.obj-08fa426bac0271453ebe5e2520e4b425.mesh"]
+files=["res://.godot/imported/road-straight-barrier-half.obj-c83170c652053ad6a15d8a46eb99c488.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-straight-barrier-half.obj"
-dest_files=["res://.godot/imported/road-straight-barrier-half.obj-08fa426bac0271453ebe5e2520e4b425.mesh", "res://.godot/imported/road-straight-barrier-half.obj-08fa426bac0271453ebe5e2520e4b425.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-straight-barrier-half.obj"
+dest_files=["res://.godot/imported/road-straight-barrier-half.obj-c83170c652053ad6a15d8a46eb99c488.mesh", "res://.godot/imported/road-straight-barrier-half.obj-c83170c652053ad6a15d8a46eb99c488.mesh"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://xgr02le5fmy3"
-path="res://.godot/imported/road-intersection.png-006ad77f34a3593185d644556b1a0277.ctex"
+path="res://.godot/imported/road-intersection.png-f022a684397de86350de6975c5dc6c7a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/road-intersection.png"
-dest_files=["res://.godot/imported/road-intersection.png-006ad77f34a3593185d644556b1a0277.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/road-intersection.png"
+dest_files=["res://.godot/imported/road-intersection.png-f022a684397de86350de6975c5dc6c7a.ctex"]
 
 [params]
 

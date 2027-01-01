@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d0qk07f6gj4n4"
-path="res://.godot/imported/construction-light.glb-1a21aeb793bd94edf17839f779699cc9.scn"
+path="res://.godot/imported/construction-light.glb-b60b26f3b60477698a4d094388706174.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/construction-light.glb"
-dest_files=["res://.godot/imported/construction-light.glb-1a21aeb793bd94edf17839f779699cc9.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/construction-light.glb"
+dest_files=["res://.godot/imported/construction-light.glb-b60b26f3b60477698a4d094388706174.scn"]
 
 [params]
 

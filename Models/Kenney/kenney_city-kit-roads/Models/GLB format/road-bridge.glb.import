@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dlvogl6rtx8yu"
-path="res://.godot/imported/road-bridge.glb-942141266d26194135b6b690c32fe3a0.scn"
+path="res://.godot/imported/road-bridge.glb-c3761c688ccb38b511926530e008883f.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/road-bridge.glb"
-dest_files=["res://.godot/imported/road-bridge.glb-942141266d26194135b6b690c32fe3a0.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/road-bridge.glb"
+dest_files=["res://.godot/imported/road-bridge.glb-c3761c688ccb38b511926530e008883f.scn"]
 
 [params]
 

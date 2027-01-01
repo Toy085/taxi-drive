@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dwnto7buarebx"
-path="res://.godot/imported/road-slant-flat-curve.obj-4a984e4e622d6d6f7470c4d5837177cf.mesh"
+path="res://.godot/imported/road-slant-flat-curve.obj-2e360971b7bc61cc3927fdabfe693873.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-slant-flat-curve.obj-4a984e4e622d6d6f7470c4d5837177cf.mesh"]
+files=["res://.godot/imported/road-slant-flat-curve.obj-2e360971b7bc61cc3927fdabfe693873.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-slant-flat-curve.obj"
-dest_files=["res://.godot/imported/road-slant-flat-curve.obj-4a984e4e622d6d6f7470c4d5837177cf.mesh", "res://.godot/imported/road-slant-flat-curve.obj-4a984e4e622d6d6f7470c4d5837177cf.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-slant-flat-curve.obj"
+dest_files=["res://.godot/imported/road-slant-flat-curve.obj-2e360971b7bc61cc3927fdabfe693873.mesh", "res://.godot/imported/road-slant-flat-curve.obj-2e360971b7bc61cc3927fdabfe693873.mesh"]
 
 [params]
 

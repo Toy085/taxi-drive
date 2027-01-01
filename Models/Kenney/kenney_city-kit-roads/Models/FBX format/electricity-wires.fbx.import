@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://0cnyahlk5y7n"
-path="res://.godot/imported/electricity-wires.fbx-994863ac1164a30a8d421544b75cdc9f.scn"
+path="res://.godot/imported/electricity-wires.fbx-bd1c98d1775b1bb13cb1afb939d6a674.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/electricity-wires.fbx"
-dest_files=["res://.godot/imported/electricity-wires.fbx-994863ac1164a30a8d421544b75cdc9f.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/electricity-wires.fbx"
+dest_files=["res://.godot/imported/electricity-wires.fbx-bd1c98d1775b1bb13cb1afb939d6a674.scn"]
 
 [params]
 

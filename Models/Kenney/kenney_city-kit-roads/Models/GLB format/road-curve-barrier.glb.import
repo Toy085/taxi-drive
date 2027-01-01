@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cggsteoofnqq2"
-path="res://.godot/imported/road-curve-barrier.glb-87381f907f5bb3ea545aa6dfb2c311b1.scn"
+path="res://.godot/imported/road-curve-barrier.glb-9772e1923ceba7243098a96ca36a4166.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/road-curve-barrier.glb"
-dest_files=["res://.godot/imported/road-curve-barrier.glb-87381f907f5bb3ea545aa6dfb2c311b1.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/road-curve-barrier.glb"
+dest_files=["res://.godot/imported/road-curve-barrier.glb-9772e1923ceba7243098a96ca36a4166.scn"]
 
 [params]
 

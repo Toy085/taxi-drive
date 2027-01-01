@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://byxif5jd6yi1e"
-path="res://.godot/imported/path-long.png-cedac1563febe9e1f3dc84ba875b1d86.ctex"
+path="res://.godot/imported/path-long.png-fab0a6d04116be6a4c0c7c5e7edefcb1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Previews/path-long.png"
-dest_files=["res://.godot/imported/path-long.png-cedac1563febe9e1f3dc84ba875b1d86.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Previews/path-long.png"
+dest_files=["res://.godot/imported/path-long.png-fab0a6d04116be6a4c0c7c5e7edefcb1.ctex"]
 
 [params]
 

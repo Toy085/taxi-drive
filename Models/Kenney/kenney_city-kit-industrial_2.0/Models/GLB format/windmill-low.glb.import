@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dplkcxhi5rp2c"
-path="res://.godot/imported/windmill-low.glb-04ab08344f702b80b8db31f58147827f.scn"
+path="res://.godot/imported/windmill-low.glb-23b9bc62060ccc1a5b724088f1bcf541.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Models/GLB format/windmill-low.glb"
-dest_files=["res://.godot/imported/windmill-low.glb-04ab08344f702b80b8db31f58147827f.scn"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Models/GLB format/windmill-low.glb"
+dest_files=["res://.godot/imported/windmill-low.glb-23b9bc62060ccc1a5b724088f1bcf541.scn"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://5y111cedxtp8"
-path="res://.godot/imported/traffic-light-object-hanging.obj-1ed35691c100c596f88a488ba55a44ea.mesh"
+path="res://.godot/imported/traffic-light-object-hanging.obj-edd40a81f6d0dca66e7a1cd206087638.mesh"
 
 [deps]
 
-files=["res://.godot/imported/traffic-light-object-hanging.obj-1ed35691c100c596f88a488ba55a44ea.mesh"]
+files=["res://.godot/imported/traffic-light-object-hanging.obj-edd40a81f6d0dca66e7a1cd206087638.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/traffic-light-object-hanging.obj"
-dest_files=["res://.godot/imported/traffic-light-object-hanging.obj-1ed35691c100c596f88a488ba55a44ea.mesh", "res://.godot/imported/traffic-light-object-hanging.obj-1ed35691c100c596f88a488ba55a44ea.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/traffic-light-object-hanging.obj"
+dest_files=["res://.godot/imported/traffic-light-object-hanging.obj-edd40a81f6d0dca66e7a1cd206087638.mesh", "res://.godot/imported/traffic-light-object-hanging.obj-edd40a81f6d0dca66e7a1cd206087638.mesh"]
 
 [params]
 

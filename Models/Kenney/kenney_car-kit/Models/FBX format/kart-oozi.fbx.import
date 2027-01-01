@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://up5l1hakuyle"
-path="res://.godot/imported/kart-oozi.fbx-464efaffa985130f4f017c0c02988abe.scn"
+path="res://.godot/imported/kart-oozi.fbx-5cf8425682ef190b2bb10da864a4a8d0.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/FBX format/kart-oozi.fbx"
-dest_files=["res://.godot/imported/kart-oozi.fbx-464efaffa985130f4f017c0c02988abe.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/FBX format/kart-oozi.fbx"
+dest_files=["res://.godot/imported/kart-oozi.fbx-5cf8425682ef190b2bb10da864a4a8d0.scn"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dotp7115s3xxn"
-path="res://.godot/imported/road-bend-square.obj-55f376730a0c7d8fb9264a5a10d37643.mesh"
+path="res://.godot/imported/road-bend-square.obj-b1795e9255f995ef8fe90851a33bc835.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-bend-square.obj-55f376730a0c7d8fb9264a5a10d37643.mesh"]
+files=["res://.godot/imported/road-bend-square.obj-b1795e9255f995ef8fe90851a33bc835.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-bend-square.obj"
-dest_files=["res://.godot/imported/road-bend-square.obj-55f376730a0c7d8fb9264a5a10d37643.mesh", "res://.godot/imported/road-bend-square.obj-55f376730a0c7d8fb9264a5a10d37643.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-bend-square.obj"
+dest_files=["res://.godot/imported/road-bend-square.obj-b1795e9255f995ef8fe90851a33bc835.mesh", "res://.godot/imported/road-bend-square.obj-b1795e9255f995ef8fe90851a33bc835.mesh"]
 
 [params]
 

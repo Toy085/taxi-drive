@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://ba1fwefahqid8"
-path="res://.godot/imported/race-future.obj-d306b8bb3971065eaba44c1318f5b2f8.mesh"
+path="res://.godot/imported/race-future.obj-e88b7de57b5fabfdf8dd3520d9b8d4ca.mesh"
 
 [deps]
 
-files=["res://.godot/imported/race-future.obj-d306b8bb3971065eaba44c1318f5b2f8.mesh"]
+files=["res://.godot/imported/race-future.obj-e88b7de57b5fabfdf8dd3520d9b8d4ca.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/race-future.obj"
-dest_files=["res://.godot/imported/race-future.obj-d306b8bb3971065eaba44c1318f5b2f8.mesh", "res://.godot/imported/race-future.obj-d306b8bb3971065eaba44c1318f5b2f8.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/race-future.obj"
+dest_files=["res://.godot/imported/race-future.obj-e88b7de57b5fabfdf8dd3520d9b8d4ca.mesh", "res://.godot/imported/race-future.obj-e88b7de57b5fabfdf8dd3520d9b8d4ca.mesh"]
 
 [params]
 

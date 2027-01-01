@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://ckjeqegksdjde"
-path="res://.godot/imported/building-skyscraper-b.obj-f0de087616a56827eaad2924e5bacdbf.mesh"
+path="res://.godot/imported/building-skyscraper-b.obj-93bce8fe4461bc855bcc5780cff64724.mesh"
 
 [deps]
 
-files=["res://.godot/imported/building-skyscraper-b.obj-f0de087616a56827eaad2924e5bacdbf.mesh"]
+files=["res://.godot/imported/building-skyscraper-b.obj-93bce8fe4461bc855bcc5780cff64724.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-commercial_2.1/Models/OBJ format/building-skyscraper-b.obj"
-dest_files=["res://.godot/imported/building-skyscraper-b.obj-f0de087616a56827eaad2924e5bacdbf.mesh", "res://.godot/imported/building-skyscraper-b.obj-f0de087616a56827eaad2924e5bacdbf.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-commercial_2.1/Models/OBJ format/building-skyscraper-b.obj"
+dest_files=["res://.godot/imported/building-skyscraper-b.obj-93bce8fe4461bc855bcc5780cff64724.mesh", "res://.godot/imported/building-skyscraper-b.obj-93bce8fe4461bc855bcc5780cff64724.mesh"]
 
 [params]
 

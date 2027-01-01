@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://5mafwbakt1pm"
-path="res://.godot/imported/tractor.obj-c4cb39291eaf6e3e10ad8de6166d3a9f.mesh"
+path="res://.godot/imported/tractor.obj-c2e9ed91e9a2098f5eae01d7cd2417a9.mesh"
 
 [deps]
 
-files=["res://.godot/imported/tractor.obj-c4cb39291eaf6e3e10ad8de6166d3a9f.mesh"]
+files=["res://.godot/imported/tractor.obj-c2e9ed91e9a2098f5eae01d7cd2417a9.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/tractor.obj"
-dest_files=["res://.godot/imported/tractor.obj-c4cb39291eaf6e3e10ad8de6166d3a9f.mesh", "res://.godot/imported/tractor.obj-c4cb39291eaf6e3e10ad8de6166d3a9f.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/tractor.obj"
+dest_files=["res://.godot/imported/tractor.obj-c2e9ed91e9a2098f5eae01d7cd2417a9.mesh", "res://.godot/imported/tractor.obj-c2e9ed91e9a2098f5eae01d7cd2417a9.mesh"]
 
 [params]
 

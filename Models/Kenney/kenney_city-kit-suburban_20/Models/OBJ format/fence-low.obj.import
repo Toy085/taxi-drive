@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dmn7nm373lg3b"
-path="res://.godot/imported/fence-low.obj-74f160e1a72a172ae10270a0519027b8.mesh"
+path="res://.godot/imported/fence-low.obj-b08168e8b43e82d43f7bcb9881f00cc3.mesh"
 
 [deps]
 
-files=["res://.godot/imported/fence-low.obj-74f160e1a72a172ae10270a0519027b8.mesh"]
+files=["res://.godot/imported/fence-low.obj-b08168e8b43e82d43f7bcb9881f00cc3.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Models/OBJ format/fence-low.obj"
-dest_files=["res://.godot/imported/fence-low.obj-74f160e1a72a172ae10270a0519027b8.mesh", "res://.godot/imported/fence-low.obj-74f160e1a72a172ae10270a0519027b8.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Models/OBJ format/fence-low.obj"
+dest_files=["res://.godot/imported/fence-low.obj-b08168e8b43e82d43f7bcb9881f00cc3.mesh", "res://.godot/imported/fence-low.obj-b08168e8b43e82d43f7bcb9881f00cc3.mesh"]
 
 [params]
 

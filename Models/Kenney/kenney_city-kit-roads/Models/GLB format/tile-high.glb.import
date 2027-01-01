@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ml2q47jr2jfo"
-path="res://.godot/imported/tile-high.glb-1aae30aff9eea52ec3765903bfc04f2f.scn"
+path="res://.godot/imported/tile-high.glb-898f9368a9698de80d4266428b24adfb.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/tile-high.glb"
-dest_files=["res://.godot/imported/tile-high.glb-1aae30aff9eea52ec3765903bfc04f2f.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/tile-high.glb"
+dest_files=["res://.godot/imported/tile-high.glb-898f9368a9698de80d4266428b24adfb.scn"]
 
 [params]
 

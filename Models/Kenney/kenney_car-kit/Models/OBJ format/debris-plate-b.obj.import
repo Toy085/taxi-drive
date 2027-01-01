@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bxh3u8qkqmcfp"
-path="res://.godot/imported/debris-plate-b.obj-f98e9044a1eee819b93d545b1e307497.mesh"
+path="res://.godot/imported/debris-plate-b.obj-6aedd78b0782b7a79e210b665e90a3c8.mesh"
 
 [deps]
 
-files=["res://.godot/imported/debris-plate-b.obj-f98e9044a1eee819b93d545b1e307497.mesh"]
+files=["res://.godot/imported/debris-plate-b.obj-6aedd78b0782b7a79e210b665e90a3c8.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/debris-plate-b.obj"
-dest_files=["res://.godot/imported/debris-plate-b.obj-f98e9044a1eee819b93d545b1e307497.mesh", "res://.godot/imported/debris-plate-b.obj-f98e9044a1eee819b93d545b1e307497.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/debris-plate-b.obj"
+dest_files=["res://.godot/imported/debris-plate-b.obj-6aedd78b0782b7a79e210b665e90a3c8.mesh", "res://.godot/imported/debris-plate-b.obj-6aedd78b0782b7a79e210b665e90a3c8.mesh"]
 
 [params]
 

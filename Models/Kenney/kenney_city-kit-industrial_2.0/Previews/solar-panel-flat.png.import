@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bkv8ujul5ilmi"
-path="res://.godot/imported/solar-panel-flat.png-b63fd4c9e4ca4796a0f8d751e4fdd783.ctex"
+path="res://.godot/imported/solar-panel-flat.png-b13a42073ecef32579da1e1479343bb6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Previews/solar-panel-flat.png"
-dest_files=["res://.godot/imported/solar-panel-flat.png-b63fd4c9e4ca4796a0f8d751e4fdd783.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Previews/solar-panel-flat.png"
+dest_files=["res://.godot/imported/solar-panel-flat.png-b13a42073ecef32579da1e1479343bb6.ctex"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b5ikqxci5uug7"
-path="res://.godot/imported/road-driveway-double-barrier.glb-3db37b62c5d1784257f41cfc4758e98a.scn"
+path="res://.godot/imported/road-driveway-double-barrier.glb-070864353a81a6b66a7609a1dbafcd7e.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/road-driveway-double-barrier.glb"
-dest_files=["res://.godot/imported/road-driveway-double-barrier.glb-3db37b62c5d1784257f41cfc4758e98a.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/road-driveway-double-barrier.glb"
+dest_files=["res://.godot/imported/road-driveway-double-barrier.glb-070864353a81a6b66a7609a1dbafcd7e.scn"]
 
 [params]
 

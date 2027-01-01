@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d1alam1dryri6"
-path="res://.godot/imported/ambulance.png-4729a28882f3f7bf0b673bc16ca1de92.ctex"
+path="res://.godot/imported/ambulance.png-ad72cc1b46ea4081e79e3b687bc6a9cc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Previews/ambulance.png"
-dest_files=["res://.godot/imported/ambulance.png-4729a28882f3f7bf0b673bc16ca1de92.ctex"]
+source_file="res://models/Kenney/kenney_car-kit/Previews/ambulance.png"
+dest_files=["res://.godot/imported/ambulance.png-ad72cc1b46ea4081e79e3b687bc6a9cc.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://44teulkk5fow"
-path="res://.godot/imported/truck-flat.png-f0ec57261ff60fac1466c9efac80ee43.ctex"
+path="res://.godot/imported/truck-flat.png-20c2c0236f86d5ed8407a4ff65ecead8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Previews/truck-flat.png"
-dest_files=["res://.godot/imported/truck-flat.png-f0ec57261ff60fac1466c9efac80ee43.ctex"]
+source_file="res://models/Kenney/kenney_car-kit/Previews/truck-flat.png"
+dest_files=["res://.godot/imported/truck-flat.png-20c2c0236f86d5ed8407a4ff65ecead8.ctex"]
 
 [params]
 

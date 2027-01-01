@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://da6dxkkux21l3"
-path="res://.godot/imported/building-type-d.png-b13a06f69d6ea6c47a91e3a2f97e4dbe.ctex"
+path="res://.godot/imported/building-type-d.png-1f9cb98e882a41eafce4976bc8d6e6e2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Previews/building-type-d.png"
-dest_files=["res://.godot/imported/building-type-d.png-b13a06f69d6ea6c47a91e3a2f97e4dbe.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Previews/building-type-d.png"
+dest_files=["res://.godot/imported/building-type-d.png-1f9cb98e882a41eafce4976bc8d6e6e2.ctex"]
 
 [params]
 

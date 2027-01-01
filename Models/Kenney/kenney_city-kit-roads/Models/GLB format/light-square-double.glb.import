@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://djppsmgxw77gd"
-path="res://.godot/imported/light-square-double.glb-7c8ca15960a89a795265a2581212dc39.scn"
+path="res://.godot/imported/light-square-double.glb-1a5d98a315fdadc75f80787f34fb1f56.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/light-square-double.glb"
-dest_files=["res://.godot/imported/light-square-double.glb-7c8ca15960a89a795265a2581212dc39.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/light-square-double.glb"
+dest_files=["res://.godot/imported/light-square-double.glb-1a5d98a315fdadc75f80787f34fb1f56.scn"]
 
 [params]
 

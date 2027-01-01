@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bix6ap8vdc8v4"
-path="res://.godot/imported/road-slant-high-barrier.png-a6acd4a56ee1cfef729eef1554e26ed4.ctex"
+path="res://.godot/imported/road-slant-high-barrier.png-3be06c8c9be6829b44d78468587c2a3b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/road-slant-high-barrier.png"
-dest_files=["res://.godot/imported/road-slant-high-barrier.png-a6acd4a56ee1cfef729eef1554e26ed4.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/road-slant-high-barrier.png"
+dest_files=["res://.godot/imported/road-slant-high-barrier.png-3be06c8c9be6829b44d78468587c2a3b.ctex"]
 
 [params]
 

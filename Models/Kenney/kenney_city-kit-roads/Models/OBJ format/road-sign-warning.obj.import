@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b52ntqp13nuje"
-path="res://.godot/imported/road-sign-warning.obj-e95e8f0a644f59dcbce6d035f96dd5f0.mesh"
+path="res://.godot/imported/road-sign-warning.obj-e511c12d6b5f8ef838c3a8f18cefdb7b.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-sign-warning.obj-e95e8f0a644f59dcbce6d035f96dd5f0.mesh"]
+files=["res://.godot/imported/road-sign-warning.obj-e511c12d6b5f8ef838c3a8f18cefdb7b.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-sign-warning.obj"
-dest_files=["res://.godot/imported/road-sign-warning.obj-e95e8f0a644f59dcbce6d035f96dd5f0.mesh", "res://.godot/imported/road-sign-warning.obj-e95e8f0a644f59dcbce6d035f96dd5f0.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-sign-warning.obj"
+dest_files=["res://.godot/imported/road-sign-warning.obj-e511c12d6b5f8ef838c3a8f18cefdb7b.mesh", "res://.godot/imported/road-sign-warning.obj-e511c12d6b5f8ef838c3a8f18cefdb7b.mesh"]
 
 [params]
 

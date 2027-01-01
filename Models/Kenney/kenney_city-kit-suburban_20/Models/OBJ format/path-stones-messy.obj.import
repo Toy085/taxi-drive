@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://ck24elkkvlbh"
-path="res://.godot/imported/path-stones-messy.obj-5a7d2dc09156c3208b6fab086628093f.mesh"
+path="res://.godot/imported/path-stones-messy.obj-2ce4f8f1557f6f7849e3503d90802c56.mesh"
 
 [deps]
 
-files=["res://.godot/imported/path-stones-messy.obj-5a7d2dc09156c3208b6fab086628093f.mesh"]
+files=["res://.godot/imported/path-stones-messy.obj-2ce4f8f1557f6f7849e3503d90802c56.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Models/OBJ format/path-stones-messy.obj"
-dest_files=["res://.godot/imported/path-stones-messy.obj-5a7d2dc09156c3208b6fab086628093f.mesh", "res://.godot/imported/path-stones-messy.obj-5a7d2dc09156c3208b6fab086628093f.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Models/OBJ format/path-stones-messy.obj"
+dest_files=["res://.godot/imported/path-stones-messy.obj-2ce4f8f1557f6f7849e3503d90802c56.mesh", "res://.godot/imported/path-stones-messy.obj-2ce4f8f1557f6f7849e3503d90802c56.mesh"]
 
 [params]
 

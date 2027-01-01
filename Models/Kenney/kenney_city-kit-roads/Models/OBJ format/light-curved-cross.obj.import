@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://hl3lt4on3e61"
-path="res://.godot/imported/light-curved-cross.obj-c92cfa9047be8bd36ebb74c07ba19936.mesh"
+path="res://.godot/imported/light-curved-cross.obj-22e1236b5e2331c9e11620c9becccfbe.mesh"
 
 [deps]
 
-files=["res://.godot/imported/light-curved-cross.obj-c92cfa9047be8bd36ebb74c07ba19936.mesh"]
+files=["res://.godot/imported/light-curved-cross.obj-22e1236b5e2331c9e11620c9becccfbe.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/light-curved-cross.obj"
-dest_files=["res://.godot/imported/light-curved-cross.obj-c92cfa9047be8bd36ebb74c07ba19936.mesh", "res://.godot/imported/light-curved-cross.obj-c92cfa9047be8bd36ebb74c07ba19936.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/light-curved-cross.obj"
+dest_files=["res://.godot/imported/light-curved-cross.obj-22e1236b5e2331c9e11620c9becccfbe.mesh", "res://.godot/imported/light-curved-cross.obj-22e1236b5e2331c9e11620c9becccfbe.mesh"]
 
 [params]
 

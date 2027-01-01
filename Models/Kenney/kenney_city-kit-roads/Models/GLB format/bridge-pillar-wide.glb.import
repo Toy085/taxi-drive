@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b6olwo30lqljl"
-path="res://.godot/imported/bridge-pillar-wide.glb-12a635d2d9bc9adca8811ba23e0cd863.scn"
+path="res://.godot/imported/bridge-pillar-wide.glb-35b0a6a7d726a90ea6d8d614d3b70be7.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/bridge-pillar-wide.glb"
-dest_files=["res://.godot/imported/bridge-pillar-wide.glb-12a635d2d9bc9adca8811ba23e0cd863.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/bridge-pillar-wide.glb"
+dest_files=["res://.godot/imported/bridge-pillar-wide.glb-35b0a6a7d726a90ea6d8d614d3b70be7.scn"]
 
 [params]
 

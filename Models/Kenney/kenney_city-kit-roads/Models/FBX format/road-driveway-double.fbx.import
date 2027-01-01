@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cmqqys1153chn"
-path="res://.godot/imported/road-driveway-double.fbx-46e66f7c3c643cd00f5d92fb032762e3.scn"
+path="res://.godot/imported/road-driveway-double.fbx-0bfdea181465568d0660a2864514dd2c.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-driveway-double.fbx"
-dest_files=["res://.godot/imported/road-driveway-double.fbx-46e66f7c3c643cd00f5d92fb032762e3.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-driveway-double.fbx"
+dest_files=["res://.godot/imported/road-driveway-double.fbx-0bfdea181465568d0660a2864514dd2c.scn"]
 
 [params]
 

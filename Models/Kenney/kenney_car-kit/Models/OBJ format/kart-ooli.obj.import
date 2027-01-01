@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dv01tpimqmebs"
-path="res://.godot/imported/kart-ooli.obj-f84d6730a991b960ca02958a987b3973.mesh"
+path="res://.godot/imported/kart-ooli.obj-ebcce2e164029c64b9e41e114f1952ab.mesh"
 
 [deps]
 
-files=["res://.godot/imported/kart-ooli.obj-f84d6730a991b960ca02958a987b3973.mesh"]
+files=["res://.godot/imported/kart-ooli.obj-ebcce2e164029c64b9e41e114f1952ab.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/kart-ooli.obj"
-dest_files=["res://.godot/imported/kart-ooli.obj-f84d6730a991b960ca02958a987b3973.mesh", "res://.godot/imported/kart-ooli.obj-f84d6730a991b960ca02958a987b3973.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/kart-ooli.obj"
+dest_files=["res://.godot/imported/kart-ooli.obj-ebcce2e164029c64b9e41e114f1952ab.mesh", "res://.godot/imported/kart-ooli.obj-ebcce2e164029c64b9e41e114f1952ab.mesh"]
 
 [params]
 

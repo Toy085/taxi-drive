@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://c71k6w44indll"
-path="res://.godot/imported/road-bridge.obj-692b44dac2e9a79c4392d5c37aa0ef14.mesh"
+path="res://.godot/imported/road-bridge.obj-efd9969700917abc221ececa55441feb.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-bridge.obj-692b44dac2e9a79c4392d5c37aa0ef14.mesh"]
+files=["res://.godot/imported/road-bridge.obj-efd9969700917abc221ececa55441feb.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-bridge.obj"
-dest_files=["res://.godot/imported/road-bridge.obj-692b44dac2e9a79c4392d5c37aa0ef14.mesh", "res://.godot/imported/road-bridge.obj-692b44dac2e9a79c4392d5c37aa0ef14.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-bridge.obj"
+dest_files=["res://.godot/imported/road-bridge.obj-efd9969700917abc221ececa55441feb.mesh", "res://.godot/imported/road-bridge.obj-efd9969700917abc221ececa55441feb.mesh"]
 
 [params]
 

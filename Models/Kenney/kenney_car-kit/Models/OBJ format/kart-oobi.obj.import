@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dvcysu1at5tcr"
-path="res://.godot/imported/kart-oobi.obj-256fa0402f876e51a60d7c9caa55d4fc.mesh"
+path="res://.godot/imported/kart-oobi.obj-1f956047fd0e5a74cb55ad24b93ae9a3.mesh"
 
 [deps]
 
-files=["res://.godot/imported/kart-oobi.obj-256fa0402f876e51a60d7c9caa55d4fc.mesh"]
+files=["res://.godot/imported/kart-oobi.obj-1f956047fd0e5a74cb55ad24b93ae9a3.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/kart-oobi.obj"
-dest_files=["res://.godot/imported/kart-oobi.obj-256fa0402f876e51a60d7c9caa55d4fc.mesh", "res://.godot/imported/kart-oobi.obj-256fa0402f876e51a60d7c9caa55d4fc.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/kart-oobi.obj"
+dest_files=["res://.godot/imported/kart-oobi.obj-1f956047fd0e5a74cb55ad24b93ae9a3.mesh", "res://.godot/imported/kart-oobi.obj-1f956047fd0e5a74cb55ad24b93ae9a3.mesh"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://tkwoyk36eltn"
-path="res://.godot/imported/road-crossroad-line.obj-0d6bd286d6353e54a8aff08a83a31e66.mesh"
+path="res://.godot/imported/road-crossroad-line.obj-b9bd4da499fab241ac1287ac5c9fe21c.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-crossroad-line.obj-0d6bd286d6353e54a8aff08a83a31e66.mesh"]
+files=["res://.godot/imported/road-crossroad-line.obj-b9bd4da499fab241ac1287ac5c9fe21c.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-crossroad-line.obj"
-dest_files=["res://.godot/imported/road-crossroad-line.obj-0d6bd286d6353e54a8aff08a83a31e66.mesh", "res://.godot/imported/road-crossroad-line.obj-0d6bd286d6353e54a8aff08a83a31e66.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-crossroad-line.obj"
+dest_files=["res://.godot/imported/road-crossroad-line.obj-b9bd4da499fab241ac1287ac5c9fe21c.mesh", "res://.godot/imported/road-crossroad-line.obj-b9bd4da499fab241ac1287ac5c9fe21c.mesh"]
 
 [params]
 

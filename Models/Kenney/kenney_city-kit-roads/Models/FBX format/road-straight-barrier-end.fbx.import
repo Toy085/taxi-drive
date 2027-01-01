@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://begymu7pcbqfq"
-path="res://.godot/imported/road-straight-barrier-end.fbx-bbe542f5cb6faabb6ed701ea655b4e44.scn"
+path="res://.godot/imported/road-straight-barrier-end.fbx-461f0c2f063ddeda9e907117fb917f05.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-straight-barrier-end.fbx"
-dest_files=["res://.godot/imported/road-straight-barrier-end.fbx-bbe542f5cb6faabb6ed701ea655b4e44.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-straight-barrier-end.fbx"
+dest_files=["res://.godot/imported/road-straight-barrier-end.fbx-461f0c2f063ddeda9e907117fb917f05.scn"]
 
 [params]
 

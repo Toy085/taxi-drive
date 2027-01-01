@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b5kpkb2xef4ax"
-path="res://.godot/imported/light-curved.fbx-24b6a5278034828ddff120f2eb92c116.scn"
+path="res://.godot/imported/light-curved.fbx-af55afc32eae897ae1147bf45b8d12e1.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/light-curved.fbx"
-dest_files=["res://.godot/imported/light-curved.fbx-24b6a5278034828ddff120f2eb92c116.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/light-curved.fbx"
+dest_files=["res://.godot/imported/light-curved.fbx-af55afc32eae897ae1147bf45b8d12e1.scn"]
 
 [params]
 

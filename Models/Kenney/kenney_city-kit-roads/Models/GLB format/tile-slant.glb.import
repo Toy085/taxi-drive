@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b7vk7xxf1mxqx"
-path="res://.godot/imported/tile-slant.glb-f1508607e9505beea7a952ac1f5c979f.scn"
+path="res://.godot/imported/tile-slant.glb-857844d9217196b7c2c3c1a22d070792.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/tile-slant.glb"
-dest_files=["res://.godot/imported/tile-slant.glb-f1508607e9505beea7a952ac1f5c979f.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/tile-slant.glb"
+dest_files=["res://.godot/imported/tile-slant.glb-857844d9217196b7c2c3c1a22d070792.scn"]
 
 [params]
 

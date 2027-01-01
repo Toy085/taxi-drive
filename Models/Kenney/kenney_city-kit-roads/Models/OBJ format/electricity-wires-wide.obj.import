@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dy5pvbsk2llwt"
-path="res://.godot/imported/electricity-wires-wide.obj-fe81fb16e62e920fa5a848a203f06db4.mesh"
+path="res://.godot/imported/electricity-wires-wide.obj-1159e6936d889059751864d8ab2d6971.mesh"
 
 [deps]
 
-files=["res://.godot/imported/electricity-wires-wide.obj-fe81fb16e62e920fa5a848a203f06db4.mesh"]
+files=["res://.godot/imported/electricity-wires-wide.obj-1159e6936d889059751864d8ab2d6971.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/electricity-wires-wide.obj"
-dest_files=["res://.godot/imported/electricity-wires-wide.obj-fe81fb16e62e920fa5a848a203f06db4.mesh", "res://.godot/imported/electricity-wires-wide.obj-fe81fb16e62e920fa5a848a203f06db4.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/electricity-wires-wide.obj"
+dest_files=["res://.godot/imported/electricity-wires-wide.obj-1159e6936d889059751864d8ab2d6971.mesh", "res://.godot/imported/electricity-wires-wide.obj-1159e6936d889059751864d8ab2d6971.mesh"]
 
 [params]
 

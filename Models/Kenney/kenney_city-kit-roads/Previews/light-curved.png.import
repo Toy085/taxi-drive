@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dwa1qxdb4rore"
-path="res://.godot/imported/light-curved.png-c36b096a6133b998ddd2a6c76320e069.ctex"
+path="res://.godot/imported/light-curved.png-98f61417587cd0f325379cef1ddaa6c9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/light-curved.png"
-dest_files=["res://.godot/imported/light-curved.png-c36b096a6133b998ddd2a6c76320e069.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/light-curved.png"
+dest_files=["res://.godot/imported/light-curved.png-98f61417587cd0f325379cef1ddaa6c9.ctex"]
 
 [params]
 

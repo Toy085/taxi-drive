@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cr73ykpm68ifl"
-path="res://.godot/imported/road-roundabout.png-9da04f71755b3226858599e24a1006c0.ctex"
+path="res://.godot/imported/road-roundabout.png-8010c7eaa25b06321c59229588850cfb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/road-roundabout.png"
-dest_files=["res://.godot/imported/road-roundabout.png-9da04f71755b3226858599e24a1006c0.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/road-roundabout.png"
+dest_files=["res://.godot/imported/road-roundabout.png-8010c7eaa25b06321c59229588850cfb.ctex"]
 
 [params]
 

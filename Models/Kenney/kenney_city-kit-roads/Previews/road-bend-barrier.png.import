@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b26nt5d4y2am5"
-path="res://.godot/imported/road-bend-barrier.png-b05418d5c3a6cf9abac4f836a7e35441.ctex"
+path="res://.godot/imported/road-bend-barrier.png-4bddf7d053662fd2b0a94fd685f62dbc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/road-bend-barrier.png"
-dest_files=["res://.godot/imported/road-bend-barrier.png-b05418d5c3a6cf9abac4f836a7e35441.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/road-bend-barrier.png"
+dest_files=["res://.godot/imported/road-bend-barrier.png-4bddf7d053662fd2b0a94fd685f62dbc.ctex"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bv57rrtgcmdly"
-path="res://.godot/imported/suv.obj-ffb1256eb3172c47a9e0f32a0e7f4062.mesh"
+path="res://.godot/imported/suv.obj-e1634c484ff1b8fe37786c3cae6a6bb5.mesh"
 
 [deps]
 
-files=["res://.godot/imported/suv.obj-ffb1256eb3172c47a9e0f32a0e7f4062.mesh"]
+files=["res://.godot/imported/suv.obj-e1634c484ff1b8fe37786c3cae6a6bb5.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/suv.obj"
-dest_files=["res://.godot/imported/suv.obj-ffb1256eb3172c47a9e0f32a0e7f4062.mesh", "res://.godot/imported/suv.obj-ffb1256eb3172c47a9e0f32a0e7f4062.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/suv.obj"
+dest_files=["res://.godot/imported/suv.obj-e1634c484ff1b8fe37786c3cae6a6bb5.mesh", "res://.godot/imported/suv.obj-e1634c484ff1b8fe37786c3cae6a6bb5.mesh"]
 
 [params]
 

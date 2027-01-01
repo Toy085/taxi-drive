@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://vaqdduapqhry"
-path="res://.godot/imported/bridge-pillar-wide.fbx-9c07968d19173c1635c8b6db47425d9f.scn"
+path="res://.godot/imported/bridge-pillar-wide.fbx-bb18583ca5ba888da9e4ce182d536691.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/bridge-pillar-wide.fbx"
-dest_files=["res://.godot/imported/bridge-pillar-wide.fbx-9c07968d19173c1635c8b6db47425d9f.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/bridge-pillar-wide.fbx"
+dest_files=["res://.godot/imported/bridge-pillar-wide.fbx-bb18583ca5ba888da9e4ce182d536691.scn"]
 
 [params]
 

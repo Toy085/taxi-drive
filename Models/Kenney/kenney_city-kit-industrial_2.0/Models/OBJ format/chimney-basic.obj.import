@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dh84t0m713y6a"
-path="res://.godot/imported/chimney-basic.obj-a4f903f9a488ef491a06f781b8583269.mesh"
+path="res://.godot/imported/chimney-basic.obj-fd031c5b985d0f41fddb73e02b347aeb.mesh"
 
 [deps]
 
-files=["res://.godot/imported/chimney-basic.obj-a4f903f9a488ef491a06f781b8583269.mesh"]
+files=["res://.godot/imported/chimney-basic.obj-fd031c5b985d0f41fddb73e02b347aeb.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Models/OBJ format/chimney-basic.obj"
-dest_files=["res://.godot/imported/chimney-basic.obj-a4f903f9a488ef491a06f781b8583269.mesh", "res://.godot/imported/chimney-basic.obj-a4f903f9a488ef491a06f781b8583269.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Models/OBJ format/chimney-basic.obj"
+dest_files=["res://.godot/imported/chimney-basic.obj-fd031c5b985d0f41fddb73e02b347aeb.mesh", "res://.godot/imported/chimney-basic.obj-fd031c5b985d0f41fddb73e02b347aeb.mesh"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bhiaat8x3k33s"
-path="res://.godot/imported/debris-bumper.obj-de4deabc1c397f0b89ace7b1032c3af5.mesh"
+path="res://.godot/imported/debris-bumper.obj-72248e6c52444ed1bbc31f423496ec62.mesh"
 
 [deps]
 
-files=["res://.godot/imported/debris-bumper.obj-de4deabc1c397f0b89ace7b1032c3af5.mesh"]
+files=["res://.godot/imported/debris-bumper.obj-72248e6c52444ed1bbc31f423496ec62.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/debris-bumper.obj"
-dest_files=["res://.godot/imported/debris-bumper.obj-de4deabc1c397f0b89ace7b1032c3af5.mesh", "res://.godot/imported/debris-bumper.obj-de4deabc1c397f0b89ace7b1032c3af5.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/debris-bumper.obj"
+dest_files=["res://.godot/imported/debris-bumper.obj-72248e6c52444ed1bbc31f423496ec62.mesh", "res://.godot/imported/debris-bumper.obj-72248e6c52444ed1bbc31f423496ec62.mesh"]
 
 [params]
 

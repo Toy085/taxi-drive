@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://0b56y38v7eei"
-path="res://.godot/imported/detail-parasol-a.obj-61a11a9da400e6c9b65188b2ebcc2f97.mesh"
+path="res://.godot/imported/detail-parasol-a.obj-77f15c81162059bf3616a47d38a0cf07.mesh"
 
 [deps]
 
-files=["res://.godot/imported/detail-parasol-a.obj-61a11a9da400e6c9b65188b2ebcc2f97.mesh"]
+files=["res://.godot/imported/detail-parasol-a.obj-77f15c81162059bf3616a47d38a0cf07.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-commercial_2.1/Models/OBJ format/detail-parasol-a.obj"
-dest_files=["res://.godot/imported/detail-parasol-a.obj-61a11a9da400e6c9b65188b2ebcc2f97.mesh", "res://.godot/imported/detail-parasol-a.obj-61a11a9da400e6c9b65188b2ebcc2f97.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-commercial_2.1/Models/OBJ format/detail-parasol-a.obj"
+dest_files=["res://.godot/imported/detail-parasol-a.obj-77f15c81162059bf3616a47d38a0cf07.mesh", "res://.godot/imported/detail-parasol-a.obj-77f15c81162059bf3616a47d38a0cf07.mesh"]
 
 [params]
 

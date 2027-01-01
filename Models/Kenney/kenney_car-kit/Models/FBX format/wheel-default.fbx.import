@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b28ht75vcapsx"
-path="res://.godot/imported/wheel-default.fbx-c3795a4e48f67bfde4433904391a53ce.scn"
+path="res://.godot/imported/wheel-default.fbx-0a556a0bc2b64780445bf89bd973ead8.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/FBX format/wheel-default.fbx"
-dest_files=["res://.godot/imported/wheel-default.fbx-c3795a4e48f67bfde4433904391a53ce.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/FBX format/wheel-default.fbx"
+dest_files=["res://.godot/imported/wheel-default.fbx-0a556a0bc2b64780445bf89bd973ead8.scn"]
 
 [params]
 

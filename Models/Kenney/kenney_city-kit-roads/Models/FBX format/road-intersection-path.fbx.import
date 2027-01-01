@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://drc6qftlh60ir"
-path="res://.godot/imported/road-intersection-path.fbx-08074c5f4b508543694167d2966285c1.scn"
+path="res://.godot/imported/road-intersection-path.fbx-3e024ecda98304040fbac842ffed58c6.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-intersection-path.fbx"
-dest_files=["res://.godot/imported/road-intersection-path.fbx-08074c5f4b508543694167d2966285c1.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-intersection-path.fbx"
+dest_files=["res://.godot/imported/road-intersection-path.fbx-3e024ecda98304040fbac842ffed58c6.scn"]
 
 [params]
 

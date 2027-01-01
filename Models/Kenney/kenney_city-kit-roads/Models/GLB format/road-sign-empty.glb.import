@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ch18xyyctgxrm"
-path="res://.godot/imported/road-sign-empty.glb-cec8e7d866eaa3dffaec1a35d7a0ebd9.scn"
+path="res://.godot/imported/road-sign-empty.glb-56f3441bc94909022f3fbe14ed762b5d.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/road-sign-empty.glb"
-dest_files=["res://.godot/imported/road-sign-empty.glb-cec8e7d866eaa3dffaec1a35d7a0ebd9.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/road-sign-empty.glb"
+dest_files=["res://.godot/imported/road-sign-empty.glb-56f3441bc94909022f3fbe14ed762b5d.scn"]
 
 [params]
 

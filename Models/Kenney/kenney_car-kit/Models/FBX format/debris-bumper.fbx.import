@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://h7auvqlief4"
-path="res://.godot/imported/debris-bumper.fbx-8cf4ec7a9b49ec2175b3a6f0c2d3bdce.scn"
+path="res://.godot/imported/debris-bumper.fbx-b875badff27700e63e4c5f233d1726f0.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/FBX format/debris-bumper.fbx"
-dest_files=["res://.godot/imported/debris-bumper.fbx-8cf4ec7a9b49ec2175b3a6f0c2d3bdce.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/FBX format/debris-bumper.fbx"
+dest_files=["res://.godot/imported/debris-bumper.fbx-b875badff27700e63e4c5f233d1726f0.scn"]
 
 [params]
 

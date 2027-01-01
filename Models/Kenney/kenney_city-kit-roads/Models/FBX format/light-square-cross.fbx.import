@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bnwv1qb45fumj"
-path="res://.godot/imported/light-square-cross.fbx-b54ee31aec48e64387212b2259643ce1.scn"
+path="res://.godot/imported/light-square-cross.fbx-4b59b0ac69cfc0a4dcbd8531db2f17c6.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/light-square-cross.fbx"
-dest_files=["res://.godot/imported/light-square-cross.fbx-b54ee31aec48e64387212b2259643ce1.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/light-square-cross.fbx"
+dest_files=["res://.godot/imported/light-square-cross.fbx-4b59b0ac69cfc0a4dcbd8531db2f17c6.scn"]
 
 [params]
 

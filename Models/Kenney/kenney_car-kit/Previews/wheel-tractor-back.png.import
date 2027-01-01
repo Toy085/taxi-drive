@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bbqmqa06fb71f"
-path="res://.godot/imported/wheel-tractor-back.png-20816f8e51de71500c63ea5417cd32b0.ctex"
+path="res://.godot/imported/wheel-tractor-back.png-bb8286c6b335630f0ffc63ad2e4d61dc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Previews/wheel-tractor-back.png"
-dest_files=["res://.godot/imported/wheel-tractor-back.png-20816f8e51de71500c63ea5417cd32b0.ctex"]
+source_file="res://models/Kenney/kenney_car-kit/Previews/wheel-tractor-back.png"
+dest_files=["res://.godot/imported/wheel-tractor-back.png-bb8286c6b335630f0ffc63ad2e4d61dc.ctex"]
 
 [params]
 

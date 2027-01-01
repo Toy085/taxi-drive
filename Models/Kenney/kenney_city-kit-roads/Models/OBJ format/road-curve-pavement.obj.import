@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dm2lywmwox1tl"
-path="res://.godot/imported/road-curve-pavement.obj-481a46ce73c3e6474c7c5bc52d2be121.mesh"
+path="res://.godot/imported/road-curve-pavement.obj-e0532bc1ceb22e70c390b476ec3c0ac4.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-curve-pavement.obj-481a46ce73c3e6474c7c5bc52d2be121.mesh"]
+files=["res://.godot/imported/road-curve-pavement.obj-e0532bc1ceb22e70c390b476ec3c0ac4.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-curve-pavement.obj"
-dest_files=["res://.godot/imported/road-curve-pavement.obj-481a46ce73c3e6474c7c5bc52d2be121.mesh", "res://.godot/imported/road-curve-pavement.obj-481a46ce73c3e6474c7c5bc52d2be121.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-curve-pavement.obj"
+dest_files=["res://.godot/imported/road-curve-pavement.obj-e0532bc1ceb22e70c390b476ec3c0ac4.mesh", "res://.godot/imported/road-curve-pavement.obj-e0532bc1ceb22e70c390b476ec3c0ac4.mesh"]
 
 [params]
 

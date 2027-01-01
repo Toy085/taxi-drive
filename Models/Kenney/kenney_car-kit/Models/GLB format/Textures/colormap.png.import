@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://drenmhtbiya83"
-path.s3tc="res://.godot/imported/colormap.png-cfb0362fe70b872ae46497489778632b.s3tc.ctex"
+path.s3tc="res://.godot/imported/colormap.png-7668c169bc6fece55c827440d8f325ea.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/GLB format/Textures/colormap.png"
-dest_files=["res://.godot/imported/colormap.png-cfb0362fe70b872ae46497489778632b.s3tc.ctex"]
+source_file="res://models/Kenney/kenney_car-kit/Models/GLB format/Textures/colormap.png"
+dest_files=["res://.godot/imported/colormap.png-7668c169bc6fece55c827440d8f325ea.s3tc.ctex"]
 
 [params]
 

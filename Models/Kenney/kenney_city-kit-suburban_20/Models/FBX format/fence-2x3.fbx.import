@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bavbxv0xenlcn"
-path="res://.godot/imported/fence-2x3.fbx-6ff55e39ff725326f0c4ee3d3743ef33.scn"
+path="res://.godot/imported/fence-2x3.fbx-5a3ada0737bdaf0961cdb18d9041fcb1.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Models/FBX format/fence-2x3.fbx"
-dest_files=["res://.godot/imported/fence-2x3.fbx-6ff55e39ff725326f0c4ee3d3743ef33.scn"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Models/FBX format/fence-2x3.fbx"
+dest_files=["res://.godot/imported/fence-2x3.fbx-5a3ada0737bdaf0961cdb18d9041fcb1.scn"]
 
 [params]
 

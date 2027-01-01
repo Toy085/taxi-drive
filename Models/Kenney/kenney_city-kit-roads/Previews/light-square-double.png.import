@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b8n5mq8yj6dbr"
-path="res://.godot/imported/light-square-double.png-5321573d7c21e053ba30c572683a922d.ctex"
+path="res://.godot/imported/light-square-double.png-3617dc08bce6294e3d2935c4a9bf9da7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/light-square-double.png"
-dest_files=["res://.godot/imported/light-square-double.png-5321573d7c21e053ba30c572683a922d.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/light-square-double.png"
+dest_files=["res://.godot/imported/light-square-double.png-3617dc08bce6294e3d2935c4a9bf9da7.ctex"]
 
 [params]
 

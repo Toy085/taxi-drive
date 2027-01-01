@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dnxhjnq03ma15"
-path="res://.godot/imported/tree-small.obj-d73b8f666b651f0f31112c11f4c90980.mesh"
+path="res://.godot/imported/tree-small.obj-bfdbc3de7fa25eebc2fea48d55b374bd.mesh"
 
 [deps]
 
-files=["res://.godot/imported/tree-small.obj-d73b8f666b651f0f31112c11f4c90980.mesh"]
+files=["res://.godot/imported/tree-small.obj-bfdbc3de7fa25eebc2fea48d55b374bd.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Models/OBJ format/tree-small.obj"
-dest_files=["res://.godot/imported/tree-small.obj-d73b8f666b651f0f31112c11f4c90980.mesh", "res://.godot/imported/tree-small.obj-d73b8f666b651f0f31112c11f4c90980.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Models/OBJ format/tree-small.obj"
+dest_files=["res://.godot/imported/tree-small.obj-bfdbc3de7fa25eebc2fea48d55b374bd.mesh", "res://.godot/imported/tree-small.obj-bfdbc3de7fa25eebc2fea48d55b374bd.mesh"]
 
 [params]
 

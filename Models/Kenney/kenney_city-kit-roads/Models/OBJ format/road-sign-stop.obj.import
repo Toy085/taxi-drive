@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b77mq7p1g68xv"
-path="res://.godot/imported/road-sign-stop.obj-f5e9aa3e1557869bc178e2ce7dc2d236.mesh"
+path="res://.godot/imported/road-sign-stop.obj-91023ac7913b414305ace22abd3645a1.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-sign-stop.obj-f5e9aa3e1557869bc178e2ce7dc2d236.mesh"]
+files=["res://.godot/imported/road-sign-stop.obj-91023ac7913b414305ace22abd3645a1.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-sign-stop.obj"
-dest_files=["res://.godot/imported/road-sign-stop.obj-f5e9aa3e1557869bc178e2ce7dc2d236.mesh", "res://.godot/imported/road-sign-stop.obj-f5e9aa3e1557869bc178e2ce7dc2d236.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-sign-stop.obj"
+dest_files=["res://.godot/imported/road-sign-stop.obj-91023ac7913b414305ace22abd3645a1.mesh", "res://.godot/imported/road-sign-stop.obj-91023ac7913b414305ace22abd3645a1.mesh"]
 
 [params]
 

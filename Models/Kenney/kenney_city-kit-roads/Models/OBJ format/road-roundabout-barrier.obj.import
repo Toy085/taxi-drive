@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bwgefrnshrukk"
-path="res://.godot/imported/road-roundabout-barrier.obj-996be6d0d6c988f08a28ac76ead31f0f.mesh"
+path="res://.godot/imported/road-roundabout-barrier.obj-4f0c2bbcd0451b47f0d4a7a7e5f6ea04.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-roundabout-barrier.obj-996be6d0d6c988f08a28ac76ead31f0f.mesh"]
+files=["res://.godot/imported/road-roundabout-barrier.obj-4f0c2bbcd0451b47f0d4a7a7e5f6ea04.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-roundabout-barrier.obj"
-dest_files=["res://.godot/imported/road-roundabout-barrier.obj-996be6d0d6c988f08a28ac76ead31f0f.mesh", "res://.godot/imported/road-roundabout-barrier.obj-996be6d0d6c988f08a28ac76ead31f0f.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-roundabout-barrier.obj"
+dest_files=["res://.godot/imported/road-roundabout-barrier.obj-4f0c2bbcd0451b47f0d4a7a7e5f6ea04.mesh", "res://.godot/imported/road-roundabout-barrier.obj-4f0c2bbcd0451b47f0d4a7a7e5f6ea04.mesh"]
 
 [params]
 

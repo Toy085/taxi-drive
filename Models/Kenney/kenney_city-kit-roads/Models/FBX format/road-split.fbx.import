@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://btl3ohf5gwr03"
-path="res://.godot/imported/road-split.fbx-1ff0bd9df82e480c463d6d5d7bc4ea42.scn"
+path="res://.godot/imported/road-split.fbx-79b4248957469029bbaad23eddba526a.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-split.fbx"
-dest_files=["res://.godot/imported/road-split.fbx-1ff0bd9df82e480c463d6d5d7bc4ea42.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-split.fbx"
+dest_files=["res://.godot/imported/road-split.fbx-79b4248957469029bbaad23eddba526a.scn"]
 
 [params]
 

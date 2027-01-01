@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cpps3kq1o13vc"
-path="res://.godot/imported/road-curve-intersection-barrier.obj-983fa6a48d886319ea28bf0287a4f5ee.mesh"
+path="res://.godot/imported/road-curve-intersection-barrier.obj-32ac18ddf648a1c17e028a4dda9b1207.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-curve-intersection-barrier.obj-983fa6a48d886319ea28bf0287a4f5ee.mesh"]
+files=["res://.godot/imported/road-curve-intersection-barrier.obj-32ac18ddf648a1c17e028a4dda9b1207.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-curve-intersection-barrier.obj"
-dest_files=["res://.godot/imported/road-curve-intersection-barrier.obj-983fa6a48d886319ea28bf0287a4f5ee.mesh", "res://.godot/imported/road-curve-intersection-barrier.obj-983fa6a48d886319ea28bf0287a4f5ee.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-curve-intersection-barrier.obj"
+dest_files=["res://.godot/imported/road-curve-intersection-barrier.obj-32ac18ddf648a1c17e028a4dda9b1207.mesh", "res://.godot/imported/road-curve-intersection-barrier.obj-32ac18ddf648a1c17e028a4dda9b1207.mesh"]
 
 [params]
 

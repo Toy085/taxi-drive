@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://6softh5x5oyb"
-path="res://.godot/imported/construction-barrier.obj-738963fac1627f0767083d8f58fed188.mesh"
+path="res://.godot/imported/construction-barrier.obj-d2c440e1359c84dd34e52d762a0b146b.mesh"
 
 [deps]
 
-files=["res://.godot/imported/construction-barrier.obj-738963fac1627f0767083d8f58fed188.mesh"]
+files=["res://.godot/imported/construction-barrier.obj-d2c440e1359c84dd34e52d762a0b146b.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/construction-barrier.obj"
-dest_files=["res://.godot/imported/construction-barrier.obj-738963fac1627f0767083d8f58fed188.mesh", "res://.godot/imported/construction-barrier.obj-738963fac1627f0767083d8f58fed188.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/construction-barrier.obj"
+dest_files=["res://.godot/imported/construction-barrier.obj-d2c440e1359c84dd34e52d762a0b146b.mesh", "res://.godot/imported/construction-barrier.obj-d2c440e1359c84dd34e52d762a0b146b.mesh"]
 
 [params]
 

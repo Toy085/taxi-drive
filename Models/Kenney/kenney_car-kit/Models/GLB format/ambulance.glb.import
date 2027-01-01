@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://nvyjf3ts5o8m"
-path="res://.godot/imported/ambulance.glb-2ef737eed6a61cdd901048fa6f9d3983.scn"
+path="res://.godot/imported/ambulance.glb-20b9a0efd442a453883bae3a6d5a318f.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/GLB format/ambulance.glb"
-dest_files=["res://.godot/imported/ambulance.glb-2ef737eed6a61cdd901048fa6f9d3983.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/GLB format/ambulance.glb"
+dest_files=["res://.godot/imported/ambulance.glb-20b9a0efd442a453883bae3a6d5a318f.scn"]
 
 [params]
 

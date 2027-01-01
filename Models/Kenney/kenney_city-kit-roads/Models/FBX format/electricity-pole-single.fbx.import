@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dobfr5mfxl7yt"
-path="res://.godot/imported/electricity-pole-single.fbx-008aadbae9a0ce11bea03861f24b2598.scn"
+path="res://.godot/imported/electricity-pole-single.fbx-6be8b09762ff7d1f2aceeddc29e04df9.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/electricity-pole-single.fbx"
-dest_files=["res://.godot/imported/electricity-pole-single.fbx-008aadbae9a0ce11bea03861f24b2598.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/electricity-pole-single.fbx"
+dest_files=["res://.godot/imported/electricity-pole-single.fbx-6be8b09762ff7d1f2aceeddc29e04df9.scn"]
 
 [params]
 

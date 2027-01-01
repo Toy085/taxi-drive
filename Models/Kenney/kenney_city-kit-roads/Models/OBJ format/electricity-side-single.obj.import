@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dv7h2h6ao858v"
-path="res://.godot/imported/electricity-side-single.obj-339c2779e5b97f89d0bf33fce4c36756.mesh"
+path="res://.godot/imported/electricity-side-single.obj-b55639a1aadad31a484848ab20329307.mesh"
 
 [deps]
 
-files=["res://.godot/imported/electricity-side-single.obj-339c2779e5b97f89d0bf33fce4c36756.mesh"]
+files=["res://.godot/imported/electricity-side-single.obj-b55639a1aadad31a484848ab20329307.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/electricity-side-single.obj"
-dest_files=["res://.godot/imported/electricity-side-single.obj-339c2779e5b97f89d0bf33fce4c36756.mesh", "res://.godot/imported/electricity-side-single.obj-339c2779e5b97f89d0bf33fce4c36756.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/electricity-side-single.obj"
+dest_files=["res://.godot/imported/electricity-side-single.obj-b55639a1aadad31a484848ab20329307.mesh", "res://.godot/imported/electricity-side-single.obj-b55639a1aadad31a484848ab20329307.mesh"]
 
 [params]
 

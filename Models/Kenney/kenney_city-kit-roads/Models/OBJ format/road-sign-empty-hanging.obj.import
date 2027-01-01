@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bolr0pgtgxi6j"
-path="res://.godot/imported/road-sign-empty-hanging.obj-d4fe65ca6533b7447b7b084a275455ab.mesh"
+path="res://.godot/imported/road-sign-empty-hanging.obj-98df1a4c4d6233a12b408984328b0482.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-sign-empty-hanging.obj-d4fe65ca6533b7447b7b084a275455ab.mesh"]
+files=["res://.godot/imported/road-sign-empty-hanging.obj-98df1a4c4d6233a12b408984328b0482.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-sign-empty-hanging.obj"
-dest_files=["res://.godot/imported/road-sign-empty-hanging.obj-d4fe65ca6533b7447b7b084a275455ab.mesh", "res://.godot/imported/road-sign-empty-hanging.obj-d4fe65ca6533b7447b7b084a275455ab.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-sign-empty-hanging.obj"
+dest_files=["res://.godot/imported/road-sign-empty-hanging.obj-98df1a4c4d6233a12b408984328b0482.mesh", "res://.godot/imported/road-sign-empty-hanging.obj-98df1a4c4d6233a12b408984328b0482.mesh"]
 
 [params]
 

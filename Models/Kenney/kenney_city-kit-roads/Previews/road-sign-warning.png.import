@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dad1haekaycey"
-path="res://.godot/imported/road-sign-warning.png-53866363a04880c2dff722cacb7d0b5f.ctex"
+path="res://.godot/imported/road-sign-warning.png-8bb2264a9d21f04cde4c49f64d6b8185.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/road-sign-warning.png"
-dest_files=["res://.godot/imported/road-sign-warning.png-53866363a04880c2dff722cacb7d0b5f.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/road-sign-warning.png"
+dest_files=["res://.godot/imported/road-sign-warning.png-8bb2264a9d21f04cde4c49f64d6b8185.ctex"]
 
 [params]
 

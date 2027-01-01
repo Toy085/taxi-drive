@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://by4128m3x6e1l"
-path="res://.godot/imported/cone.png-2e172e5322518ed4f7929b34528b02b9.ctex"
+path="res://.godot/imported/cone.png-0ff31134c1c7645702a176f8f852c38c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Previews/cone.png"
-dest_files=["res://.godot/imported/cone.png-2e172e5322518ed4f7929b34528b02b9.ctex"]
+source_file="res://models/Kenney/kenney_car-kit/Previews/cone.png"
+dest_files=["res://.godot/imported/cone.png-0ff31134c1c7645702a176f8f852c38c.ctex"]
 
 [params]
 

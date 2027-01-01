@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://c6bc5k5runacx"
-path="res://.godot/imported/solar-panel-portrait.obj-a0f1775b5882b9b434305eb71781a201.mesh"
+path="res://.godot/imported/solar-panel-portrait.obj-823da384fd0849d40d17f8ada26870e4.mesh"
 
 [deps]
 
-files=["res://.godot/imported/solar-panel-portrait.obj-a0f1775b5882b9b434305eb71781a201.mesh"]
+files=["res://.godot/imported/solar-panel-portrait.obj-823da384fd0849d40d17f8ada26870e4.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Models/OBJ format/solar-panel-portrait.obj"
-dest_files=["res://.godot/imported/solar-panel-portrait.obj-a0f1775b5882b9b434305eb71781a201.mesh", "res://.godot/imported/solar-panel-portrait.obj-a0f1775b5882b9b434305eb71781a201.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Models/OBJ format/solar-panel-portrait.obj"
+dest_files=["res://.godot/imported/solar-panel-portrait.obj-823da384fd0849d40d17f8ada26870e4.mesh", "res://.godot/imported/solar-panel-portrait.obj-823da384fd0849d40d17f8ada26870e4.mesh"]
 
 [params]
 

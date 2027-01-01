@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bdek03i0qb7ua"
-path="res://.godot/imported/road-square-barrier.obj-e60e7d702f89be82f0e13c82d8d4e7e1.mesh"
+path="res://.godot/imported/road-square-barrier.obj-edcfdf522c30f0660b832b1689ebad96.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-square-barrier.obj-e60e7d702f89be82f0e13c82d8d4e7e1.mesh"]
+files=["res://.godot/imported/road-square-barrier.obj-edcfdf522c30f0660b832b1689ebad96.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-square-barrier.obj"
-dest_files=["res://.godot/imported/road-square-barrier.obj-e60e7d702f89be82f0e13c82d8d4e7e1.mesh", "res://.godot/imported/road-square-barrier.obj-e60e7d702f89be82f0e13c82d8d4e7e1.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-square-barrier.obj"
+dest_files=["res://.godot/imported/road-square-barrier.obj-edcfdf522c30f0660b832b1689ebad96.mesh", "res://.godot/imported/road-square-barrier.obj-edcfdf522c30f0660b832b1689ebad96.mesh"]
 
 [params]
 

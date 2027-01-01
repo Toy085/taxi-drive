@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://k4d828ri4kw2"
-path="res://.godot/imported/building-t.glb-189558cca0d11b6200ed988399e0b6df.scn"
+path="res://.godot/imported/building-t.glb-936058e743b8dc08afa8cd9e831d9edf.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Models/GLB format/building-t.glb"
-dest_files=["res://.godot/imported/building-t.glb-189558cca0d11b6200ed988399e0b6df.scn"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Models/GLB format/building-t.glb"
+dest_files=["res://.godot/imported/building-t.glb-936058e743b8dc08afa8cd9e831d9edf.scn"]
 
 [params]
 

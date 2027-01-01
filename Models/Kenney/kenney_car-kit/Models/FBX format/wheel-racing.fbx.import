@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://0g642u332s3w"
-path="res://.godot/imported/wheel-racing.fbx-953a810cb6fc2138bf2adecfb3b0bde5.scn"
+path="res://.godot/imported/wheel-racing.fbx-c093943ff810e015e5e0b0b5022622f1.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/FBX format/wheel-racing.fbx"
-dest_files=["res://.godot/imported/wheel-racing.fbx-953a810cb6fc2138bf2adecfb3b0bde5.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/FBX format/wheel-racing.fbx"
+dest_files=["res://.godot/imported/wheel-racing.fbx-c093943ff810e015e5e0b0b5022622f1.scn"]
 
 [params]
 

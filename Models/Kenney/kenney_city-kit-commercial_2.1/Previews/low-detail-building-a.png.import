@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3e1fada54tlp"
-path="res://.godot/imported/low-detail-building-a.png-b07588d80160812d1bc25db783fb5280.ctex"
+path="res://.godot/imported/low-detail-building-a.png-64b9e0ebfff969d3cee2913fc0aa245d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-commercial_2.1/Previews/low-detail-building-a.png"
-dest_files=["res://.godot/imported/low-detail-building-a.png-b07588d80160812d1bc25db783fb5280.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-commercial_2.1/Previews/low-detail-building-a.png"
+dest_files=["res://.godot/imported/low-detail-building-a.png-64b9e0ebfff969d3cee2913fc0aa245d.ctex"]
 
 [params]
 

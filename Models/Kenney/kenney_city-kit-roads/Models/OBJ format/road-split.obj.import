@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dfw4nj52rubhl"
-path="res://.godot/imported/road-split.obj-017682850e3817e5d33174b72388d466.mesh"
+path="res://.godot/imported/road-split.obj-cecc4cc2957fb6c13534dbc6ec45b73b.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-split.obj-017682850e3817e5d33174b72388d466.mesh"]
+files=["res://.godot/imported/road-split.obj-cecc4cc2957fb6c13534dbc6ec45b73b.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-split.obj"
-dest_files=["res://.godot/imported/road-split.obj-017682850e3817e5d33174b72388d466.mesh", "res://.godot/imported/road-split.obj-017682850e3817e5d33174b72388d466.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-split.obj"
+dest_files=["res://.godot/imported/road-split.obj-cecc4cc2957fb6c13534dbc6ec45b73b.mesh", "res://.godot/imported/road-split.obj-cecc4cc2957fb6c13534dbc6ec45b73b.mesh"]
 
 [params]
 

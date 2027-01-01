@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://q6b4gmghvkml"
-path="res://.godot/imported/road-sign-street.png-868ecb3147c9c348fa985b696e6a7108.ctex"
+path="res://.godot/imported/road-sign-street.png-48d9018c113330975905f2c72e346fc5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/road-sign-street.png"
-dest_files=["res://.godot/imported/road-sign-street.png-868ecb3147c9c348fa985b696e6a7108.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/road-sign-street.png"
+dest_files=["res://.godot/imported/road-sign-street.png-48d9018c113330975905f2c72e346fc5.ctex"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://jeuma7lmi447"
-path="res://.godot/imported/building-o.obj-97f3f2207e67827b977b8de03924d06e.mesh"
+path="res://.godot/imported/building-o.obj-5ffb0518d91ad44278da0776689af036.mesh"
 
 [deps]
 
-files=["res://.godot/imported/building-o.obj-97f3f2207e67827b977b8de03924d06e.mesh"]
+files=["res://.godot/imported/building-o.obj-5ffb0518d91ad44278da0776689af036.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Models/OBJ format/building-o.obj"
-dest_files=["res://.godot/imported/building-o.obj-97f3f2207e67827b977b8de03924d06e.mesh", "res://.godot/imported/building-o.obj-97f3f2207e67827b977b8de03924d06e.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Models/OBJ format/building-o.obj"
+dest_files=["res://.godot/imported/building-o.obj-5ffb0518d91ad44278da0776689af036.mesh", "res://.godot/imported/building-o.obj-5ffb0518d91ad44278da0776689af036.mesh"]
 
 [params]
 

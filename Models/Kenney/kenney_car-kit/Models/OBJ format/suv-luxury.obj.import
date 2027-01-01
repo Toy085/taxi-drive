@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://banm4yy3riqeg"
-path="res://.godot/imported/suv-luxury.obj-8d98c2980ab5c241fc8d716809fe724f.mesh"
+path="res://.godot/imported/suv-luxury.obj-5f36f070356612d7486d401271d5583c.mesh"
 
 [deps]
 
-files=["res://.godot/imported/suv-luxury.obj-8d98c2980ab5c241fc8d716809fe724f.mesh"]
+files=["res://.godot/imported/suv-luxury.obj-5f36f070356612d7486d401271d5583c.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/suv-luxury.obj"
-dest_files=["res://.godot/imported/suv-luxury.obj-8d98c2980ab5c241fc8d716809fe724f.mesh", "res://.godot/imported/suv-luxury.obj-8d98c2980ab5c241fc8d716809fe724f.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/suv-luxury.obj"
+dest_files=["res://.godot/imported/suv-luxury.obj-5f36f070356612d7486d401271d5583c.mesh", "res://.godot/imported/suv-luxury.obj-5f36f070356612d7486d401271d5583c.mesh"]
 
 [params]
 

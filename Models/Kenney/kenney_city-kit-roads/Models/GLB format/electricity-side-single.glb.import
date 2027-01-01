@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://rmx6nyane83v"
-path="res://.godot/imported/electricity-side-single.glb-630ccb942bdab636711c09eb45b65c76.scn"
+path="res://.godot/imported/electricity-side-single.glb-2ea8034afe9db0b2630cdb86dbdeb50b.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/electricity-side-single.glb"
-dest_files=["res://.godot/imported/electricity-side-single.glb-630ccb942bdab636711c09eb45b65c76.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/electricity-side-single.glb"
+dest_files=["res://.godot/imported/electricity-side-single.glb-2ea8034afe9db0b2630cdb86dbdeb50b.scn"]
 
 [params]
 

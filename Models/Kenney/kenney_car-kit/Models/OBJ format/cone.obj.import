@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b8va0w2ssa658"
-path="res://.godot/imported/cone.obj-1a1e7ab097a12d52163d42b2f0f8aa75.mesh"
+path="res://.godot/imported/cone.obj-27666b530676b3b2653c7dba3b471fb4.mesh"
 
 [deps]
 
-files=["res://.godot/imported/cone.obj-1a1e7ab097a12d52163d42b2f0f8aa75.mesh"]
+files=["res://.godot/imported/cone.obj-27666b530676b3b2653c7dba3b471fb4.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/cone.obj"
-dest_files=["res://.godot/imported/cone.obj-1a1e7ab097a12d52163d42b2f0f8aa75.mesh", "res://.godot/imported/cone.obj-1a1e7ab097a12d52163d42b2f0f8aa75.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/cone.obj"
+dest_files=["res://.godot/imported/cone.obj-27666b530676b3b2653c7dba3b471fb4.mesh", "res://.godot/imported/cone.obj-27666b530676b3b2653c7dba3b471fb4.mesh"]
 
 [params]
 

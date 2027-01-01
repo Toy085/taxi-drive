@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cfluheutwnde7"
-path="res://.godot/imported/detail-overhang-wide.obj-5727553886ec9487ab1ebd7ba5eaa2b8.mesh"
+path="res://.godot/imported/detail-overhang-wide.obj-a99bdd6268f4f0a3f8ea9a5a12eb0be7.mesh"
 
 [deps]
 
-files=["res://.godot/imported/detail-overhang-wide.obj-5727553886ec9487ab1ebd7ba5eaa2b8.mesh"]
+files=["res://.godot/imported/detail-overhang-wide.obj-a99bdd6268f4f0a3f8ea9a5a12eb0be7.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-commercial_2.1/Models/OBJ format/detail-overhang-wide.obj"
-dest_files=["res://.godot/imported/detail-overhang-wide.obj-5727553886ec9487ab1ebd7ba5eaa2b8.mesh", "res://.godot/imported/detail-overhang-wide.obj-5727553886ec9487ab1ebd7ba5eaa2b8.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-commercial_2.1/Models/OBJ format/detail-overhang-wide.obj"
+dest_files=["res://.godot/imported/detail-overhang-wide.obj-a99bdd6268f4f0a3f8ea9a5a12eb0be7.mesh", "res://.godot/imported/detail-overhang-wide.obj-a99bdd6268f4f0a3f8ea9a5a12eb0be7.mesh"]
 
 [params]
 

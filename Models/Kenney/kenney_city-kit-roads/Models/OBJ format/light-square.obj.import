@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cps70sby8goaq"
-path="res://.godot/imported/light-square.obj-0ab79243109b521a8e4d2eb73ba868e5.mesh"
+path="res://.godot/imported/light-square.obj-e9101771d33429274bf017da10365adf.mesh"
 
 [deps]
 
-files=["res://.godot/imported/light-square.obj-0ab79243109b521a8e4d2eb73ba868e5.mesh"]
+files=["res://.godot/imported/light-square.obj-e9101771d33429274bf017da10365adf.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/light-square.obj"
-dest_files=["res://.godot/imported/light-square.obj-0ab79243109b521a8e4d2eb73ba868e5.mesh", "res://.godot/imported/light-square.obj-0ab79243109b521a8e4d2eb73ba868e5.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/light-square.obj"
+dest_files=["res://.godot/imported/light-square.obj-e9101771d33429274bf017da10365adf.mesh", "res://.godot/imported/light-square.obj-e9101771d33429274bf017da10365adf.mesh"]
 
 [params]
 

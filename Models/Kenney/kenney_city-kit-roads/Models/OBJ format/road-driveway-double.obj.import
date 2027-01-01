@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b15djoqhpk2qs"
-path="res://.godot/imported/road-driveway-double.obj-febf1a08b7557dc752ded384f79a2bd5.mesh"
+path="res://.godot/imported/road-driveway-double.obj-11b8692d36608d57284687fc13614bfb.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-driveway-double.obj-febf1a08b7557dc752ded384f79a2bd5.mesh"]
+files=["res://.godot/imported/road-driveway-double.obj-11b8692d36608d57284687fc13614bfb.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-driveway-double.obj"
-dest_files=["res://.godot/imported/road-driveway-double.obj-febf1a08b7557dc752ded384f79a2bd5.mesh", "res://.godot/imported/road-driveway-double.obj-febf1a08b7557dc752ded384f79a2bd5.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-driveway-double.obj"
+dest_files=["res://.godot/imported/road-driveway-double.obj-11b8692d36608d57284687fc13614bfb.mesh", "res://.godot/imported/road-driveway-double.obj-11b8692d36608d57284687fc13614bfb.mesh"]
 
 [params]
 

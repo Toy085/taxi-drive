@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bxxvtu01fkqhb"
-path="res://.godot/imported/tile-slant.obj-af38cab3160ad3bc31fe54ff0d022bdb.mesh"
+path="res://.godot/imported/tile-slant.obj-34659e32ae9540e38225a099f69e60a0.mesh"
 
 [deps]
 
-files=["res://.godot/imported/tile-slant.obj-af38cab3160ad3bc31fe54ff0d022bdb.mesh"]
+files=["res://.godot/imported/tile-slant.obj-34659e32ae9540e38225a099f69e60a0.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/tile-slant.obj"
-dest_files=["res://.godot/imported/tile-slant.obj-af38cab3160ad3bc31fe54ff0d022bdb.mesh", "res://.godot/imported/tile-slant.obj-af38cab3160ad3bc31fe54ff0d022bdb.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/tile-slant.obj"
+dest_files=["res://.godot/imported/tile-slant.obj-34659e32ae9540e38225a099f69e60a0.mesh", "res://.godot/imported/tile-slant.obj-34659e32ae9540e38225a099f69e60a0.mesh"]
 
 [params]
 

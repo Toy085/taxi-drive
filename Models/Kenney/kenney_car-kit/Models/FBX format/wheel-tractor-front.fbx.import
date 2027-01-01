@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://byigkdgn3i670"
-path="res://.godot/imported/wheel-tractor-front.fbx-d3402d5891622fcbc29d3ee715f4c450.scn"
+path="res://.godot/imported/wheel-tractor-front.fbx-80ce059c0eb0ba86d5fa88221d91b13d.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/FBX format/wheel-tractor-front.fbx"
-dest_files=["res://.godot/imported/wheel-tractor-front.fbx-d3402d5891622fcbc29d3ee715f4c450.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/FBX format/wheel-tractor-front.fbx"
+dest_files=["res://.godot/imported/wheel-tractor-front.fbx-80ce059c0eb0ba86d5fa88221d91b13d.scn"]
 
 [params]
 

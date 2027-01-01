@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://ncv2l0v04ddb"
-path="res://.godot/imported/road-straight.obj-6afb6c61d8d237a1ac4b08d590ecb475.mesh"
+path="res://.godot/imported/road-straight.obj-6d29501176138d5ccd2908c70b36353e.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-straight.obj-6afb6c61d8d237a1ac4b08d590ecb475.mesh"]
+files=["res://.godot/imported/road-straight.obj-6d29501176138d5ccd2908c70b36353e.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-straight.obj"
-dest_files=["res://.godot/imported/road-straight.obj-6afb6c61d8d237a1ac4b08d590ecb475.mesh", "res://.godot/imported/road-straight.obj-6afb6c61d8d237a1ac4b08d590ecb475.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-straight.obj"
+dest_files=["res://.godot/imported/road-straight.obj-6d29501176138d5ccd2908c70b36353e.mesh", "res://.godot/imported/road-straight.obj-6d29501176138d5ccd2908c70b36353e.mesh"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dentu3vjm0v42"
-path="res://.godot/imported/detail-tank-large.obj-6b3b99dcdb8c059b0453d4e5ced91ebe.mesh"
+path="res://.godot/imported/detail-tank-large.obj-db5468e47c8a114ecdf24d5783e38918.mesh"
 
 [deps]
 
-files=["res://.godot/imported/detail-tank-large.obj-6b3b99dcdb8c059b0453d4e5ced91ebe.mesh"]
+files=["res://.godot/imported/detail-tank-large.obj-db5468e47c8a114ecdf24d5783e38918.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Models/OBJ format/detail-tank-large.obj"
-dest_files=["res://.godot/imported/detail-tank-large.obj-6b3b99dcdb8c059b0453d4e5ced91ebe.mesh", "res://.godot/imported/detail-tank-large.obj-6b3b99dcdb8c059b0453d4e5ced91ebe.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Models/OBJ format/detail-tank-large.obj"
+dest_files=["res://.godot/imported/detail-tank-large.obj-db5468e47c8a114ecdf24d5783e38918.mesh", "res://.godot/imported/detail-tank-large.obj-db5468e47c8a114ecdf24d5783e38918.mesh"]
 
 [params]
 

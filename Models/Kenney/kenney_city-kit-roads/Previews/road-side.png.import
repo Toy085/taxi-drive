@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://n5w4tnmwnkw8"
-path="res://.godot/imported/road-side.png-5e7e3608f238dcc3c1b5593686196967.ctex"
+path="res://.godot/imported/road-side.png-c3f0038060016af2f5a062fc3efa8067.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/road-side.png"
-dest_files=["res://.godot/imported/road-side.png-5e7e3608f238dcc3c1b5593686196967.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/road-side.png"
+dest_files=["res://.godot/imported/road-side.png-c3f0038060016af2f5a062fc3efa8067.ctex"]
 
 [params]
 

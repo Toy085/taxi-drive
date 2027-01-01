@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bmr7ca2vto223"
-path="res://.godot/imported/box.obj-d1b2346e28acef2f106c630d052840b3.mesh"
+path="res://.godot/imported/box.obj-38ead445fe0f4397954a32d99ae56381.mesh"
 
 [deps]
 
-files=["res://.godot/imported/box.obj-d1b2346e28acef2f106c630d052840b3.mesh"]
+files=["res://.godot/imported/box.obj-38ead445fe0f4397954a32d99ae56381.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/box.obj"
-dest_files=["res://.godot/imported/box.obj-d1b2346e28acef2f106c630d052840b3.mesh", "res://.godot/imported/box.obj-d1b2346e28acef2f106c630d052840b3.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/box.obj"
+dest_files=["res://.godot/imported/box.obj-38ead445fe0f4397954a32d99ae56381.mesh", "res://.godot/imported/box.obj-38ead445fe0f4397954a32d99ae56381.mesh"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cogli15qily05"
-path="res://.godot/imported/traffic-light-object-vertical.fbx-375fd2d55b1c8f5611cc9d569e662638.scn"
+path="res://.godot/imported/traffic-light-object-vertical.fbx-853d6b76abd12da9b0417d1deecddd01.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/traffic-light-object-vertical.fbx"
-dest_files=["res://.godot/imported/traffic-light-object-vertical.fbx-375fd2d55b1c8f5611cc9d569e662638.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/traffic-light-object-vertical.fbx"
+dest_files=["res://.godot/imported/traffic-light-object-vertical.fbx-853d6b76abd12da9b0417d1deecddd01.scn"]
 
 [params]
 

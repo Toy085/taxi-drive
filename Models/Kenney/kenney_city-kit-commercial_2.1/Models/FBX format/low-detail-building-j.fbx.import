@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://badk5trhjgwsh"
-path="res://.godot/imported/low-detail-building-j.fbx-6d2e4b9ea5f9cb0ba09fcf13a4ba7508.scn"
+path="res://.godot/imported/low-detail-building-j.fbx-5fbc7420b6eb1cd42ca335621a5d963b.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-commercial_2.1/Models/FBX format/low-detail-building-j.fbx"
-dest_files=["res://.godot/imported/low-detail-building-j.fbx-6d2e4b9ea5f9cb0ba09fcf13a4ba7508.scn"]
+source_file="res://models/Kenney/kenney_city-kit-commercial_2.1/Models/FBX format/low-detail-building-j.fbx"
+dest_files=["res://.godot/imported/low-detail-building-j.fbx-5fbc7420b6eb1cd42ca335621a5d963b.scn"]
 
 [params]
 

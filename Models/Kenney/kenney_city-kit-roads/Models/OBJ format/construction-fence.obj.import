@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bn8exhf2dpewh"
-path="res://.godot/imported/construction-fence.obj-d33961cd0af48ef308c84d2f2d66379f.mesh"
+path="res://.godot/imported/construction-fence.obj-920a7624078ffc4aa49bed2144b69f3c.mesh"
 
 [deps]
 
-files=["res://.godot/imported/construction-fence.obj-d33961cd0af48ef308c84d2f2d66379f.mesh"]
+files=["res://.godot/imported/construction-fence.obj-920a7624078ffc4aa49bed2144b69f3c.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/construction-fence.obj"
-dest_files=["res://.godot/imported/construction-fence.obj-d33961cd0af48ef308c84d2f2d66379f.mesh", "res://.godot/imported/construction-fence.obj-d33961cd0af48ef308c84d2f2d66379f.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/construction-fence.obj"
+dest_files=["res://.godot/imported/construction-fence.obj-920a7624078ffc4aa49bed2144b69f3c.mesh", "res://.godot/imported/construction-fence.obj-920a7624078ffc4aa49bed2144b69f3c.mesh"]
 
 [params]
 

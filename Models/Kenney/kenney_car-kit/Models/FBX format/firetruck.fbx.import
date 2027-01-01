@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bi3aaw0w8wee4"
-path="res://.godot/imported/firetruck.fbx-2d19f59859d740285ab437a510d6cac0.scn"
+path="res://.godot/imported/firetruck.fbx-dfe60f7c716680f347419586d05778d9.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/FBX format/firetruck.fbx"
-dest_files=["res://.godot/imported/firetruck.fbx-2d19f59859d740285ab437a510d6cac0.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/FBX format/firetruck.fbx"
+dest_files=["res://.godot/imported/firetruck.fbx-dfe60f7c716680f347419586d05778d9.scn"]
 
 [params]
 

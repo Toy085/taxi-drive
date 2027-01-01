@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://l4nmrrrbk86h"
-path="res://.godot/imported/road-side-exit-barrier.obj-693f8931d60cbd00a4186ae813f0e6e7.mesh"
+path="res://.godot/imported/road-side-exit-barrier.obj-4e2a821808cc5fcdc6e3911c5cd6207c.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-side-exit-barrier.obj-693f8931d60cbd00a4186ae813f0e6e7.mesh"]
+files=["res://.godot/imported/road-side-exit-barrier.obj-4e2a821808cc5fcdc6e3911c5cd6207c.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-side-exit-barrier.obj"
-dest_files=["res://.godot/imported/road-side-exit-barrier.obj-693f8931d60cbd00a4186ae813f0e6e7.mesh", "res://.godot/imported/road-side-exit-barrier.obj-693f8931d60cbd00a4186ae813f0e6e7.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-side-exit-barrier.obj"
+dest_files=["res://.godot/imported/road-side-exit-barrier.obj-4e2a821808cc5fcdc6e3911c5cd6207c.mesh", "res://.godot/imported/road-side-exit-barrier.obj-4e2a821808cc5fcdc6e3911c5cd6207c.mesh"]
 
 [params]
 

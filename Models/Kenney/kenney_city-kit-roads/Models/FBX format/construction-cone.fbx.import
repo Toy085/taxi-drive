@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://6gha0wr08q4g"
-path="res://.godot/imported/construction-cone.fbx-0efe637be9ed4535d8e42565ea5c07c6.scn"
+path="res://.godot/imported/construction-cone.fbx-a3b510fde4e0f3529d6af484efbb695a.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/construction-cone.fbx"
-dest_files=["res://.godot/imported/construction-cone.fbx-0efe637be9ed4535d8e42565ea5c07c6.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/construction-cone.fbx"
+dest_files=["res://.godot/imported/construction-cone.fbx-a3b510fde4e0f3529d6af484efbb695a.scn"]
 
 [params]
 

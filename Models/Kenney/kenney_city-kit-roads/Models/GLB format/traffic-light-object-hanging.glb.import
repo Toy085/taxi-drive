@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://t4alga6tmrgp"
-path="res://.godot/imported/traffic-light-object-hanging.glb-f92eedf0e3c213c3df13f0b08a8024ec.scn"
+path="res://.godot/imported/traffic-light-object-hanging.glb-70e17b4e803f9a25c202766dd10a4b9c.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/traffic-light-object-hanging.glb"
-dest_files=["res://.godot/imported/traffic-light-object-hanging.glb-f92eedf0e3c213c3df13f0b08a8024ec.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/traffic-light-object-hanging.glb"
+dest_files=["res://.godot/imported/traffic-light-object-hanging.glb-70e17b4e803f9a25c202766dd10a4b9c.scn"]
 
 [params]
 

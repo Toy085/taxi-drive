@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://rxgsmti2svjt"
-path="res://.godot/imported/dumpster.obj-264a4c60779aab64b9754e20b35e707e.mesh"
+path="res://.godot/imported/dumpster.obj-0b8f0b392b869e68551bd80d20734f69.mesh"
 
 [deps]
 
-files=["res://.godot/imported/dumpster.obj-264a4c60779aab64b9754e20b35e707e.mesh"]
+files=["res://.godot/imported/dumpster.obj-0b8f0b392b869e68551bd80d20734f69.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/dumpster.obj"
-dest_files=["res://.godot/imported/dumpster.obj-264a4c60779aab64b9754e20b35e707e.mesh", "res://.godot/imported/dumpster.obj-264a4c60779aab64b9754e20b35e707e.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/dumpster.obj"
+dest_files=["res://.godot/imported/dumpster.obj-0b8f0b392b869e68551bd80d20734f69.mesh", "res://.godot/imported/dumpster.obj-0b8f0b392b869e68551bd80d20734f69.mesh"]
 
 [params]
 

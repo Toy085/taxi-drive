@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dasyhydwkkkw4"
-path="res://.godot/imported/electricity-pole.glb-ebd6f5a13a36dc64cdbf54c0d38ba82c.scn"
+path="res://.godot/imported/electricity-pole.glb-13b51c57438f8df579221dac4df7c6da.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/electricity-pole.glb"
-dest_files=["res://.godot/imported/electricity-pole.glb-ebd6f5a13a36dc64cdbf54c0d38ba82c.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/electricity-pole.glb"
+dest_files=["res://.godot/imported/electricity-pole.glb-13b51c57438f8df579221dac4df7c6da.scn"]
 
 [params]
 

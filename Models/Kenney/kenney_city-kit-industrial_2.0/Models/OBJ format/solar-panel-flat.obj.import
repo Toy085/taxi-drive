@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bpvx4hxxnycqo"
-path="res://.godot/imported/solar-panel-flat.obj-cacf2d443f211d96aaf4eeb0a02d1acc.mesh"
+path="res://.godot/imported/solar-panel-flat.obj-4b9dd4f84b317696d7ca3e4f357c7655.mesh"
 
 [deps]
 
-files=["res://.godot/imported/solar-panel-flat.obj-cacf2d443f211d96aaf4eeb0a02d1acc.mesh"]
+files=["res://.godot/imported/solar-panel-flat.obj-4b9dd4f84b317696d7ca3e4f357c7655.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Models/OBJ format/solar-panel-flat.obj"
-dest_files=["res://.godot/imported/solar-panel-flat.obj-cacf2d443f211d96aaf4eeb0a02d1acc.mesh", "res://.godot/imported/solar-panel-flat.obj-cacf2d443f211d96aaf4eeb0a02d1acc.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Models/OBJ format/solar-panel-flat.obj"
+dest_files=["res://.godot/imported/solar-panel-flat.obj-4b9dd4f84b317696d7ca3e4f357c7655.mesh", "res://.godot/imported/solar-panel-flat.obj-4b9dd4f84b317696d7ca3e4f357c7655.mesh"]
 
 [params]
 

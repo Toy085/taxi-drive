@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://tvd608lrapbt"
-path="res://.godot/imported/debris-plate-a.png-d31a2cd8a9b04909521ae0cb8b599f9b.ctex"
+path="res://.godot/imported/debris-plate-a.png-814504b30f5ad469f8891a104edf865e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Previews/debris-plate-a.png"
-dest_files=["res://.godot/imported/debris-plate-a.png-d31a2cd8a9b04909521ae0cb8b599f9b.ctex"]
+source_file="res://models/Kenney/kenney_car-kit/Previews/debris-plate-a.png"
+dest_files=["res://.godot/imported/debris-plate-a.png-814504b30f5ad469f8891a104edf865e.ctex"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d1tdangqpmcbl"
-path="res://.godot/imported/construction-cone.glb-56f6c71b91af3808d30665db99fbf011.scn"
+path="res://.godot/imported/construction-cone.glb-21eae401b7cd1d5538099665953e67da.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/construction-cone.glb"
-dest_files=["res://.godot/imported/construction-cone.glb-56f6c71b91af3808d30665db99fbf011.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/construction-cone.glb"
+dest_files=["res://.godot/imported/construction-cone.glb-21eae401b7cd1d5538099665953e67da.scn"]
 
 [params]
 

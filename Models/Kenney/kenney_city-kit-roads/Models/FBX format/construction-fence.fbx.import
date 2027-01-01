@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://2cy6yb4bqlbv"
-path="res://.godot/imported/construction-fence.fbx-a5a4724595c4077b04d49d75a7893c20.scn"
+path="res://.godot/imported/construction-fence.fbx-3f85fcd2a584ffd6110c8c9b8395da80.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/construction-fence.fbx"
-dest_files=["res://.godot/imported/construction-fence.fbx-a5a4724595c4077b04d49d75a7893c20.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/construction-fence.fbx"
+dest_files=["res://.godot/imported/construction-fence.fbx-3f85fcd2a584ffd6110c8c9b8395da80.scn"]
 
 [params]
 

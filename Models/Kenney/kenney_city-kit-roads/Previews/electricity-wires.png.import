@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bt8fls8bjky1o"
-path="res://.godot/imported/electricity-wires.png-4c97efa8dc8043b854ec9f24f21e7366.ctex"
+path="res://.godot/imported/electricity-wires.png-5c658fdca66cf3f58491ecd066a2acde.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/electricity-wires.png"
-dest_files=["res://.godot/imported/electricity-wires.png-4c97efa8dc8043b854ec9f24f21e7366.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/electricity-wires.png"
+dest_files=["res://.godot/imported/electricity-wires.png-5c658fdca66cf3f58491ecd066a2acde.ctex"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dghr0pet374sc"
-path="res://.godot/imported/windmill.obj-0eb8f39f8c774b4aecc8ac741936d859.mesh"
+path="res://.godot/imported/windmill.obj-0088c9a4aff4722b717f937ab139109f.mesh"
 
 [deps]
 
-files=["res://.godot/imported/windmill.obj-0eb8f39f8c774b4aecc8ac741936d859.mesh"]
+files=["res://.godot/imported/windmill.obj-0088c9a4aff4722b717f937ab139109f.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Models/OBJ format/windmill.obj"
-dest_files=["res://.godot/imported/windmill.obj-0eb8f39f8c774b4aecc8ac741936d859.mesh", "res://.godot/imported/windmill.obj-0eb8f39f8c774b4aecc8ac741936d859.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Models/OBJ format/windmill.obj"
+dest_files=["res://.godot/imported/windmill.obj-0088c9a4aff4722b717f937ab139109f.mesh", "res://.godot/imported/windmill.obj-0088c9a4aff4722b717f937ab139109f.mesh"]
 
 [params]
 

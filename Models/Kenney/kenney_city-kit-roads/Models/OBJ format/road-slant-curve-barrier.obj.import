@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://clsr6ex5ri3ti"
-path="res://.godot/imported/road-slant-curve-barrier.obj-0dc9ef0111514986b63952ba1fa96bb9.mesh"
+path="res://.godot/imported/road-slant-curve-barrier.obj-3a7e53da938930f9024c2576fdf33e8f.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-slant-curve-barrier.obj-0dc9ef0111514986b63952ba1fa96bb9.mesh"]
+files=["res://.godot/imported/road-slant-curve-barrier.obj-3a7e53da938930f9024c2576fdf33e8f.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-slant-curve-barrier.obj"
-dest_files=["res://.godot/imported/road-slant-curve-barrier.obj-0dc9ef0111514986b63952ba1fa96bb9.mesh", "res://.godot/imported/road-slant-curve-barrier.obj-0dc9ef0111514986b63952ba1fa96bb9.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-slant-curve-barrier.obj"
+dest_files=["res://.godot/imported/road-slant-curve-barrier.obj-3a7e53da938930f9024c2576fdf33e8f.mesh", "res://.godot/imported/road-slant-curve-barrier.obj-3a7e53da938930f9024c2576fdf33e8f.mesh"]
 
 [params]
 

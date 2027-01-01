@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://taeux6b1wkat"
-path="res://.godot/imported/road-end-round-barrier.obj-810941a7100da5871cc9ba03a549fa73.mesh"
+path="res://.godot/imported/road-end-round-barrier.obj-993a5f22a57c9cbe15a592231352f321.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-end-round-barrier.obj-810941a7100da5871cc9ba03a549fa73.mesh"]
+files=["res://.godot/imported/road-end-round-barrier.obj-993a5f22a57c9cbe15a592231352f321.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-end-round-barrier.obj"
-dest_files=["res://.godot/imported/road-end-round-barrier.obj-810941a7100da5871cc9ba03a549fa73.mesh", "res://.godot/imported/road-end-round-barrier.obj-810941a7100da5871cc9ba03a549fa73.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-end-round-barrier.obj"
+dest_files=["res://.godot/imported/road-end-round-barrier.obj-993a5f22a57c9cbe15a592231352f321.mesh", "res://.godot/imported/road-end-round-barrier.obj-993a5f22a57c9cbe15a592231352f321.mesh"]
 
 [params]
 

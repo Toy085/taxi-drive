@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dgrxd37ieuwq"
-path="res://.godot/imported/road-bend-sidewalk.obj-2ce779b7dc0527980b798810e942d650.mesh"
+path="res://.godot/imported/road-bend-sidewalk.obj-8a5ce169ddaec6c751168fc7b5ec974e.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-bend-sidewalk.obj-2ce779b7dc0527980b798810e942d650.mesh"]
+files=["res://.godot/imported/road-bend-sidewalk.obj-8a5ce169ddaec6c751168fc7b5ec974e.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-bend-sidewalk.obj"
-dest_files=["res://.godot/imported/road-bend-sidewalk.obj-2ce779b7dc0527980b798810e942d650.mesh", "res://.godot/imported/road-bend-sidewalk.obj-2ce779b7dc0527980b798810e942d650.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-bend-sidewalk.obj"
+dest_files=["res://.godot/imported/road-bend-sidewalk.obj-8a5ce169ddaec6c751168fc7b5ec974e.mesh", "res://.godot/imported/road-bend-sidewalk.obj-8a5ce169ddaec6c751168fc7b5ec974e.mesh"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://poeef5iayxcl"
-path="res://.godot/imported/electricity-pole-single.png-9fc5d6aa1f403f770913da7b707f8c65.ctex"
+path="res://.godot/imported/electricity-pole-single.png-e1380953cd617cffd6114d014fe9639d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/electricity-pole-single.png"
-dest_files=["res://.godot/imported/electricity-pole-single.png-9fc5d6aa1f403f770913da7b707f8c65.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/electricity-pole-single.png"
+dest_files=["res://.godot/imported/electricity-pole-single.png-e1380953cd617cffd6114d014fe9639d.ctex"]
 
 [params]
 

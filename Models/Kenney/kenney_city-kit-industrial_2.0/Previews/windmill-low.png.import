@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bd5j8awhsaa0p"
-path="res://.godot/imported/windmill-low.png-f598a7745b3b80f735ef09ccd76b80a3.ctex"
+path="res://.godot/imported/windmill-low.png-f035fe139bb55898b788dde6d37930f1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Previews/windmill-low.png"
-dest_files=["res://.godot/imported/windmill-low.png-f598a7745b3b80f735ef09ccd76b80a3.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Previews/windmill-low.png"
+dest_files=["res://.godot/imported/windmill-low.png-f035fe139bb55898b788dde6d37930f1.ctex"]
 
 [params]
 

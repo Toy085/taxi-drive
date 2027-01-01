@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dceeq1e10sfr2"
-path="res://.godot/imported/wheel-tractor-dark-front.obj-5dbc5074d0ce78abe07e5dcea169dc9e.mesh"
+path="res://.godot/imported/wheel-tractor-dark-front.obj-db47ade1d980134e76d6b85b934469d1.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wheel-tractor-dark-front.obj-5dbc5074d0ce78abe07e5dcea169dc9e.mesh"]
+files=["res://.godot/imported/wheel-tractor-dark-front.obj-db47ade1d980134e76d6b85b934469d1.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/wheel-tractor-dark-front.obj"
-dest_files=["res://.godot/imported/wheel-tractor-dark-front.obj-5dbc5074d0ce78abe07e5dcea169dc9e.mesh", "res://.godot/imported/wheel-tractor-dark-front.obj-5dbc5074d0ce78abe07e5dcea169dc9e.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/wheel-tractor-dark-front.obj"
+dest_files=["res://.godot/imported/wheel-tractor-dark-front.obj-db47ade1d980134e76d6b85b934469d1.mesh", "res://.godot/imported/wheel-tractor-dark-front.obj-db47ade1d980134e76d6b85b934469d1.mesh"]
 
 [params]
 

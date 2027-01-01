@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ctqswhcebqmeg"
-path="res://.godot/imported/road-crossing.glb-a582b42e5b9545a614a89306168cd8b9.scn"
+path="res://.godot/imported/road-crossing.glb-078942d59e4570013daf2debc32c6ec3.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/road-crossing.glb"
-dest_files=["res://.godot/imported/road-crossing.glb-a582b42e5b9545a614a89306168cd8b9.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/road-crossing.glb"
+dest_files=["res://.godot/imported/road-crossing.glb-078942d59e4570013daf2debc32c6ec3.scn"]
 
 [params]
 

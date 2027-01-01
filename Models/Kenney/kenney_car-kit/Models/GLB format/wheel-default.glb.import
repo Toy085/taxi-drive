@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cop4vey8rhcrp"
-path="res://.godot/imported/wheel-default.glb-5282a798fd8f9bd6e3de9bece00ba006.scn"
+path="res://.godot/imported/wheel-default.glb-6e6c3147435c9a4bcef9980acadc7fa1.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/GLB format/wheel-default.glb"
-dest_files=["res://.godot/imported/wheel-default.glb-5282a798fd8f9bd6e3de9bece00ba006.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/GLB format/wheel-default.glb"
+dest_files=["res://.godot/imported/wheel-default.glb-6e6c3147435c9a4bcef9980acadc7fa1.scn"]
 
 [params]
 

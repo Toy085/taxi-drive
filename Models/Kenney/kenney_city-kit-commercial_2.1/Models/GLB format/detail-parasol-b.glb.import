@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cltf66alt5cg3"
-path="res://.godot/imported/detail-parasol-b.glb-67a0b92c6e040973e31b9cf43a4d8fa4.scn"
+path="res://.godot/imported/detail-parasol-b.glb-4bc92261f488837d50a3e39db6d13742.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-commercial_2.1/Models/GLB format/detail-parasol-b.glb"
-dest_files=["res://.godot/imported/detail-parasol-b.glb-67a0b92c6e040973e31b9cf43a4d8fa4.scn"]
+source_file="res://models/Kenney/kenney_city-kit-commercial_2.1/Models/GLB format/detail-parasol-b.glb"
+dest_files=["res://.godot/imported/detail-parasol-b.glb-4bc92261f488837d50a3e39db6d13742.scn"]
 
 [params]
 

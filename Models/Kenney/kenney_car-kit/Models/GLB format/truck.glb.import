@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cannwxt3nap7l"
-path="res://.godot/imported/truck.glb-7b8f948a5a5000f8a125157991aa2eef.scn"
+path="res://.godot/imported/truck.glb-3756310e671b76e114f2f14c917c865b.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/GLB format/truck.glb"
-dest_files=["res://.godot/imported/truck.glb-7b8f948a5a5000f8a125157991aa2eef.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/GLB format/truck.glb"
+dest_files=["res://.godot/imported/truck.glb-3756310e671b76e114f2f14c917c865b.scn"]
 
 [params]
 

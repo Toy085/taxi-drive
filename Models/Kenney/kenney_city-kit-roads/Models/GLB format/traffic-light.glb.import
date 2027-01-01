@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://di8kqf7ko16hg"
-path="res://.godot/imported/traffic-light.glb-a177cc976d70ade63428ec2516b99aeb.scn"
+path="res://.godot/imported/traffic-light.glb-8eaf8ce58dafa191fa2aae5d34f1443d.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/traffic-light.glb"
-dest_files=["res://.godot/imported/traffic-light.glb-a177cc976d70ade63428ec2516b99aeb.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/traffic-light.glb"
+dest_files=["res://.godot/imported/traffic-light.glb-8eaf8ce58dafa191fa2aae5d34f1443d.scn"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://ce3jald6btbkn"
-path="res://.godot/imported/wheel-truck.obj-c8681c3c6681eb2b016186e50d0d9d11.mesh"
+path="res://.godot/imported/wheel-truck.obj-e75b2e26ccfdd6955efd94cd081af3f0.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wheel-truck.obj-c8681c3c6681eb2b016186e50d0d9d11.mesh"]
+files=["res://.godot/imported/wheel-truck.obj-e75b2e26ccfdd6955efd94cd081af3f0.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/wheel-truck.obj"
-dest_files=["res://.godot/imported/wheel-truck.obj-c8681c3c6681eb2b016186e50d0d9d11.mesh", "res://.godot/imported/wheel-truck.obj-c8681c3c6681eb2b016186e50d0d9d11.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/wheel-truck.obj"
+dest_files=["res://.godot/imported/wheel-truck.obj-e75b2e26ccfdd6955efd94cd081af3f0.mesh", "res://.godot/imported/wheel-truck.obj-e75b2e26ccfdd6955efd94cd081af3f0.mesh"]
 
 [params]
 

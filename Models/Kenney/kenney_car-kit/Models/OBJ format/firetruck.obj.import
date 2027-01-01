@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://duemvi1xqsvj4"
-path="res://.godot/imported/firetruck.obj-f5ebd00f3e60897abd152f7e8582c532.mesh"
+path="res://.godot/imported/firetruck.obj-e119eb20cba19e927e2abee8e9f6d961.mesh"
 
 [deps]
 
-files=["res://.godot/imported/firetruck.obj-f5ebd00f3e60897abd152f7e8582c532.mesh"]
+files=["res://.godot/imported/firetruck.obj-e119eb20cba19e927e2abee8e9f6d961.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/firetruck.obj"
-dest_files=["res://.godot/imported/firetruck.obj-f5ebd00f3e60897abd152f7e8582c532.mesh", "res://.godot/imported/firetruck.obj-f5ebd00f3e60897abd152f7e8582c532.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/firetruck.obj"
+dest_files=["res://.godot/imported/firetruck.obj-e119eb20cba19e927e2abee8e9f6d961.mesh", "res://.godot/imported/firetruck.obj-e119eb20cba19e927e2abee8e9f6d961.mesh"]
 
 [params]
 

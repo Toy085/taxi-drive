@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cq17748ta71ry"
-path.s3tc="res://.godot/imported/colormap.png-596ab389049d3bc9676c81084efdffe4.s3tc.ctex"
+path.s3tc="res://.godot/imported/colormap.png-1011de66dd9bfdedd0fdebc5100d8edb.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/Textures/colormap.png"
-dest_files=["res://.godot/imported/colormap.png-596ab389049d3bc9676c81084efdffe4.s3tc.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/Textures/colormap.png"
+dest_files=["res://.godot/imported/colormap.png-1011de66dd9bfdedd0fdebc5100d8edb.s3tc.ctex"]
 
 [params]
 

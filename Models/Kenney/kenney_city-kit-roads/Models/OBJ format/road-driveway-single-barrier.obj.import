@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://c7q1pfcn1sfxy"
-path="res://.godot/imported/road-driveway-single-barrier.obj-2ad6d2cfd23d697caa4ba9ac75eeeca7.mesh"
+path="res://.godot/imported/road-driveway-single-barrier.obj-5da480c3da25ffb1fd3d1807966d4eaa.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-driveway-single-barrier.obj-2ad6d2cfd23d697caa4ba9ac75eeeca7.mesh"]
+files=["res://.godot/imported/road-driveway-single-barrier.obj-5da480c3da25ffb1fd3d1807966d4eaa.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-driveway-single-barrier.obj"
-dest_files=["res://.godot/imported/road-driveway-single-barrier.obj-2ad6d2cfd23d697caa4ba9ac75eeeca7.mesh", "res://.godot/imported/road-driveway-single-barrier.obj-2ad6d2cfd23d697caa4ba9ac75eeeca7.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-driveway-single-barrier.obj"
+dest_files=["res://.godot/imported/road-driveway-single-barrier.obj-5da480c3da25ffb1fd3d1807966d4eaa.mesh", "res://.godot/imported/road-driveway-single-barrier.obj-5da480c3da25ffb1fd3d1807966d4eaa.mesh"]
 
 [params]
 

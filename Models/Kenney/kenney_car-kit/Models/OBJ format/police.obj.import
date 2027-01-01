@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://mhpko7o8qg2b"
-path="res://.godot/imported/police.obj-8a1db803f201f2aa8dff8f945e408aaf.mesh"
+path="res://.godot/imported/police.obj-722b59cd4226efdb418e9ece6f467032.mesh"
 
 [deps]
 
-files=["res://.godot/imported/police.obj-8a1db803f201f2aa8dff8f945e408aaf.mesh"]
+files=["res://.godot/imported/police.obj-722b59cd4226efdb418e9ece6f467032.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/police.obj"
-dest_files=["res://.godot/imported/police.obj-8a1db803f201f2aa8dff8f945e408aaf.mesh", "res://.godot/imported/police.obj-8a1db803f201f2aa8dff8f945e408aaf.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/police.obj"
+dest_files=["res://.godot/imported/police.obj-722b59cd4226efdb418e9ece6f467032.mesh", "res://.godot/imported/police.obj-722b59cd4226efdb418e9ece6f467032.mesh"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://biwtivq1b00qr"
-path="res://.godot/imported/debris-plate-b.glb-7d0bc562b74552e24b3d0717307201c3.scn"
+path="res://.godot/imported/debris-plate-b.glb-23fdcb0de0aad2d926748e6d22315fe8.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/GLB format/debris-plate-b.glb"
-dest_files=["res://.godot/imported/debris-plate-b.glb-7d0bc562b74552e24b3d0717307201c3.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/GLB format/debris-plate-b.glb"
+dest_files=["res://.godot/imported/debris-plate-b.glb-23fdcb0de0aad2d926748e6d22315fe8.scn"]
 
 [params]
 

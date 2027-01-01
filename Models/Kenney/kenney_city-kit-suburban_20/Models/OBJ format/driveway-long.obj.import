@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://co7cqdju56vx4"
-path="res://.godot/imported/driveway-long.obj-9b56803b4f4b8623bf55d25ecdd7fed1.mesh"
+path="res://.godot/imported/driveway-long.obj-e3e6bff3dff50ddc8c568df12b68941c.mesh"
 
 [deps]
 
-files=["res://.godot/imported/driveway-long.obj-9b56803b4f4b8623bf55d25ecdd7fed1.mesh"]
+files=["res://.godot/imported/driveway-long.obj-e3e6bff3dff50ddc8c568df12b68941c.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Models/OBJ format/driveway-long.obj"
-dest_files=["res://.godot/imported/driveway-long.obj-9b56803b4f4b8623bf55d25ecdd7fed1.mesh", "res://.godot/imported/driveway-long.obj-9b56803b4f4b8623bf55d25ecdd7fed1.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Models/OBJ format/driveway-long.obj"
+dest_files=["res://.godot/imported/driveway-long.obj-e3e6bff3dff50ddc8c568df12b68941c.mesh", "res://.godot/imported/driveway-long.obj-e3e6bff3dff50ddc8c568df12b68941c.mesh"]
 
 [params]
 

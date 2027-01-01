@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dxisgrodto6ts"
-path="res://.godot/imported/path-stones-long.glb-2712e7ce46db940aaf7256a0a3963a13.scn"
+path="res://.godot/imported/path-stones-long.glb-4a5f2a2f6317f8703f2b9ca8838967a2.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Models/GLB format/path-stones-long.glb"
-dest_files=["res://.godot/imported/path-stones-long.glb-2712e7ce46db940aaf7256a0a3963a13.scn"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Models/GLB format/path-stones-long.glb"
+dest_files=["res://.godot/imported/path-stones-long.glb-4a5f2a2f6317f8703f2b9ca8838967a2.scn"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cwwu07dbrif7g"
-path="res://.godot/imported/wheel-default.png-eb8f57520701061ebb12a21bcf9e6a8c.ctex"
+path="res://.godot/imported/wheel-default.png-f6a2bcffed506d36814d2a6060d1cad9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Previews/wheel-default.png"
-dest_files=["res://.godot/imported/wheel-default.png-eb8f57520701061ebb12a21bcf9e6a8c.ctex"]
+source_file="res://models/Kenney/kenney_car-kit/Previews/wheel-default.png"
+dest_files=["res://.godot/imported/wheel-default.png-f6a2bcffed506d36814d2a6060d1cad9.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bfffcyv71ypdr"
-path="res://.godot/imported/road-straight-barrier.png-4b7f97e1c86f808ef223b388fad553d5.ctex"
+path="res://.godot/imported/road-straight-barrier.png-f81783f91793faa601e68101f221a32f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/road-straight-barrier.png"
-dest_files=["res://.godot/imported/road-straight-barrier.png-4b7f97e1c86f808ef223b388fad553d5.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/road-straight-barrier.png"
+dest_files=["res://.godot/imported/road-straight-barrier.png-f81783f91793faa601e68101f221a32f.ctex"]
 
 [params]
 

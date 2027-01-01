@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dalbgt8k8ctx0"
-path="res://.godot/imported/low-detail-building-f.obj-e209f8e33697b563c6d609498e9d9762.mesh"
+path="res://.godot/imported/low-detail-building-f.obj-6016daf6c1b19da1c22a62662cc0ab27.mesh"
 
 [deps]
 
-files=["res://.godot/imported/low-detail-building-f.obj-e209f8e33697b563c6d609498e9d9762.mesh"]
+files=["res://.godot/imported/low-detail-building-f.obj-6016daf6c1b19da1c22a62662cc0ab27.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-commercial_2.1/Models/OBJ format/low-detail-building-f.obj"
-dest_files=["res://.godot/imported/low-detail-building-f.obj-e209f8e33697b563c6d609498e9d9762.mesh", "res://.godot/imported/low-detail-building-f.obj-e209f8e33697b563c6d609498e9d9762.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-commercial_2.1/Models/OBJ format/low-detail-building-f.obj"
+dest_files=["res://.godot/imported/low-detail-building-f.obj-6016daf6c1b19da1c22a62662cc0ab27.mesh", "res://.godot/imported/low-detail-building-f.obj-6016daf6c1b19da1c22a62662cc0ab27.mesh"]
 
 [params]
 

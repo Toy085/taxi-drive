@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://fl05vqkmql8w"
-path="res://.godot/imported/road-curve-intersection.obj-263ab788e0740fe9df0a54f9a42f3fbd.mesh"
+path="res://.godot/imported/road-curve-intersection.obj-717a97f824846e521e487fc935813bd0.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-curve-intersection.obj-263ab788e0740fe9df0a54f9a42f3fbd.mesh"]
+files=["res://.godot/imported/road-curve-intersection.obj-717a97f824846e521e487fc935813bd0.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-curve-intersection.obj"
-dest_files=["res://.godot/imported/road-curve-intersection.obj-263ab788e0740fe9df0a54f9a42f3fbd.mesh", "res://.godot/imported/road-curve-intersection.obj-263ab788e0740fe9df0a54f9a42f3fbd.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-curve-intersection.obj"
+dest_files=["res://.godot/imported/road-curve-intersection.obj-717a97f824846e521e487fc935813bd0.mesh", "res://.godot/imported/road-curve-intersection.obj-717a97f824846e521e487fc935813bd0.mesh"]
 
 [params]
 

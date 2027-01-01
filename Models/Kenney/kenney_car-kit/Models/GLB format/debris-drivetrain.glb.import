@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dov1ynoi3brc"
-path="res://.godot/imported/debris-drivetrain.glb-56effad5de8cc5b4f6ea70626a281f92.scn"
+path="res://.godot/imported/debris-drivetrain.glb-5e3eb619e8fd3d451fdc4477a081080b.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/GLB format/debris-drivetrain.glb"
-dest_files=["res://.godot/imported/debris-drivetrain.glb-56effad5de8cc5b4f6ea70626a281f92.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/GLB format/debris-drivetrain.glb"
+dest_files=["res://.godot/imported/debris-drivetrain.glb-5e3eb619e8fd3d451fdc4477a081080b.scn"]
 
 [params]
 

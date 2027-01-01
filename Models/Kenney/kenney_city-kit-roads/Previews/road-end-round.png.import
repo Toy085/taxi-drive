@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ca2ncd83mk4up"
-path="res://.godot/imported/road-end-round.png-99bf7c36b8a73a81c24b50a412d101b0.ctex"
+path="res://.godot/imported/road-end-round.png-aa82812f7e872799d52a4212cdd4d271.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/road-end-round.png"
-dest_files=["res://.godot/imported/road-end-round.png-99bf7c36b8a73a81c24b50a412d101b0.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/road-end-round.png"
+dest_files=["res://.godot/imported/road-end-round.png-aa82812f7e872799d52a4212cdd4d271.ctex"]
 
 [params]
 

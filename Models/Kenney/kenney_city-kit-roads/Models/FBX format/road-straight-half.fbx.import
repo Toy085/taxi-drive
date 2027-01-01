@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://i3og5calodn6"
-path="res://.godot/imported/road-straight-half.fbx-b766fa77b6222838c1d26b822d04b5af.scn"
+path="res://.godot/imported/road-straight-half.fbx-5e1925d882b88bbbca894974c795af04.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-straight-half.fbx"
-dest_files=["res://.godot/imported/road-straight-half.fbx-b766fa77b6222838c1d26b822d04b5af.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-straight-half.fbx"
+dest_files=["res://.godot/imported/road-straight-half.fbx-5e1925d882b88bbbca894974c795af04.scn"]
 
 [params]
 

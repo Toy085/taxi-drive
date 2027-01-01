@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b4rf5ayjltbfg"
-path="res://.godot/imported/road-slant-flat.obj-94d22dc01a090d0a6e0f6eca5f9997e1.mesh"
+path="res://.godot/imported/road-slant-flat.obj-e028d0506a6403af3595575248062ddb.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-slant-flat.obj-94d22dc01a090d0a6e0f6eca5f9997e1.mesh"]
+files=["res://.godot/imported/road-slant-flat.obj-e028d0506a6403af3595575248062ddb.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-slant-flat.obj"
-dest_files=["res://.godot/imported/road-slant-flat.obj-94d22dc01a090d0a6e0f6eca5f9997e1.mesh", "res://.godot/imported/road-slant-flat.obj-94d22dc01a090d0a6e0f6eca5f9997e1.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-slant-flat.obj"
+dest_files=["res://.godot/imported/road-slant-flat.obj-e028d0506a6403af3595575248062ddb.mesh", "res://.godot/imported/road-slant-flat.obj-e028d0506a6403af3595575248062ddb.mesh"]
 
 [params]
 

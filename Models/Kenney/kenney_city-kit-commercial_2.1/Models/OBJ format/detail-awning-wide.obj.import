@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://odc5gumn234n"
-path="res://.godot/imported/detail-awning-wide.obj-dcfca8332557e18f4da0677ca501cc02.mesh"
+path="res://.godot/imported/detail-awning-wide.obj-64b965a5252a42d577445cd91237d26f.mesh"
 
 [deps]
 
-files=["res://.godot/imported/detail-awning-wide.obj-dcfca8332557e18f4da0677ca501cc02.mesh"]
+files=["res://.godot/imported/detail-awning-wide.obj-64b965a5252a42d577445cd91237d26f.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-commercial_2.1/Models/OBJ format/detail-awning-wide.obj"
-dest_files=["res://.godot/imported/detail-awning-wide.obj-dcfca8332557e18f4da0677ca501cc02.mesh", "res://.godot/imported/detail-awning-wide.obj-dcfca8332557e18f4da0677ca501cc02.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-commercial_2.1/Models/OBJ format/detail-awning-wide.obj"
+dest_files=["res://.godot/imported/detail-awning-wide.obj-64b965a5252a42d577445cd91237d26f.mesh", "res://.godot/imported/detail-awning-wide.obj-64b965a5252a42d577445cd91237d26f.mesh"]
 
 [params]
 

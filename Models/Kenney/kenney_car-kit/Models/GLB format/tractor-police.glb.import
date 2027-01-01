@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bcefremaje54t"
-path="res://.godot/imported/tractor-police.glb-5f85fe0ca2f6374e4c61b6e4f66ec6cf.scn"
+path="res://.godot/imported/tractor-police.glb-dec7d8be415c1fdc11c0b600437c2fd3.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/GLB format/tractor-police.glb"
-dest_files=["res://.godot/imported/tractor-police.glb-5f85fe0ca2f6374e4c61b6e4f66ec6cf.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/GLB format/tractor-police.glb"
+dest_files=["res://.godot/imported/tractor-police.glb-dec7d8be415c1fdc11c0b600437c2fd3.scn"]
 
 [params]
 

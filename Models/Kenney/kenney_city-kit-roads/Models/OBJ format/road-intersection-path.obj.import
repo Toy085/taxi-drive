@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://rc80svd7cpxo"
-path="res://.godot/imported/road-intersection-path.obj-a0e91d5a05e2610d1c8b1c880ddb70ae.mesh"
+path="res://.godot/imported/road-intersection-path.obj-d1b5648350ecb7735c02e0dadfe585d2.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-intersection-path.obj-a0e91d5a05e2610d1c8b1c880ddb70ae.mesh"]
+files=["res://.godot/imported/road-intersection-path.obj-d1b5648350ecb7735c02e0dadfe585d2.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-intersection-path.obj"
-dest_files=["res://.godot/imported/road-intersection-path.obj-a0e91d5a05e2610d1c8b1c880ddb70ae.mesh", "res://.godot/imported/road-intersection-path.obj-a0e91d5a05e2610d1c8b1c880ddb70ae.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-intersection-path.obj"
+dest_files=["res://.godot/imported/road-intersection-path.obj-d1b5648350ecb7735c02e0dadfe585d2.mesh", "res://.godot/imported/road-intersection-path.obj-d1b5648350ecb7735c02e0dadfe585d2.mesh"]
 
 [params]
 

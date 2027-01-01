@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ckdmtl008iopl"
-path="res://.godot/imported/road-crossroad-line.glb-1ee9e5e3647d2b5b1a846904fd961ff2.scn"
+path="res://.godot/imported/road-crossroad-line.glb-3335c3a52a5d13aa50a1c7e1fe362212.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/road-crossroad-line.glb"
-dest_files=["res://.godot/imported/road-crossroad-line.glb-1ee9e5e3647d2b5b1a846904fd961ff2.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/road-crossroad-line.glb"
+dest_files=["res://.godot/imported/road-crossroad-line.glb-3335c3a52a5d13aa50a1c7e1fe362212.scn"]
 
 [params]
 

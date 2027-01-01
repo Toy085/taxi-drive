@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dh6khj7w3mjet"
-path="res://.godot/imported/sedan-sports.glb-0308c41ce643bb9efebd3332cf5381dc.scn"
+path="res://.godot/imported/sedan-sports.glb-55a32aeaae46c8c3dc1f6a5e0f3ee442.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/GLB format/sedan-sports.glb"
-dest_files=["res://.godot/imported/sedan-sports.glb-0308c41ce643bb9efebd3332cf5381dc.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/GLB format/sedan-sports.glb"
+dest_files=["res://.godot/imported/sedan-sports.glb-55a32aeaae46c8c3dc1f6a5e0f3ee442.scn"]
 
 [params]
 

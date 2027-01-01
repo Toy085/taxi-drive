@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cvnyn0muwit76"
-path="res://.godot/imported/road-curve-intersection-barrier.png-927c9c61839b65578e2e58027e46df61.ctex"
+path="res://.godot/imported/road-curve-intersection-barrier.png-12f06440ab8ab585d5439c339937365c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/road-curve-intersection-barrier.png"
-dest_files=["res://.godot/imported/road-curve-intersection-barrier.png-927c9c61839b65578e2e58027e46df61.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/road-curve-intersection-barrier.png"
+dest_files=["res://.godot/imported/road-curve-intersection-barrier.png-12f06440ab8ab585d5439c339937365c.ctex"]
 
 [params]
 

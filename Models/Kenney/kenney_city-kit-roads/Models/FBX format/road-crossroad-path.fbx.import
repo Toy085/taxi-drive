@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bluv0m4l3hf36"
-path="res://.godot/imported/road-crossroad-path.fbx-1d26f999502815497f3535ccd6d22666.scn"
+path="res://.godot/imported/road-crossroad-path.fbx-00f49e3c9d590d78bcd00cca5f1ebbc6.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-crossroad-path.fbx"
-dest_files=["res://.godot/imported/road-crossroad-path.fbx-1d26f999502815497f3535ccd6d22666.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-crossroad-path.fbx"
+dest_files=["res://.godot/imported/road-crossroad-path.fbx-00f49e3c9d590d78bcd00cca5f1ebbc6.scn"]
 
 [params]
 

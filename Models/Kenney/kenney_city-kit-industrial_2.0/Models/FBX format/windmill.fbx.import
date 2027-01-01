@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d2b7wkbh2p43"
-path="res://.godot/imported/windmill.fbx-9912611300bcd2aad15984667e182121.scn"
+path="res://.godot/imported/windmill.fbx-06903b4c0955252228c2e35640a210fe.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Models/FBX format/windmill.fbx"
-dest_files=["res://.godot/imported/windmill.fbx-9912611300bcd2aad15984667e182121.scn"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Models/FBX format/windmill.fbx"
+dest_files=["res://.godot/imported/windmill.fbx-06903b4c0955252228c2e35640a210fe.scn"]
 
 [params]
 

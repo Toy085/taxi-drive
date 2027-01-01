@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://vvcsq1s2uns1"
-path="res://.godot/imported/debris-tire.fbx-a837be605515c62ca1c91feca66f9707.scn"
+path="res://.godot/imported/debris-tire.fbx-88407c3aa02d0bbe6e9850e3a48be63f.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/FBX format/debris-tire.fbx"
-dest_files=["res://.godot/imported/debris-tire.fbx-a837be605515c62ca1c91feca66f9707.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/FBX format/debris-tire.fbx"
+dest_files=["res://.godot/imported/debris-tire.fbx-88407c3aa02d0bbe6e9850e3a48be63f.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bm3mg7ui04acr"
-path="res://.godot/imported/building-skyscraper-d.fbx-c25fe67b916f066bb8a201e4dd95a6a7.scn"
+path="res://.godot/imported/building-skyscraper-d.fbx-fda590960ff51b8062801ea193ea313e.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-commercial_2.1/Models/FBX format/building-skyscraper-d.fbx"
-dest_files=["res://.godot/imported/building-skyscraper-d.fbx-c25fe67b916f066bb8a201e4dd95a6a7.scn"]
+source_file="res://models/Kenney/kenney_city-kit-commercial_2.1/Models/FBX format/building-skyscraper-d.fbx"
+dest_files=["res://.godot/imported/building-skyscraper-d.fbx-fda590960ff51b8062801ea193ea313e.scn"]
 
 [params]
 

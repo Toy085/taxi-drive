@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://deuxfqjlmkhhl"
-path="res://.godot/imported/driveway-long.fbx-f85e45f732c10b093a75039b8caec830.scn"
+path="res://.godot/imported/driveway-long.fbx-8fdaa93ec639822f7a7e8ecc6ce8b9e8.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Models/FBX format/driveway-long.fbx"
-dest_files=["res://.godot/imported/driveway-long.fbx-f85e45f732c10b093a75039b8caec830.scn"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Models/FBX format/driveway-long.fbx"
+dest_files=["res://.godot/imported/driveway-long.fbx-8fdaa93ec639822f7a7e8ecc6ce8b9e8.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://yfdfuo1i5ex8"
-path="res://.godot/imported/road-slant-flat.glb-cc6049f85371e598a7bdf38b2303557b.scn"
+path="res://.godot/imported/road-slant-flat.glb-7b120ed78898407dae5e6179c275bcc8.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/road-slant-flat.glb"
-dest_files=["res://.godot/imported/road-slant-flat.glb-cc6049f85371e598a7bdf38b2303557b.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/road-slant-flat.glb"
+dest_files=["res://.godot/imported/road-slant-flat.glb-7b120ed78898407dae5e6179c275bcc8.scn"]
 
 [params]
 

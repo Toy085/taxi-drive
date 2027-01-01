@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://l6coo7q8v4rc"
-path="res://.godot/imported/traffic-light-hanging.fbx-e9725bda2bce7ad7ffca4c78abe14e43.scn"
+path="res://.godot/imported/traffic-light-hanging.fbx-5a77d10a802f38af95aaeeb3d5101dbf.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/traffic-light-hanging.fbx"
-dest_files=["res://.godot/imported/traffic-light-hanging.fbx-e9725bda2bce7ad7ffca4c78abe14e43.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/traffic-light-hanging.fbx"
+dest_files=["res://.godot/imported/traffic-light-hanging.fbx-5a77d10a802f38af95aaeeb3d5101dbf.scn"]
 
 [params]
 

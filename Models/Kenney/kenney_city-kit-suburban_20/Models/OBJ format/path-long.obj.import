@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://6tlpayl43mox"
-path="res://.godot/imported/path-long.obj-43e81a375b75314947c5923796f64cb6.mesh"
+path="res://.godot/imported/path-long.obj-0543a30e1c9f7e7cb7fef4d9d75f15fc.mesh"
 
 [deps]
 
-files=["res://.godot/imported/path-long.obj-43e81a375b75314947c5923796f64cb6.mesh"]
+files=["res://.godot/imported/path-long.obj-0543a30e1c9f7e7cb7fef4d9d75f15fc.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Models/OBJ format/path-long.obj"
-dest_files=["res://.godot/imported/path-long.obj-43e81a375b75314947c5923796f64cb6.mesh", "res://.godot/imported/path-long.obj-43e81a375b75314947c5923796f64cb6.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Models/OBJ format/path-long.obj"
+dest_files=["res://.godot/imported/path-long.obj-0543a30e1c9f7e7cb7fef4d9d75f15fc.mesh", "res://.godot/imported/path-long.obj-0543a30e1c9f7e7cb7fef4d9d75f15fc.mesh"]
 
 [params]
 

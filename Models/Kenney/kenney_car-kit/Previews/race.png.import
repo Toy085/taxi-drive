@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://732iw352mr4m"
-path="res://.godot/imported/race.png-1d776a099a49a50d019c336e2fa45284.ctex"
+path="res://.godot/imported/race.png-b695f48fe805419d104f076ea690fda6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Previews/race.png"
-dest_files=["res://.godot/imported/race.png-1d776a099a49a50d019c336e2fa45284.ctex"]
+source_file="res://models/Kenney/kenney_car-kit/Previews/race.png"
+dest_files=["res://.godot/imported/race.png-b695f48fe805419d104f076ea690fda6.ctex"]
 
 [params]
 

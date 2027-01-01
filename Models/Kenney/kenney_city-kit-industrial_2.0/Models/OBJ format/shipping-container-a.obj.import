@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bv6twb2l4hdfw"
-path="res://.godot/imported/shipping-container-a.obj-eb03eab656c95c26633080aa6889c64c.mesh"
+path="res://.godot/imported/shipping-container-a.obj-e9e6903f7be790a7d5bbe378233186b7.mesh"
 
 [deps]
 
-files=["res://.godot/imported/shipping-container-a.obj-eb03eab656c95c26633080aa6889c64c.mesh"]
+files=["res://.godot/imported/shipping-container-a.obj-e9e6903f7be790a7d5bbe378233186b7.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Models/OBJ format/shipping-container-a.obj"
-dest_files=["res://.godot/imported/shipping-container-a.obj-eb03eab656c95c26633080aa6889c64c.mesh", "res://.godot/imported/shipping-container-a.obj-eb03eab656c95c26633080aa6889c64c.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Models/OBJ format/shipping-container-a.obj"
+dest_files=["res://.godot/imported/shipping-container-a.obj-e9e6903f7be790a7d5bbe378233186b7.mesh", "res://.godot/imported/shipping-container-a.obj-e9e6903f7be790a7d5bbe378233186b7.mesh"]
 
 [params]
 

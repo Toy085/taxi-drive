@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cg2uxg6art26c"
-path="res://.godot/imported/road-intersection-barrier.glb-60e65e99c94f1604b02d9a5dc87adc75.scn"
+path="res://.godot/imported/road-intersection-barrier.glb-ba02486e633c7d31fead9e7adb5f57e4.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/road-intersection-barrier.glb"
-dest_files=["res://.godot/imported/road-intersection-barrier.glb-60e65e99c94f1604b02d9a5dc87adc75.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/road-intersection-barrier.glb"
+dest_files=["res://.godot/imported/road-intersection-barrier.glb-ba02486e633c7d31fead9e7adb5f57e4.scn"]
 
 [params]
 

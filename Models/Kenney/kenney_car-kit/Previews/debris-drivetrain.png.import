@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bij2vsi4oeddv"
-path="res://.godot/imported/debris-drivetrain.png-db4759ef87b5da70e945b725b52ea4fe.ctex"
+path="res://.godot/imported/debris-drivetrain.png-e87623ecc9001866a8d6b3e79d2f614b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Previews/debris-drivetrain.png"
-dest_files=["res://.godot/imported/debris-drivetrain.png-db4759ef87b5da70e945b725b52ea4fe.ctex"]
+source_file="res://models/Kenney/kenney_car-kit/Previews/debris-drivetrain.png"
+dest_files=["res://.godot/imported/debris-drivetrain.png-e87623ecc9001866a8d6b3e79d2f614b.ctex"]
 
 [params]
 

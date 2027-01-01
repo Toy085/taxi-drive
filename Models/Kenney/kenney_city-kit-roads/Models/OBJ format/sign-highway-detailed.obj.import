@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bqlu2f6emggkq"
-path="res://.godot/imported/sign-highway-detailed.obj-c1ebc06121f5404a40a798710f8361cd.mesh"
+path="res://.godot/imported/sign-highway-detailed.obj-5d300754b8dd1baad49e55713e9be33b.mesh"
 
 [deps]
 
-files=["res://.godot/imported/sign-highway-detailed.obj-c1ebc06121f5404a40a798710f8361cd.mesh"]
+files=["res://.godot/imported/sign-highway-detailed.obj-5d300754b8dd1baad49e55713e9be33b.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/sign-highway-detailed.obj"
-dest_files=["res://.godot/imported/sign-highway-detailed.obj-c1ebc06121f5404a40a798710f8361cd.mesh", "res://.godot/imported/sign-highway-detailed.obj-c1ebc06121f5404a40a798710f8361cd.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/sign-highway-detailed.obj"
+dest_files=["res://.godot/imported/sign-highway-detailed.obj-5d300754b8dd1baad49e55713e9be33b.mesh", "res://.godot/imported/sign-highway-detailed.obj-5d300754b8dd1baad49e55713e9be33b.mesh"]
 
 [params]
 

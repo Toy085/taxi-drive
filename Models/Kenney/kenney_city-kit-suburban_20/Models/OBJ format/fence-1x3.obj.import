@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://c1cd3o1hp58mi"
-path="res://.godot/imported/fence-1x3.obj-a8e3a7063b67b5f52011b718d1c3c84b.mesh"
+path="res://.godot/imported/fence-1x3.obj-ac3c88b75c05c96e597088ea3abcb325.mesh"
 
 [deps]
 
-files=["res://.godot/imported/fence-1x3.obj-a8e3a7063b67b5f52011b718d1c3c84b.mesh"]
+files=["res://.godot/imported/fence-1x3.obj-ac3c88b75c05c96e597088ea3abcb325.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Models/OBJ format/fence-1x3.obj"
-dest_files=["res://.godot/imported/fence-1x3.obj-a8e3a7063b67b5f52011b718d1c3c84b.mesh", "res://.godot/imported/fence-1x3.obj-a8e3a7063b67b5f52011b718d1c3c84b.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Models/OBJ format/fence-1x3.obj"
+dest_files=["res://.godot/imported/fence-1x3.obj-ac3c88b75c05c96e597088ea3abcb325.mesh", "res://.godot/imported/fence-1x3.obj-ac3c88b75c05c96e597088ea3abcb325.mesh"]
 
 [params]
 

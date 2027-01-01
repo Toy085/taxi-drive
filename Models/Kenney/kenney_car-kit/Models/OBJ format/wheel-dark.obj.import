@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://1upsr8orefnb"
-path="res://.godot/imported/wheel-dark.obj-761949927f171a113c8f311c6b9713c1.mesh"
+path="res://.godot/imported/wheel-dark.obj-57c980e0cb8580ad76755e773659cdd2.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wheel-dark.obj-761949927f171a113c8f311c6b9713c1.mesh"]
+files=["res://.godot/imported/wheel-dark.obj-57c980e0cb8580ad76755e773659cdd2.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/wheel-dark.obj"
-dest_files=["res://.godot/imported/wheel-dark.obj-761949927f171a113c8f311c6b9713c1.mesh", "res://.godot/imported/wheel-dark.obj-761949927f171a113c8f311c6b9713c1.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/wheel-dark.obj"
+dest_files=["res://.godot/imported/wheel-dark.obj-57c980e0cb8580ad76755e773659cdd2.mesh", "res://.godot/imported/wheel-dark.obj-57c980e0cb8580ad76755e773659cdd2.mesh"]
 
 [params]
 

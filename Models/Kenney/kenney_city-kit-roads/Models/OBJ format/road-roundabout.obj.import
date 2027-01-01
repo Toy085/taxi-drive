@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b58r3q2jxvem"
-path="res://.godot/imported/road-roundabout.obj-fb4605ee9030122c8994c758a99c1e0a.mesh"
+path="res://.godot/imported/road-roundabout.obj-7890779e5b906ca86240f832a968672f.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-roundabout.obj-fb4605ee9030122c8994c758a99c1e0a.mesh"]
+files=["res://.godot/imported/road-roundabout.obj-7890779e5b906ca86240f832a968672f.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-roundabout.obj"
-dest_files=["res://.godot/imported/road-roundabout.obj-fb4605ee9030122c8994c758a99c1e0a.mesh", "res://.godot/imported/road-roundabout.obj-fb4605ee9030122c8994c758a99c1e0a.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-roundabout.obj"
+dest_files=["res://.godot/imported/road-roundabout.obj-7890779e5b906ca86240f832a968672f.mesh", "res://.godot/imported/road-roundabout.obj-7890779e5b906ca86240f832a968672f.mesh"]
 
 [params]
 

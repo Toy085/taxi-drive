@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b856cqf1ju1f4"
-path="res://.godot/imported/traffic-light-object-vertical.png-98fefd85fbc59b4e415f21c3a56c94b9.ctex"
+path="res://.godot/imported/traffic-light-object-vertical.png-dbf5c234c05718ffc77f75c18e3bb220.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/traffic-light-object-vertical.png"
-dest_files=["res://.godot/imported/traffic-light-object-vertical.png-98fefd85fbc59b4e415f21c3a56c94b9.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/traffic-light-object-vertical.png"
+dest_files=["res://.godot/imported/traffic-light-object-vertical.png-dbf5c234c05718ffc77f75c18e3bb220.ctex"]
 
 [params]
 

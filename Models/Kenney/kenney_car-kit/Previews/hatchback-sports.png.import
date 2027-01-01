@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://djmege6so57gy"
-path="res://.godot/imported/hatchback-sports.png-95d2e67dad630398f840797956bd8ec4.ctex"
+path="res://.godot/imported/hatchback-sports.png-77c159a62cf440e39512562e324f716e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Previews/hatchback-sports.png"
-dest_files=["res://.godot/imported/hatchback-sports.png-95d2e67dad630398f840797956bd8ec4.ctex"]
+source_file="res://models/Kenney/kenney_car-kit/Previews/hatchback-sports.png"
+dest_files=["res://.godot/imported/hatchback-sports.png-77c159a62cf440e39512562e324f716e.ctex"]
 
 [params]
 

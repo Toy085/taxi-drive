@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bkqh7efc6ceei"
-path="res://.godot/imported/tile-slantHigh.fbx-a36942edcf621ddefa2d8bab9b456020.scn"
+path="res://.godot/imported/tile-slantHigh.fbx-f9ff3437827c472642ed6c2c71d13d43.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/tile-slantHigh.fbx"
-dest_files=["res://.godot/imported/tile-slantHigh.fbx-a36942edcf621ddefa2d8bab9b456020.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/tile-slantHigh.fbx"
+dest_files=["res://.godot/imported/tile-slantHigh.fbx-f9ff3437827c472642ed6c2c71d13d43.scn"]
 
 [params]
 

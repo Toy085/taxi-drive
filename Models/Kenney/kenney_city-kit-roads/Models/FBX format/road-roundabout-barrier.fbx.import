@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cumutx15yc1yn"
-path="res://.godot/imported/road-roundabout-barrier.fbx-0c990726312682159c809c9c2849816a.scn"
+path="res://.godot/imported/road-roundabout-barrier.fbx-b030d98907b972293f610f31e8b83954.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-roundabout-barrier.fbx"
-dest_files=["res://.godot/imported/road-roundabout-barrier.fbx-0c990726312682159c809c9c2849816a.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-roundabout-barrier.fbx"
+dest_files=["res://.godot/imported/road-roundabout-barrier.fbx-b030d98907b972293f610f31e8b83954.scn"]
 
 [params]
 

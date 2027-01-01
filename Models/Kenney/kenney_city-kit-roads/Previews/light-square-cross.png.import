@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bnk5ceqir3fai"
-path="res://.godot/imported/light-square-cross.png-f7e6f9e7e62da3bdd8506281e6cdf235.ctex"
+path="res://.godot/imported/light-square-cross.png-a00def2eb9afc89f68ea2f48febff45b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/light-square-cross.png"
-dest_files=["res://.godot/imported/light-square-cross.png-f7e6f9e7e62da3bdd8506281e6cdf235.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/light-square-cross.png"
+dest_files=["res://.godot/imported/light-square-cross.png-a00def2eb9afc89f68ea2f48febff45b.ctex"]
 
 [params]
 

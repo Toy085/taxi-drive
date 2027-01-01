@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dygjxaqebig07"
-path="res://.godot/imported/road-crossing.obj-e7672eb244f19c82319250d182848d44.mesh"
+path="res://.godot/imported/road-crossing.obj-7a8adad42ba758d91b38521b33599f68.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-crossing.obj-e7672eb244f19c82319250d182848d44.mesh"]
+files=["res://.godot/imported/road-crossing.obj-7a8adad42ba758d91b38521b33599f68.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-crossing.obj"
-dest_files=["res://.godot/imported/road-crossing.obj-e7672eb244f19c82319250d182848d44.mesh", "res://.godot/imported/road-crossing.obj-e7672eb244f19c82319250d182848d44.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-crossing.obj"
+dest_files=["res://.godot/imported/road-crossing.obj-7a8adad42ba758d91b38521b33599f68.mesh", "res://.godot/imported/road-crossing.obj-7a8adad42ba758d91b38521b33599f68.mesh"]
 
 [params]
 

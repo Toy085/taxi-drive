@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bviefw1w2kvky"
-path="res://.godot/imported/hatchback-sports.obj-87e2888a94865a1d0c38c72ff74e27f5.mesh"
+path="res://.godot/imported/hatchback-sports.obj-bd8d669e07839130166d263fd2e5bde5.mesh"
 
 [deps]
 
-files=["res://.godot/imported/hatchback-sports.obj-87e2888a94865a1d0c38c72ff74e27f5.mesh"]
+files=["res://.godot/imported/hatchback-sports.obj-bd8d669e07839130166d263fd2e5bde5.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/hatchback-sports.obj"
-dest_files=["res://.godot/imported/hatchback-sports.obj-87e2888a94865a1d0c38c72ff74e27f5.mesh", "res://.godot/imported/hatchback-sports.obj-87e2888a94865a1d0c38c72ff74e27f5.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/hatchback-sports.obj"
+dest_files=["res://.godot/imported/hatchback-sports.obj-bd8d669e07839130166d263fd2e5bde5.mesh", "res://.godot/imported/hatchback-sports.obj-bd8d669e07839130166d263fd2e5bde5.mesh"]
 
 [params]
 

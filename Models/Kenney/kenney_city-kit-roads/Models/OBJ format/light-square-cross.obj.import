@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://6iqry24e5sms"
-path="res://.godot/imported/light-square-cross.obj-878b68123392fb8665aef31bd79a5118.mesh"
+path="res://.godot/imported/light-square-cross.obj-ee07d4282c2d3ac041a3de4c8751f5c6.mesh"
 
 [deps]
 
-files=["res://.godot/imported/light-square-cross.obj-878b68123392fb8665aef31bd79a5118.mesh"]
+files=["res://.godot/imported/light-square-cross.obj-ee07d4282c2d3ac041a3de4c8751f5c6.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/light-square-cross.obj"
-dest_files=["res://.godot/imported/light-square-cross.obj-878b68123392fb8665aef31bd79a5118.mesh", "res://.godot/imported/light-square-cross.obj-878b68123392fb8665aef31bd79a5118.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/light-square-cross.obj"
+dest_files=["res://.godot/imported/light-square-cross.obj-ee07d4282c2d3ac041a3de4c8751f5c6.mesh", "res://.godot/imported/light-square-cross.obj-ee07d4282c2d3ac041a3de4c8751f5c6.mesh"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://ebp2d8j62xpr"
-path="res://.godot/imported/road-straight-barrier-end.obj-d3ec261fd6a8be5ad7cba079406f2556.mesh"
+path="res://.godot/imported/road-straight-barrier-end.obj-939fb9b8dd58667cb7d05a66d615d8a3.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-straight-barrier-end.obj-d3ec261fd6a8be5ad7cba079406f2556.mesh"]
+files=["res://.godot/imported/road-straight-barrier-end.obj-939fb9b8dd58667cb7d05a66d615d8a3.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-straight-barrier-end.obj"
-dest_files=["res://.godot/imported/road-straight-barrier-end.obj-d3ec261fd6a8be5ad7cba079406f2556.mesh", "res://.godot/imported/road-straight-barrier-end.obj-d3ec261fd6a8be5ad7cba079406f2556.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-straight-barrier-end.obj"
+dest_files=["res://.godot/imported/road-straight-barrier-end.obj-939fb9b8dd58667cb7d05a66d615d8a3.mesh", "res://.godot/imported/road-straight-barrier-end.obj-939fb9b8dd58667cb7d05a66d615d8a3.mesh"]
 
 [params]
 

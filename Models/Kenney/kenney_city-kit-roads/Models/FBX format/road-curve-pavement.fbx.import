@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://wjya53bjrqkd"
-path="res://.godot/imported/road-curve-pavement.fbx-8e83a04d37f617602fd9c1206c3e721b.scn"
+path="res://.godot/imported/road-curve-pavement.fbx-e148c056ea7f3fc8419ff3b7db2e1ec1.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-curve-pavement.fbx"
-dest_files=["res://.godot/imported/road-curve-pavement.fbx-8e83a04d37f617602fd9c1206c3e721b.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-curve-pavement.fbx"
+dest_files=["res://.godot/imported/road-curve-pavement.fbx-e148c056ea7f3fc8419ff3b7db2e1ec1.scn"]
 
 [params]
 

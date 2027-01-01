@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c1y5h4gvmfbr4"
-path="res://.godot/imported/tractor-police.png-9bd8c87193b76d76ed4b7d2e993d0ab5.ctex"
+path="res://.godot/imported/tractor-police.png-6fe3a758a862ee329955f297bf681883.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Previews/tractor-police.png"
-dest_files=["res://.godot/imported/tractor-police.png-9bd8c87193b76d76ed4b7d2e993d0ab5.ctex"]
+source_file="res://models/Kenney/kenney_car-kit/Previews/tractor-police.png"
+dest_files=["res://.godot/imported/tractor-police.png-6fe3a758a862ee329955f297bf681883.ctex"]
 
 [params]
 

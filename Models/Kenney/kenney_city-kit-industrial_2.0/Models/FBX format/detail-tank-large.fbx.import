@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bqetmkloiupr4"
-path="res://.godot/imported/detail-tank-large.fbx-b85495fa782737c7ce4dc0287c0c04a8.scn"
+path="res://.godot/imported/detail-tank-large.fbx-f9c8c9263131150a5f930f926826f569.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Models/FBX format/detail-tank-large.fbx"
-dest_files=["res://.godot/imported/detail-tank-large.fbx-b85495fa782737c7ce4dc0287c0c04a8.scn"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Models/FBX format/detail-tank-large.fbx"
+dest_files=["res://.godot/imported/detail-tank-large.fbx-f9c8c9263131150a5f930f926826f569.scn"]
 
 [params]
 

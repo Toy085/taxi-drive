@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://chbeo3g4iywln"
-path="res://.godot/imported/debris-bolt.png-db088d8f80429181aecbbf96d8fc63b9.ctex"
+path="res://.godot/imported/debris-bolt.png-3a21e3c40506a0e44be581730b32fa84.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Previews/debris-bolt.png"
-dest_files=["res://.godot/imported/debris-bolt.png-db088d8f80429181aecbbf96d8fc63b9.ctex"]
+source_file="res://models/Kenney/kenney_car-kit/Previews/debris-bolt.png"
+dest_files=["res://.godot/imported/debris-bolt.png-3a21e3c40506a0e44be581730b32fa84.ctex"]
 
 [params]
 

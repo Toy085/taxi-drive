@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://duqdtpw4b5e5u"
-path="res://.godot/imported/debris-door-window.fbx-a7ec929869af72adaa005d5f3971d0ac.scn"
+path="res://.godot/imported/debris-door-window.fbx-7f8ae1af629be146ba46a04936663f33.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/FBX format/debris-door-window.fbx"
-dest_files=["res://.godot/imported/debris-door-window.fbx-a7ec929869af72adaa005d5f3971d0ac.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/FBX format/debris-door-window.fbx"
+dest_files=["res://.godot/imported/debris-door-window.fbx-7f8ae1af629be146ba46a04936663f33.scn"]
 
 [params]
 

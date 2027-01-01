@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://by4p5klld61ua"
-path="res://.godot/imported/road-driveway-double-barrier.obj-7fab1d27acd35c9fc8c7f2e26f0c89aa.mesh"
+path="res://.godot/imported/road-driveway-double-barrier.obj-afc22004622d9a4e68b95e4b89f0d53f.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-driveway-double-barrier.obj-7fab1d27acd35c9fc8c7f2e26f0c89aa.mesh"]
+files=["res://.godot/imported/road-driveway-double-barrier.obj-afc22004622d9a4e68b95e4b89f0d53f.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-driveway-double-barrier.obj"
-dest_files=["res://.godot/imported/road-driveway-double-barrier.obj-7fab1d27acd35c9fc8c7f2e26f0c89aa.mesh", "res://.godot/imported/road-driveway-double-barrier.obj-7fab1d27acd35c9fc8c7f2e26f0c89aa.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-driveway-double-barrier.obj"
+dest_files=["res://.godot/imported/road-driveway-double-barrier.obj-afc22004622d9a4e68b95e4b89f0d53f.mesh", "res://.godot/imported/road-driveway-double-barrier.obj-afc22004622d9a4e68b95e4b89f0d53f.mesh"]
 
 [params]
 

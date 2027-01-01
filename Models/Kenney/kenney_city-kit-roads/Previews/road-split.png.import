@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://8sotwyvf7qv5"
-path="res://.godot/imported/road-split.png-ba80ee4b0f77a712b8d53514fd4ff63b.ctex"
+path="res://.godot/imported/road-split.png-f488541749903b90d80610ab570f941e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/road-split.png"
-dest_files=["res://.godot/imported/road-split.png-ba80ee4b0f77a712b8d53514fd4ff63b.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/road-split.png"
+dest_files=["res://.godot/imported/road-split.png-f488541749903b90d80610ab570f941e.ctex"]
 
 [params]
 

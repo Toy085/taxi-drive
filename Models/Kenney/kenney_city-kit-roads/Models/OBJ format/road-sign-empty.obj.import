@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://ttvygo5vs2p2"
-path="res://.godot/imported/road-sign-empty.obj-52ac4fe2605ccbd97476a527959dd5ff.mesh"
+path="res://.godot/imported/road-sign-empty.obj-19fe0ad6d00e7af7af932f023ea641bf.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-sign-empty.obj-52ac4fe2605ccbd97476a527959dd5ff.mesh"]
+files=["res://.godot/imported/road-sign-empty.obj-19fe0ad6d00e7af7af932f023ea641bf.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-sign-empty.obj"
-dest_files=["res://.godot/imported/road-sign-empty.obj-52ac4fe2605ccbd97476a527959dd5ff.mesh", "res://.godot/imported/road-sign-empty.obj-52ac4fe2605ccbd97476a527959dd5ff.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-sign-empty.obj"
+dest_files=["res://.godot/imported/road-sign-empty.obj-19fe0ad6d00e7af7af932f023ea641bf.mesh", "res://.godot/imported/road-sign-empty.obj-19fe0ad6d00e7af7af932f023ea641bf.mesh"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bavdkeuym815k"
-path="res://.godot/imported/path-stones-messy.fbx-e7a2f9ae424921cb51c4234ec5d4da39.scn"
+path="res://.godot/imported/path-stones-messy.fbx-34008a9409a4e38ad6826bdf5b4c0f5e.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Models/FBX format/path-stones-messy.fbx"
-dest_files=["res://.godot/imported/path-stones-messy.fbx-e7a2f9ae424921cb51c4234ec5d4da39.scn"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Models/FBX format/path-stones-messy.fbx"
+dest_files=["res://.godot/imported/path-stones-messy.fbx-34008a9409a4e38ad6826bdf5b4c0f5e.scn"]
 
 [params]
 

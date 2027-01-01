@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bt28x6d5xhhbt"
-path="res://.godot/imported/path-long.glb-f34aeb6cac6473bcc2da1e7750a90019.scn"
+path="res://.godot/imported/path-long.glb-025a3f137f0a93d95a25e32a00f6075d.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Models/GLB format/path-long.glb"
-dest_files=["res://.godot/imported/path-long.glb-f34aeb6cac6473bcc2da1e7750a90019.scn"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Models/GLB format/path-long.glb"
+dest_files=["res://.godot/imported/path-long.glb-025a3f137f0a93d95a25e32a00f6075d.scn"]
 
 [params]
 

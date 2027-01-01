@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c2ply4dr0yjv"
-path="res://.godot/imported/suv.fbx-b9bf55d4130210723b0738fcb2e06ce2.scn"
+path="res://.godot/imported/suv.fbx-1629408ef10805d0e8ec12bc8f66167c.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/FBX format/suv.fbx"
-dest_files=["res://.godot/imported/suv.fbx-b9bf55d4130210723b0738fcb2e06ce2.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/FBX format/suv.fbx"
+dest_files=["res://.godot/imported/suv.fbx-1629408ef10805d0e8ec12bc8f66167c.scn"]
 
 [params]
 

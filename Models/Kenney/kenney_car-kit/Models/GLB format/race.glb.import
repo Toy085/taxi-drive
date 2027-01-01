@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://lijmy8g3t0yd"
-path="res://.godot/imported/race.glb-af73d959a1806b4967a76f630ed6cb5d.scn"
+path="res://.godot/imported/race.glb-8fd4c315552fc7c68ad963ad1377081d.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/GLB format/race.glb"
-dest_files=["res://.godot/imported/race.glb-af73d959a1806b4967a76f630ed6cb5d.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/GLB format/race.glb"
+dest_files=["res://.godot/imported/race.glb-8fd4c315552fc7c68ad963ad1377081d.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cl56m6djsf1tl"
-path="res://.godot/imported/shipping-container-b.glb-83245bc66b3b1dea223a91bcfc8cb593.scn"
+path="res://.godot/imported/shipping-container-b.glb-9ec54d16bd791fcad7ee2232e58e2be3.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Models/GLB format/shipping-container-b.glb"
-dest_files=["res://.godot/imported/shipping-container-b.glb-83245bc66b3b1dea223a91bcfc8cb593.scn"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Models/GLB format/shipping-container-b.glb"
+dest_files=["res://.godot/imported/shipping-container-b.glb-9ec54d16bd791fcad7ee2232e58e2be3.scn"]
 
 [params]
 

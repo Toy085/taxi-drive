@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://u33rsgr0aj15"
-path="res://.godot/imported/ambulance.obj-b8fba526c347d7b6cc54e83d3905cb85.mesh"
+path="res://.godot/imported/ambulance.obj-6e6e9d8f525d36d4e1dfa20f22aff8bc.mesh"
 
 [deps]
 
-files=["res://.godot/imported/ambulance.obj-b8fba526c347d7b6cc54e83d3905cb85.mesh"]
+files=["res://.godot/imported/ambulance.obj-6e6e9d8f525d36d4e1dfa20f22aff8bc.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/ambulance.obj"
-dest_files=["res://.godot/imported/ambulance.obj-b8fba526c347d7b6cc54e83d3905cb85.mesh", "res://.godot/imported/ambulance.obj-b8fba526c347d7b6cc54e83d3905cb85.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/ambulance.obj"
+dest_files=["res://.godot/imported/ambulance.obj-6e6e9d8f525d36d4e1dfa20f22aff8bc.mesh", "res://.godot/imported/ambulance.obj-6e6e9d8f525d36d4e1dfa20f22aff8bc.mesh"]
 
 [params]
 

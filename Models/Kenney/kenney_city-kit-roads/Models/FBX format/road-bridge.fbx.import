@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cbma8ifnnlobl"
-path="res://.godot/imported/road-bridge.fbx-19b8e561c40bab4d35c0771e1eb12753.scn"
+path="res://.godot/imported/road-bridge.fbx-74a07368c17e35ff8ec6efd74668bead.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-bridge.fbx"
-dest_files=["res://.godot/imported/road-bridge.fbx-19b8e561c40bab4d35c0771e1eb12753.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-bridge.fbx"
+dest_files=["res://.godot/imported/road-bridge.fbx-74a07368c17e35ff8ec6efd74668bead.scn"]
 
 [params]
 

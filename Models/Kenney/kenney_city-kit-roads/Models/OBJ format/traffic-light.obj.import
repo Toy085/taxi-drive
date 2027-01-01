@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://c275ur78cgwm2"
-path="res://.godot/imported/traffic-light.obj-d080506884dc354d5d967ed309805e8d.mesh"
+path="res://.godot/imported/traffic-light.obj-b6a1a6aa01e240b31a6f169749e969ca.mesh"
 
 [deps]
 
-files=["res://.godot/imported/traffic-light.obj-d080506884dc354d5d967ed309805e8d.mesh"]
+files=["res://.godot/imported/traffic-light.obj-b6a1a6aa01e240b31a6f169749e969ca.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/traffic-light.obj"
-dest_files=["res://.godot/imported/traffic-light.obj-d080506884dc354d5d967ed309805e8d.mesh", "res://.godot/imported/traffic-light.obj-d080506884dc354d5d967ed309805e8d.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/traffic-light.obj"
+dest_files=["res://.godot/imported/traffic-light.obj-b6a1a6aa01e240b31a6f169749e969ca.mesh", "res://.godot/imported/traffic-light.obj-b6a1a6aa01e240b31a6f169749e969ca.mesh"]
 
 [params]
 

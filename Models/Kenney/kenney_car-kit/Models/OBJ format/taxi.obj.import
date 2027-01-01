@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://burtjcx5ufg63"
-path="res://.godot/imported/taxi.obj-873967b20ef3e3da7c811923a0af483b.mesh"
+path="res://.godot/imported/taxi.obj-4b5be5706e713b78d3a720ea2a0fe2ba.mesh"
 
 [deps]
 
-files=["res://.godot/imported/taxi.obj-873967b20ef3e3da7c811923a0af483b.mesh"]
+files=["res://.godot/imported/taxi.obj-4b5be5706e713b78d3a720ea2a0fe2ba.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/taxi.obj"
-dest_files=["res://.godot/imported/taxi.obj-873967b20ef3e3da7c811923a0af483b.mesh", "res://.godot/imported/taxi.obj-873967b20ef3e3da7c811923a0af483b.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/taxi.obj"
+dest_files=["res://.godot/imported/taxi.obj-4b5be5706e713b78d3a720ea2a0fe2ba.mesh", "res://.godot/imported/taxi.obj-4b5be5706e713b78d3a720ea2a0fe2ba.mesh"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bufrirpx1dspi"
-path="res://.godot/imported/tree-large.fbx-18ead5a98d0401c47f292fb0ec6c2fd4.scn"
+path="res://.godot/imported/tree-large.fbx-a6bc6a708908a65f75f7d7d4812d8588.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Models/FBX format/tree-large.fbx"
-dest_files=["res://.godot/imported/tree-large.fbx-18ead5a98d0401c47f292fb0ec6c2fd4.scn"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Models/FBX format/tree-large.fbx"
+dest_files=["res://.godot/imported/tree-large.fbx-a6bc6a708908a65f75f7d7d4812d8588.scn"]
 
 [params]
 

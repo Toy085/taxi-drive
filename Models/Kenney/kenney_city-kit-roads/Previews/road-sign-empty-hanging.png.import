@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://p3r2ai0t3420"
-path="res://.godot/imported/road-sign-empty-hanging.png-f9b0a4e35014498adb49e396ba322114.ctex"
+path="res://.godot/imported/road-sign-empty-hanging.png-ee25471cd3fa490e45b95523c38e82f0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/road-sign-empty-hanging.png"
-dest_files=["res://.godot/imported/road-sign-empty-hanging.png-f9b0a4e35014498adb49e396ba322114.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/road-sign-empty-hanging.png"
+dest_files=["res://.godot/imported/road-sign-empty-hanging.png-ee25471cd3fa490e45b95523c38e82f0.ctex"]
 
 [params]
 

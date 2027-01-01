@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bblanp8gc2ja4"
-path="res://.godot/imported/garbage-truck.fbx-846507a6d7134a0da2bdf50587a1160d.scn"
+path="res://.godot/imported/garbage-truck.fbx-ac712503ccd7806f103d49f0ae3142b7.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/FBX format/garbage-truck.fbx"
-dest_files=["res://.godot/imported/garbage-truck.fbx-846507a6d7134a0da2bdf50587a1160d.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/FBX format/garbage-truck.fbx"
+dest_files=["res://.godot/imported/garbage-truck.fbx-ac712503ccd7806f103d49f0ae3142b7.scn"]
 
 [params]
 

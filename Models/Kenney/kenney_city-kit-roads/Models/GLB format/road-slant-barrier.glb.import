@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cb01leonivfsi"
-path="res://.godot/imported/road-slant-barrier.glb-e1fd9cf12f1aacb8d06384f4d9065886.scn"
+path="res://.godot/imported/road-slant-barrier.glb-d62aba3d76611f74ebdd1f6573f1e0c6.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/road-slant-barrier.glb"
-dest_files=["res://.godot/imported/road-slant-barrier.glb-e1fd9cf12f1aacb8d06384f4d9065886.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/road-slant-barrier.glb"
+dest_files=["res://.godot/imported/road-slant-barrier.glb-d62aba3d76611f74ebdd1f6573f1e0c6.scn"]
 
 [params]
 

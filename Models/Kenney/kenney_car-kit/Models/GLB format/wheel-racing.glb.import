@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cnf4ruii1h2cu"
-path="res://.godot/imported/wheel-racing.glb-e3a35733d3cc3925e93f0e960d251aa6.scn"
+path="res://.godot/imported/wheel-racing.glb-83acf21fb078617264e6c6fefb96352d.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/GLB format/wheel-racing.glb"
-dest_files=["res://.godot/imported/wheel-racing.glb-e3a35733d3cc3925e93f0e960d251aa6.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/GLB format/wheel-racing.glb"
+dest_files=["res://.godot/imported/wheel-racing.glb-83acf21fb078617264e6c6fefb96352d.scn"]
 
 [params]
 

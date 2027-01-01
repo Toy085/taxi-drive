@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://0qedd6elkhj"
-path="res://.godot/imported/sign-highway-detailed.fbx-d3d020d01b33e1af6a3c27aa62829664.scn"
+path="res://.godot/imported/sign-highway-detailed.fbx-dbae543087eb02f9436f2034ec6b48a3.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/sign-highway-detailed.fbx"
-dest_files=["res://.godot/imported/sign-highway-detailed.fbx-d3d020d01b33e1af6a3c27aa62829664.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/sign-highway-detailed.fbx"
+dest_files=["res://.godot/imported/sign-highway-detailed.fbx-dbae543087eb02f9436f2034ec6b48a3.scn"]
 
 [params]
 

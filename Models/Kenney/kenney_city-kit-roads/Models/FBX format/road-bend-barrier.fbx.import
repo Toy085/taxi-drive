@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://3k6nfqg4jb55"
-path="res://.godot/imported/road-bend-barrier.fbx-1cd5eb4572f457b65e102a0d18d9b17e.scn"
+path="res://.godot/imported/road-bend-barrier.fbx-e6b73d31a8cd0f8259e00304bdf64568.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-bend-barrier.fbx"
-dest_files=["res://.godot/imported/road-bend-barrier.fbx-1cd5eb4572f457b65e102a0d18d9b17e.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-bend-barrier.fbx"
+dest_files=["res://.godot/imported/road-bend-barrier.fbx-e6b73d31a8cd0f8259e00304bdf64568.scn"]
 
 [params]
 

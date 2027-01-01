@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://wj4d18n03wmk"
-path="res://.godot/imported/sedan-sports.obj-26557ea61095379b4da1dd4b674e10b7.mesh"
+path="res://.godot/imported/sedan-sports.obj-c86892f6540b389326a2a4dedec0c992.mesh"
 
 [deps]
 
-files=["res://.godot/imported/sedan-sports.obj-26557ea61095379b4da1dd4b674e10b7.mesh"]
+files=["res://.godot/imported/sedan-sports.obj-c86892f6540b389326a2a4dedec0c992.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/sedan-sports.obj"
-dest_files=["res://.godot/imported/sedan-sports.obj-26557ea61095379b4da1dd4b674e10b7.mesh", "res://.godot/imported/sedan-sports.obj-26557ea61095379b4da1dd4b674e10b7.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/sedan-sports.obj"
+dest_files=["res://.godot/imported/sedan-sports.obj-c86892f6540b389326a2a4dedec0c992.mesh", "res://.godot/imported/sedan-sports.obj-c86892f6540b389326a2a4dedec0c992.mesh"]
 
 [params]
 

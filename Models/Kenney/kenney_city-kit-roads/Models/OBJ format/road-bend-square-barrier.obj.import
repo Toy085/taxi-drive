@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bfran7bcvcrag"
-path="res://.godot/imported/road-bend-square-barrier.obj-bd9cd303b9c3724a22d8fdfa2f370a70.mesh"
+path="res://.godot/imported/road-bend-square-barrier.obj-4f9e136f2a863d96d223ad45180222bf.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-bend-square-barrier.obj-bd9cd303b9c3724a22d8fdfa2f370a70.mesh"]
+files=["res://.godot/imported/road-bend-square-barrier.obj-4f9e136f2a863d96d223ad45180222bf.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-bend-square-barrier.obj"
-dest_files=["res://.godot/imported/road-bend-square-barrier.obj-bd9cd303b9c3724a22d8fdfa2f370a70.mesh", "res://.godot/imported/road-bend-square-barrier.obj-bd9cd303b9c3724a22d8fdfa2f370a70.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-bend-square-barrier.obj"
+dest_files=["res://.godot/imported/road-bend-square-barrier.obj-4f9e136f2a863d96d223ad45180222bf.mesh", "res://.godot/imported/road-bend-square-barrier.obj-4f9e136f2a863d96d223ad45180222bf.mesh"]
 
 [params]
 

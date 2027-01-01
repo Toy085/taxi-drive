@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dwyfycpmx7ool"
-path="res://.godot/imported/road-slant-barrier.obj-f2e399352e7854078f4efc429f58ca23.mesh"
+path="res://.godot/imported/road-slant-barrier.obj-e649e9109fa06fc9facebfa9d206fc1d.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-slant-barrier.obj-f2e399352e7854078f4efc429f58ca23.mesh"]
+files=["res://.godot/imported/road-slant-barrier.obj-e649e9109fa06fc9facebfa9d206fc1d.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-slant-barrier.obj"
-dest_files=["res://.godot/imported/road-slant-barrier.obj-f2e399352e7854078f4efc429f58ca23.mesh", "res://.godot/imported/road-slant-barrier.obj-f2e399352e7854078f4efc429f58ca23.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-slant-barrier.obj"
+dest_files=["res://.godot/imported/road-slant-barrier.obj-e649e9109fa06fc9facebfa9d206fc1d.mesh", "res://.godot/imported/road-slant-barrier.obj-e649e9109fa06fc9facebfa9d206fc1d.mesh"]
 
 [params]
 

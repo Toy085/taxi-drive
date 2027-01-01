@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://o2htgdik0e5c"
-path="res://.godot/imported/road-side-entry.obj-af55f0894eb18a45bd659e38e50a2602.mesh"
+path="res://.godot/imported/road-side-entry.obj-9b6bbc6cef37bb205213261cb1ad3c0f.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-side-entry.obj-af55f0894eb18a45bd659e38e50a2602.mesh"]
+files=["res://.godot/imported/road-side-entry.obj-9b6bbc6cef37bb205213261cb1ad3c0f.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-side-entry.obj"
-dest_files=["res://.godot/imported/road-side-entry.obj-af55f0894eb18a45bd659e38e50a2602.mesh", "res://.godot/imported/road-side-entry.obj-af55f0894eb18a45bd659e38e50a2602.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-side-entry.obj"
+dest_files=["res://.godot/imported/road-side-entry.obj-9b6bbc6cef37bb205213261cb1ad3c0f.mesh", "res://.godot/imported/road-side-entry.obj-9b6bbc6cef37bb205213261cb1ad3c0f.mesh"]
 
 [params]
 

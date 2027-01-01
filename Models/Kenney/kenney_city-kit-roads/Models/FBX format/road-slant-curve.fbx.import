@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bafjbegexp8fs"
-path="res://.godot/imported/road-slant-curve.fbx-657498538c0e35c78f19b34b280e4838.scn"
+path="res://.godot/imported/road-slant-curve.fbx-09fb057cfa99c9cbf82feb2fe0f8c634.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-slant-curve.fbx"
-dest_files=["res://.godot/imported/road-slant-curve.fbx-657498538c0e35c78f19b34b280e4838.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-slant-curve.fbx"
+dest_files=["res://.godot/imported/road-slant-curve.fbx-09fb057cfa99c9cbf82feb2fe0f8c634.scn"]
 
 [params]
 

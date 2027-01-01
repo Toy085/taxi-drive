@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://07vggnb6uhse"
-path="res://.godot/imported/road-bend-sidewalk.glb-1294fad6d94cd6a381481e82ecc9d62b.scn"
+path="res://.godot/imported/road-bend-sidewalk.glb-868de1765538b466d5300f8a501c01c7.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/road-bend-sidewalk.glb"
-dest_files=["res://.godot/imported/road-bend-sidewalk.glb-1294fad6d94cd6a381481e82ecc9d62b.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/road-bend-sidewalk.glb"
+dest_files=["res://.godot/imported/road-bend-sidewalk.glb-868de1765538b466d5300f8a501c01c7.scn"]
 
 [params]
 

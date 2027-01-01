@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cyrg358h41tn3"
-path="res://.godot/imported/road-roundabout.glb-1a69ac82a1734b404999597cee2ea3cc.scn"
+path="res://.godot/imported/road-roundabout.glb-a7b15ba6655a4577ca24f22fcc78d6be.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/road-roundabout.glb"
-dest_files=["res://.godot/imported/road-roundabout.glb-1a69ac82a1734b404999597cee2ea3cc.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/road-roundabout.glb"
+dest_files=["res://.godot/imported/road-roundabout.glb-a7b15ba6655a4577ca24f22fcc78d6be.scn"]
 
 [params]
 

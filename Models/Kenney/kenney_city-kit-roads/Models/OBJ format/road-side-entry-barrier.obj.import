@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bs8mnqbffuo0a"
-path="res://.godot/imported/road-side-entry-barrier.obj-3907c013f4ebe6dff6fca99a528966cf.mesh"
+path="res://.godot/imported/road-side-entry-barrier.obj-16e2e5aedc3b69da6e900bcb48af4140.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-side-entry-barrier.obj-3907c013f4ebe6dff6fca99a528966cf.mesh"]
+files=["res://.godot/imported/road-side-entry-barrier.obj-16e2e5aedc3b69da6e900bcb48af4140.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-side-entry-barrier.obj"
-dest_files=["res://.godot/imported/road-side-entry-barrier.obj-3907c013f4ebe6dff6fca99a528966cf.mesh", "res://.godot/imported/road-side-entry-barrier.obj-3907c013f4ebe6dff6fca99a528966cf.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-side-entry-barrier.obj"
+dest_files=["res://.godot/imported/road-side-entry-barrier.obj-16e2e5aedc3b69da6e900bcb48af4140.mesh", "res://.godot/imported/road-side-entry-barrier.obj-16e2e5aedc3b69da6e900bcb48af4140.mesh"]
 
 [params]
 

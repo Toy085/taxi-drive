@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b6tj4h5ju2iyp"
-path="res://.godot/imported/road-bend-sidewalk.fbx-f85ee910e7de9a6414b60c7205f71a82.scn"
+path="res://.godot/imported/road-bend-sidewalk.fbx-92f5cbf3cdbcac73f238f447b877045d.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-bend-sidewalk.fbx"
-dest_files=["res://.godot/imported/road-bend-sidewalk.fbx-f85ee910e7de9a6414b60c7205f71a82.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-bend-sidewalk.fbx"
+dest_files=["res://.godot/imported/road-bend-sidewalk.fbx-92f5cbf3cdbcac73f238f447b877045d.scn"]
 
 [params]
 

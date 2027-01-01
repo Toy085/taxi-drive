@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://8ycflnwmom6s"
-path="res://.godot/imported/light-curved-cross.glb-e529b005bf2bc7b6b07ae739f6fc04cc.scn"
+path="res://.godot/imported/light-curved-cross.glb-ec4d6d4b6503b97eb8a5ce9b85085222.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/light-curved-cross.glb"
-dest_files=["res://.godot/imported/light-curved-cross.glb-e529b005bf2bc7b6b07ae739f6fc04cc.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/light-curved-cross.glb"
+dest_files=["res://.godot/imported/light-curved-cross.glb-ec4d6d4b6503b97eb8a5ce9b85085222.scn"]
 
 [params]
 

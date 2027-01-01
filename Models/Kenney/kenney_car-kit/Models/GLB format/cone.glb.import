@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://3akgwnm887ac"
-path="res://.godot/imported/cone.glb-5c85017fc44b457dd2283070b2c0642a.scn"
+path="res://.godot/imported/cone.glb-ea7638df82365a9ce561aa600dd28026.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/GLB format/cone.glb"
-dest_files=["res://.godot/imported/cone.glb-5c85017fc44b457dd2283070b2c0642a.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/GLB format/cone.glb"
+dest_files=["res://.godot/imported/cone.glb-ea7638df82365a9ce561aa600dd28026.scn"]
 
 [params]
 

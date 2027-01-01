@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://3xd2rr3hun5t"
-path="res://.godot/imported/wheel-dark.glb-bf1ce8bddd62552ddbd647e4063da2ad.scn"
+path="res://.godot/imported/wheel-dark.glb-2ed2a0d2273bb71af4852bb4b4cda6f7.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/GLB format/wheel-dark.glb"
-dest_files=["res://.godot/imported/wheel-dark.glb-bf1ce8bddd62552ddbd647e4063da2ad.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/GLB format/wheel-dark.glb"
+dest_files=["res://.godot/imported/wheel-dark.glb-2ed2a0d2273bb71af4852bb4b4cda6f7.scn"]
 
 [params]
 

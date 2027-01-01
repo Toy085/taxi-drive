@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b7vnss3ps7lxk"
-path="res://.godot/imported/fence-2x3.png-c3cd4a608146f68873eb864203a1c8bc.ctex"
+path="res://.godot/imported/fence-2x3.png-1fc96e43d89e81806551c1729dcc5d0b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Previews/fence-2x3.png"
-dest_files=["res://.godot/imported/fence-2x3.png-c3cd4a608146f68873eb864203a1c8bc.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Previews/fence-2x3.png"
+dest_files=["res://.godot/imported/fence-2x3.png-1fc96e43d89e81806551c1729dcc5d0b.ctex"]
 
 [params]
 

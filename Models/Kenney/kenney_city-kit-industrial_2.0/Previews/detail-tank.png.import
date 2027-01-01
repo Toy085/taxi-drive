@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dg7ri8gx1les8"
-path="res://.godot/imported/detail-tank.png-74b0fb5afc82a46bcb31014f522cedab.ctex"
+path="res://.godot/imported/detail-tank.png-120dcaa35b13f4894d4ef951011b5003.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Previews/detail-tank.png"
-dest_files=["res://.godot/imported/detail-tank.png-74b0fb5afc82a46bcb31014f522cedab.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Previews/detail-tank.png"
+dest_files=["res://.godot/imported/detail-tank.png-120dcaa35b13f4894d4ef951011b5003.ctex"]
 
 [params]
 

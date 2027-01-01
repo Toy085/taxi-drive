@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://h7cgjwg05r1y"
-path="res://.godot/imported/road-square-barrier.fbx-2692beddfb1ec1ca9567b8d6ccd6a7e4.scn"
+path="res://.godot/imported/road-square-barrier.fbx-e10dd2772feff0280def28ff69a0acd7.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-square-barrier.fbx"
-dest_files=["res://.godot/imported/road-square-barrier.fbx-2692beddfb1ec1ca9567b8d6ccd6a7e4.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-square-barrier.fbx"
+dest_files=["res://.godot/imported/road-square-barrier.fbx-e10dd2772feff0280def28ff69a0acd7.scn"]
 
 [params]
 

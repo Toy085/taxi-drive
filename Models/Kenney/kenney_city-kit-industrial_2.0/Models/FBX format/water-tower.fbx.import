@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://73mlxkdgukr8"
-path="res://.godot/imported/water-tower.fbx-680419723cf9bb41ada09c7063cc702f.scn"
+path="res://.godot/imported/water-tower.fbx-ffa37a7b1db0ce51d7b46ead8c0195a1.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Models/FBX format/water-tower.fbx"
-dest_files=["res://.godot/imported/water-tower.fbx-680419723cf9bb41ada09c7063cc702f.scn"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Models/FBX format/water-tower.fbx"
+dest_files=["res://.godot/imported/water-tower.fbx-ffa37a7b1db0ce51d7b46ead8c0195a1.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://xkuuseqkl7ub"
-path="res://.godot/imported/tree-small.glb-79da5ab534871b67a25e8ff20d776911.scn"
+path="res://.godot/imported/tree-small.glb-026d01ef7a9aafcb6a6841b84ed37fe6.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Models/GLB format/tree-small.glb"
-dest_files=["res://.godot/imported/tree-small.glb-79da5ab534871b67a25e8ff20d776911.scn"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Models/GLB format/tree-small.glb"
+dest_files=["res://.godot/imported/tree-small.glb-026d01ef7a9aafcb6a6841b84ed37fe6.scn"]
 
 [params]
 

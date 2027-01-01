@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://sootspry074a"
-path="res://.godot/imported/hatchback-sports.fbx-1d02121f419db501227f72c365f7780a.scn"
+path="res://.godot/imported/hatchback-sports.fbx-8ed5a67de7128f4d7c4a90e614066cc0.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/FBX format/hatchback-sports.fbx"
-dest_files=["res://.godot/imported/hatchback-sports.fbx-1d02121f419db501227f72c365f7780a.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/FBX format/hatchback-sports.fbx"
+dest_files=["res://.godot/imported/hatchback-sports.fbx-8ed5a67de7128f4d7c4a90e614066cc0.scn"]
 
 [params]
 

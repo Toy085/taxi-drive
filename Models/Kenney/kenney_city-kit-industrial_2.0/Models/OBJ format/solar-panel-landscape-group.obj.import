@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://chhfcvtwb4mi7"
-path="res://.godot/imported/solar-panel-landscape-group.obj-fe94d907ebc3a61e5661decaa53ad8de.mesh"
+path="res://.godot/imported/solar-panel-landscape-group.obj-ec467c4a7b5933da8c9b7ae3b1ee33d9.mesh"
 
 [deps]
 
-files=["res://.godot/imported/solar-panel-landscape-group.obj-fe94d907ebc3a61e5661decaa53ad8de.mesh"]
+files=["res://.godot/imported/solar-panel-landscape-group.obj-ec467c4a7b5933da8c9b7ae3b1ee33d9.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-industrial_2.0/Models/OBJ format/solar-panel-landscape-group.obj"
-dest_files=["res://.godot/imported/solar-panel-landscape-group.obj-fe94d907ebc3a61e5661decaa53ad8de.mesh", "res://.godot/imported/solar-panel-landscape-group.obj-fe94d907ebc3a61e5661decaa53ad8de.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-industrial_2.0/Models/OBJ format/solar-panel-landscape-group.obj"
+dest_files=["res://.godot/imported/solar-panel-landscape-group.obj-ec467c4a7b5933da8c9b7ae3b1ee33d9.mesh", "res://.godot/imported/solar-panel-landscape-group.obj-ec467c4a7b5933da8c9b7ae3b1ee33d9.mesh"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://umurl18nk7x2"
-path="res://.godot/imported/driveway-short.png-470c5df682977764f7cd411a2c3f7005.ctex"
+path="res://.godot/imported/driveway-short.png-c9bdfcbdf202e9a732788cd5bdedb9f9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Previews/driveway-short.png"
-dest_files=["res://.godot/imported/driveway-short.png-470c5df682977764f7cd411a2c3f7005.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Previews/driveway-short.png"
+dest_files=["res://.godot/imported/driveway-short.png-c9bdfcbdf202e9a732788cd5bdedb9f9.ctex"]
 
 [params]
 

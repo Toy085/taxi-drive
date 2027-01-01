@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://1yfdbogasvpr"
-path="res://.godot/imported/debris-door.obj-bebe4984ce62ce643a86a6cb3c3c7a49.mesh"
+path="res://.godot/imported/debris-door.obj-05d84b0d7be2e706d2a4af1c67a05f71.mesh"
 
 [deps]
 
-files=["res://.godot/imported/debris-door.obj-bebe4984ce62ce643a86a6cb3c3c7a49.mesh"]
+files=["res://.godot/imported/debris-door.obj-05d84b0d7be2e706d2a4af1c67a05f71.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/debris-door.obj"
-dest_files=["res://.godot/imported/debris-door.obj-bebe4984ce62ce643a86a6cb3c3c7a49.mesh", "res://.godot/imported/debris-door.obj-bebe4984ce62ce643a86a6cb3c3c7a49.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/debris-door.obj"
+dest_files=["res://.godot/imported/debris-door.obj-05d84b0d7be2e706d2a4af1c67a05f71.mesh", "res://.godot/imported/debris-door.obj-05d84b0d7be2e706d2a4af1c67a05f71.mesh"]
 
 [params]
 

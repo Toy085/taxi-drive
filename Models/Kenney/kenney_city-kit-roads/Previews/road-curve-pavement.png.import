@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://btk8u30sok4pr"
-path="res://.godot/imported/road-curve-pavement.png-1dc026fcaec9f48641f40acb6a3fd90f.ctex"
+path="res://.godot/imported/road-curve-pavement.png-a189070c1771d46c3c450f04f93e2d15.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/road-curve-pavement.png"
-dest_files=["res://.godot/imported/road-curve-pavement.png-1dc026fcaec9f48641f40acb6a3fd90f.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/road-curve-pavement.png"
+dest_files=["res://.godot/imported/road-curve-pavement.png-a189070c1771d46c3c450f04f93e2d15.ctex"]
 
 [params]
 

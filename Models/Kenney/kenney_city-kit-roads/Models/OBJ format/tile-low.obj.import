@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dntg4fdccna6p"
-path="res://.godot/imported/tile-low.obj-8ad34f9572bd19cc35113baa05b0b64e.mesh"
+path="res://.godot/imported/tile-low.obj-7da86a540cd3db92bb41828e09ec11be.mesh"
 
 [deps]
 
-files=["res://.godot/imported/tile-low.obj-8ad34f9572bd19cc35113baa05b0b64e.mesh"]
+files=["res://.godot/imported/tile-low.obj-7da86a540cd3db92bb41828e09ec11be.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/tile-low.obj"
-dest_files=["res://.godot/imported/tile-low.obj-8ad34f9572bd19cc35113baa05b0b64e.mesh", "res://.godot/imported/tile-low.obj-8ad34f9572bd19cc35113baa05b0b64e.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/tile-low.obj"
+dest_files=["res://.godot/imported/tile-low.obj-7da86a540cd3db92bb41828e09ec11be.mesh", "res://.godot/imported/tile-low.obj-7da86a540cd3db92bb41828e09ec11be.mesh"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cgiipdwcc4xh5"
-path="res://.godot/imported/debris-bolt.obj-6ca56c8ec566b23e88441606e8e12c8e.mesh"
+path="res://.godot/imported/debris-bolt.obj-ffc02112e696fdb13a9055418901ea9a.mesh"
 
 [deps]
 
-files=["res://.godot/imported/debris-bolt.obj-6ca56c8ec566b23e88441606e8e12c8e.mesh"]
+files=["res://.godot/imported/debris-bolt.obj-ffc02112e696fdb13a9055418901ea9a.mesh"]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/OBJ format/debris-bolt.obj"
-dest_files=["res://.godot/imported/debris-bolt.obj-6ca56c8ec566b23e88441606e8e12c8e.mesh", "res://.godot/imported/debris-bolt.obj-6ca56c8ec566b23e88441606e8e12c8e.mesh"]
+source_file="res://models/Kenney/kenney_car-kit/Models/OBJ format/debris-bolt.obj"
+dest_files=["res://.godot/imported/debris-bolt.obj-ffc02112e696fdb13a9055418901ea9a.mesh", "res://.godot/imported/debris-bolt.obj-ffc02112e696fdb13a9055418901ea9a.mesh"]
 
 [params]
 

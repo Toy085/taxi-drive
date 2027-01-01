@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b1jhn1f2838y0"
-path="res://.godot/imported/road-straight-barrier-half.fbx-23999703905684e5c385a5513a495b9e.scn"
+path="res://.godot/imported/road-straight-barrier-half.fbx-e998387358425d4110981487154996c6.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-straight-barrier-half.fbx"
-dest_files=["res://.godot/imported/road-straight-barrier-half.fbx-23999703905684e5c385a5513a495b9e.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-straight-barrier-half.fbx"
+dest_files=["res://.godot/imported/road-straight-barrier-half.fbx-e998387358425d4110981487154996c6.scn"]
 
 [params]
 

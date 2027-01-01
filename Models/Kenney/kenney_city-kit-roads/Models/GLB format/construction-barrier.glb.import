@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c5bf2llinti4q"
-path="res://.godot/imported/construction-barrier.glb-29cca061c3c3b9b9882865bddb92bb86.scn"
+path="res://.godot/imported/construction-barrier.glb-f00320b073cb539b80405d79e86d484e.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/construction-barrier.glb"
-dest_files=["res://.godot/imported/construction-barrier.glb-29cca061c3c3b9b9882865bddb92bb86.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/construction-barrier.glb"
+dest_files=["res://.godot/imported/construction-barrier.glb-f00320b073cb539b80405d79e86d484e.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dtapl377nttkx"
-path="res://.godot/imported/debris-drivetrain-axle.glb-59c2da760344bad67f6d35ca5156f27a.scn"
+path="res://.godot/imported/debris-drivetrain-axle.glb-661dda7b8565baec98084babc6dd8cac.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/GLB format/debris-drivetrain-axle.glb"
-dest_files=["res://.godot/imported/debris-drivetrain-axle.glb-59c2da760344bad67f6d35ca5156f27a.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/GLB format/debris-drivetrain-axle.glb"
+dest_files=["res://.godot/imported/debris-drivetrain-axle.glb-661dda7b8565baec98084babc6dd8cac.scn"]
 
 [params]
 

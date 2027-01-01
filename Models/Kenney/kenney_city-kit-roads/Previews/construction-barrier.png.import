@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dcrs1u035420j"
-path="res://.godot/imported/construction-barrier.png-a65c628b3187fb85d3228bbfebc1ecf3.ctex"
+path="res://.godot/imported/construction-barrier.png-6bc36cb6dd0c926ef5ccf3a83d2e1a4d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Previews/construction-barrier.png"
-dest_files=["res://.godot/imported/construction-barrier.png-a65c628b3187fb85d3228bbfebc1ecf3.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Previews/construction-barrier.png"
+dest_files=["res://.godot/imported/construction-barrier.png-6bc36cb6dd0c926ef5ccf3a83d2e1a4d.ctex"]
 
 [params]
 

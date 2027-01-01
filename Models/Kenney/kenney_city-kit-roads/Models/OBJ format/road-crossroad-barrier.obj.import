@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://s7jtw0wqg7fa"
-path="res://.godot/imported/road-crossroad-barrier.obj-cd749f167fe4d3b22765852fb19392cb.mesh"
+path="res://.godot/imported/road-crossroad-barrier.obj-2a3a0c3f2e1f2f60e9f9418dac4d8dcd.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-crossroad-barrier.obj-cd749f167fe4d3b22765852fb19392cb.mesh"]
+files=["res://.godot/imported/road-crossroad-barrier.obj-2a3a0c3f2e1f2f60e9f9418dac4d8dcd.mesh"]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-crossroad-barrier.obj"
-dest_files=["res://.godot/imported/road-crossroad-barrier.obj-cd749f167fe4d3b22765852fb19392cb.mesh", "res://.godot/imported/road-crossroad-barrier.obj-cd749f167fe4d3b22765852fb19392cb.mesh"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/OBJ format/road-crossroad-barrier.obj"
+dest_files=["res://.godot/imported/road-crossroad-barrier.obj-2a3a0c3f2e1f2f60e9f9418dac4d8dcd.mesh", "res://.godot/imported/road-crossroad-barrier.obj-2a3a0c3f2e1f2f60e9f9418dac4d8dcd.mesh"]
 
 [params]
 

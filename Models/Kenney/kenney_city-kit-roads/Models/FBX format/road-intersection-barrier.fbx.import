@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bx8xf5u2ftl4l"
-path="res://.godot/imported/road-intersection-barrier.fbx-8b26dd05bdadea0e464946b9dfb6dddd.scn"
+path="res://.godot/imported/road-intersection-barrier.fbx-c6fc49faafe250795c5522857afa48dd.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/FBX format/road-intersection-barrier.fbx"
-dest_files=["res://.godot/imported/road-intersection-barrier.fbx-8b26dd05bdadea0e464946b9dfb6dddd.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/FBX format/road-intersection-barrier.fbx"
+dest_files=["res://.godot/imported/road-intersection-barrier.fbx-c6fc49faafe250795c5522857afa48dd.scn"]
 
 [params]
 

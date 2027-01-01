@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dxmuysqnhvfsb"
-path="res://.godot/imported/road-bend-square.glb-1039387d847f1a187ce8187356fa9569.scn"
+path="res://.godot/imported/road-bend-square.glb-b57fd1c6fc62641bc3bcf4fa5a0fcaea.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-roads/Models/GLB format/road-bend-square.glb"
-dest_files=["res://.godot/imported/road-bend-square.glb-1039387d847f1a187ce8187356fa9569.scn"]
+source_file="res://models/Kenney/kenney_city-kit-roads/Models/GLB format/road-bend-square.glb"
+dest_files=["res://.godot/imported/road-bend-square.glb-b57fd1c6fc62641bc3bcf4fa5a0fcaea.scn"]
 
 [params]
 

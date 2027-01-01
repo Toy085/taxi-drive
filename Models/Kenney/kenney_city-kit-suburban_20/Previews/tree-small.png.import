@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bj33j0nhhenjg"
-path="res://.godot/imported/tree-small.png-133d4cac99b2b878a36e1a1cd1a6ca17.ctex"
+path="res://.godot/imported/tree-small.png-b1203a290bed8d134152075e9d9800f0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_city-kit-suburban_20/Previews/tree-small.png"
-dest_files=["res://.godot/imported/tree-small.png-133d4cac99b2b878a36e1a1cd1a6ca17.ctex"]
+source_file="res://models/Kenney/kenney_city-kit-suburban_20/Previews/tree-small.png"
+dest_files=["res://.godot/imported/tree-small.png-b1203a290bed8d134152075e9d9800f0.ctex"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cn30b7y7rtq3r"
-path="res://.godot/imported/wheel-tractor-back.glb-03d38b8c44a834f5ef12015b6af3bee2.scn"
+path="res://.godot/imported/wheel-tractor-back.glb-ff3d0ed7388c86f6ca97900c99e0254f.scn"
 
 [deps]
 
-source_file="res://Models/Kenney/kenney_car-kit/Models/GLB format/wheel-tractor-back.glb"
-dest_files=["res://.godot/imported/wheel-tractor-back.glb-03d38b8c44a834f5ef12015b6af3bee2.scn"]
+source_file="res://models/Kenney/kenney_car-kit/Models/GLB format/wheel-tractor-back.glb"
+dest_files=["res://.godot/imported/wheel-tractor-back.glb-ff3d0ed7388c86f6ca97900c99e0254f.scn"]
 
 [params]
 
