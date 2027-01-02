@@ -195,6 +195,7 @@ script = ExtResource("6_6t23p")
 [node name="Player" type="VehicleBody3D" unique_id=1303739951]
 mass = 1500.0
 script = ExtResource("1_3eadt")
+max_steer = 0.25
 
 [node name="body" type="MeshInstance3D" parent="." unique_id=970272616]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, -0.025)
