@@ -183,6 +183,7 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_wriss")
 
 [node name="Player" type="VehicleBody3D" unique_id=1303739951]
+mass = 1500.0
 script = ExtResource("1_3eadt")
 
 [node name="body" type="MeshInstance3D" parent="." unique_id=970272616]
@@ -206,8 +207,10 @@ fov = 70.0
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.47528392, 0.3, 0.76)
 use_as_traction = true
 use_as_steering = true
+wheel_roll_influence = 2.5
 wheel_radius = 0.3
-suspension_stiffness = 25.0
+suspension_travel = 0.3
+suspension_stiffness = 100.0
 
 [node name="wheel-front-right" type="MeshInstance3D" parent="FrontRightWheel" unique_id=238494617]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17528391, 0, 0)
@@ -217,8 +220,10 @@ mesh = SubResource("ArrayMesh_kbw3r")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 0.3, 0.76)
 use_as_traction = true
 use_as_steering = true
+wheel_roll_influence = 2.5
 wheel_radius = 0.3
-suspension_stiffness = 25.0
+suspension_travel = 0.3
+suspension_stiffness = 100.0
 
 [node name="wheel-front-left" type="MeshInstance3D" parent="FrontLeftWheel" unique_id=2007219882]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17499998, 0, 0)
@@ -226,8 +231,10 @@ mesh = SubResource("ArrayMesh_vt2r0")
 
 [node name="BackRightWheel" type="VehicleWheel3D" parent="." unique_id=1275885732]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.475, 0.3, -0.76)
+wheel_roll_influence = 2.5
 wheel_radius = 0.3
-suspension_stiffness = 25.0
+suspension_travel = 0.3
+suspension_stiffness = 100.0
 
 [node name="wheel-back-right" type="MeshInstance3D" parent="BackRightWheel" unique_id=1691515503]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17499998, 0, 0)
@@ -235,8 +242,10 @@ mesh = SubResource("ArrayMesh_13d6g")
 
 [node name="BackLeftWheel" type="VehicleWheel3D" parent="." unique_id=1371665989]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 0.3, -0.76)
+wheel_roll_influence = 2.5
 wheel_radius = 0.3
-suspension_stiffness = 25.0
+suspension_travel = 0.3
+suspension_stiffness = 100.0
 
 [node name="wheel-back-left" type="MeshInstance3D" parent="BackLeftWheel" unique_id=1790809814]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17499998, 0, 0)
