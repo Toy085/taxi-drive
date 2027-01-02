@@ -220,6 +220,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.47528392, 0.3, 0.76)
 use_as_steering = true
 wheel_roll_influence = 2.5
 wheel_radius = 0.3
+wheel_rest_length = 0.13
 suspension_travel = 0.3
 suspension_stiffness = 100.0
 
@@ -232,6 +233,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 0.3, 0.76)
 use_as_steering = true
 wheel_roll_influence = 2.5
 wheel_radius = 0.3
+wheel_rest_length = 0.13
 suspension_travel = 0.3
 suspension_stiffness = 100.0
 
@@ -244,6 +246,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.475, 0.3, -0.76)
 use_as_traction = true
 wheel_roll_influence = 2.5
 wheel_radius = 0.3
+wheel_rest_length = 0.13
 suspension_travel = 0.3
 suspension_stiffness = 100.0
 
@@ -256,6 +259,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 0.3, -0.76)
 use_as_traction = true
 wheel_roll_influence = 2.5
 wheel_radius = 0.3
+wheel_rest_length = 0.13
 suspension_travel = 0.3
 suspension_stiffness = 100.0
 
