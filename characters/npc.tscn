@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://ki5nblxd75q4"]
 
+[ext_resource type="Script" uid="uid://b4wuowtl53bxn" path="res://scripts/npc.gd" id="1_ppmss"]
+
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ucm1g"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_ppmss"]
@@ -7,6 +9,7 @@
 [sub_resource type="SphereShape3D" id="SphereShape3D_ppmss"]
 
 [node name="NPC" type="StaticBody3D" unique_id=911691095]
+script = ExtResource("1_ppmss")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=575207121]
 shape = SubResource("CapsuleShape3D_ucm1g")
