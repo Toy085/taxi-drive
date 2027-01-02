@@ -195,7 +195,6 @@ script = ExtResource("6_6t23p")
 [node name="Player" type="VehicleBody3D" unique_id=1303739951]
 mass = 1500.0
 script = ExtResource("1_3eadt")
-max_steer = 0.25
 
 [node name="body" type="MeshInstance3D" parent="." unique_id=970272616]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, -0.025)
@@ -218,7 +217,6 @@ metadata/_custom_type_script = "uid://bd046eokvcnu2"
 
 [node name="FrontRightWheel" type="VehicleWheel3D" parent="." unique_id=1347575714]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.47528392, 0.3, 0.76)
-use_as_traction = true
 use_as_steering = true
 wheel_roll_influence = 2.5
 wheel_radius = 0.3
@@ -231,7 +229,6 @@ mesh = SubResource("ArrayMesh_kbw3r")
 
 [node name="FrontLeftWheel" type="VehicleWheel3D" parent="." unique_id=2058924790]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 0.3, 0.76)
-use_as_traction = true
 use_as_steering = true
 wheel_roll_influence = 2.5
 wheel_radius = 0.3
@@ -244,6 +241,7 @@ mesh = SubResource("ArrayMesh_vt2r0")
 
 [node name="BackRightWheel" type="VehicleWheel3D" parent="." unique_id=1275885732]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.475, 0.3, -0.76)
+use_as_traction = true
 wheel_roll_influence = 2.5
 wheel_radius = 0.3
 suspension_travel = 0.3
@@ -255,6 +253,7 @@ mesh = SubResource("ArrayMesh_13d6g")
 
 [node name="BackLeftWheel" type="VehicleWheel3D" parent="." unique_id=1371665989]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 0.3, -0.76)
+use_as_traction = true
 wheel_roll_influence = 2.5
 wheel_radius = 0.3
 suspension_travel = 0.3
