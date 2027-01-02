@@ -1,4 +1,6 @@
+@icon("res://addons/at-icons/node3d/car.svg")
 extends VehicleBody3D
+class_name Player
 
 @export var max_steer: float = 0.5
 @export var steer_speed: float = 6
