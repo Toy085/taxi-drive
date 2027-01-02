@@ -52,6 +52,8 @@ background_color = Color(0.60320354, 0.7337109, 1, 1)
 adjustment_enabled = true
 adjustment_saturation = 1.25
 
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_rwgxs"]
+
 [node name="World" type="Node3D" unique_id=1624594070]
 
 [node name="Player" parent="." unique_id=1303739951 instance=ExtResource("2_4wyf3")]
@@ -145,3 +147,8 @@ shape = SubResource("ConcavePolygonShape3D_4wyf3")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1487686067]
 environment = SubResource("Environment_rwgxs")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1634711828]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1186081919]
+shape = SubResource("WorldBoundaryShape3D_rwgxs")
